@@ -208,10 +208,29 @@ const output = pages.map((p) => {
       row.append($('<span class="adhdity-step__text"></span>').text(text));
       b.append(row);
     });
-    $('nav[aria-label="Recipe navigation"]')
-      .addClass("adhdity-recipe-nav")
-      .find("a")
-      .addClass("adhdity-recipe-nav__item");
+    const recipeNav = $('nav[aria-label="Recipe navigation"]');
+    recipeNav.addClass("adhdity-recipe-nav");
+    // The first and last recipe carry a bare "Previous / Start of list" text
+    // node; drop it and give each real link an eyebrow and a title.
+    recipeNav.contents().filter((_, n) => n.type === "text").remove();
+    recipeNav.find("a").each((_, el) => {
+      const a = $(el);
+      const lines = a
+        .text()
+        .split("\n")
+        .map((t) => t.trim())
+        .filter(Boolean);
+      const direction = lines.shift() || "";
+      a.addClass("adhdity-recipe-nav__item")
+        .toggleClass("adhdity-recipe-nav__item--prev", direction === "Previous")
+        .empty()
+        .append(
+          $('<span class="adhdity-recipe-nav__eyebrow"></span>').text(direction),
+          $('<span class="adhdity-recipe-nav__title"></span>').text(
+            lines.join(" "),
+          ),
+        );
+    });
     $("body").wrapInner('<div class="adhdity-recipe__shell"></div>');
   } else if (
     [
