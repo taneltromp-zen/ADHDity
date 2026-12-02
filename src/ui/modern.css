@@ -1752,3 +1752,17 @@ html.modern-ui body {
   padding-left: 0;
   padding-right: 0;
 }
+
+/* Home list: two columns to keep the page short. */
+@media (min-width: 760px) {
+  .modern-ui .home-reading-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 48px;
+  }
+  .modern-ui .home-reading-links > a {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 14px 0;
+  }
+}
