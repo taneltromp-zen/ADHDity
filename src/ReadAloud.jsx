@@ -12,16 +12,43 @@ const preferred = [
   "Oliver",
   "Alex",
 ];
+const maleHints = [
+  "en-gb-x-rjs",
+  "en-gb-x-gbb",
+  "en-gb-x-gbd",
+  "en-us-x-iom",
+  "en-us-x-iol",
+  "en-us-x-tpd",
+];
+function isFemale(v) {
+  return /female|woman|girl/i.test(v.name + " " + v.voiceURI);
+}
 function voice() {
   const voices = window.speechSynthesis.getVoices();
+  const english = voices.filter((v) => /^en/i.test(v.lang));
+  const key = (v) => (v.voiceURI + " " + v.name).toLowerCase();
   return (
     preferred
       .map((p) =>
         voices.find((v) => v.name.startsWith(p) && /^en/i.test(v.lang)),
       )
       .find(Boolean) ||
-    voices.find((v) => /^en-GB/i.test(v.lang)) ||
-    voices.find((v) => /^en/i.test(v.lang))
+    maleHints
+      .map((h) => english.find((v) => key(v).includes(h)))
+      .find(Boolean) ||
+    english.find((v) => /male/i.test(key(v)) && !isFemale(v)) ||
+    english.find((v) => /^en-GB/i.test(v.lang) && !isFemale(v)) ||
+    english.find((v) => !isFemale(v)) ||
+    english[0]
+  );
+}
+function isKnownDeep(v) {
+  return (
+    !!v &&
+    (v.name.startsWith("Google") ||
+      v.name.startsWith("Grandpa") ||
+      v.name.startsWith("Daniel") ||
+      v.name.startsWith("Arthur"))
   );
 }
 function queueFor(root, kind) {
@@ -135,7 +162,9 @@ export default function ReadAloud({
       ? 0.6
       : v?.name.startsWith("Grandpa")
         ? 0.9
-        : 0.85;
+        : isKnownDeep(v)
+          ? 0.85
+          : 0.7;
     const generation = e.generation;
     utterance.onend = () => {
       if (engine.current.generation === generation && engine.current.active) {

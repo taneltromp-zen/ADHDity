@@ -1606,3 +1606,163 @@ html.modern-ui body {
 .modern-ui .adhdity-tool .brain-reason span {
   text-transform: capitalize !important;
 }
+
+/* Canvas layout: list rows instead of cards (design only). */
+.modern-ui .home-reading-links {
+  display: block;
+  border-top: 1px solid var(--ui-control-line);
+}
+.modern-ui .home-reading-links > a {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) minmax(0, 1.4fr);
+  gap: 16px;
+  align-items: baseline;
+  padding: 16px 0;
+  border-top: 0;
+  border-bottom: 1px solid var(--ui-line);
+}
+.modern-ui .home-reading-links > a:hover strong {
+  text-decoration: underline;
+}
+.modern-ui .home-reading-links > a > span {
+  font-size: 15px;
+}
+@media (max-width: 640px) {
+  .modern-ui .home-reading-links > a {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}
+
+.modern-ui .adhdity-seo .seo-section {
+  padding: 28px 0;
+  border-radius: 0;
+  background: transparent;
+  border-top: 1px solid var(--ui-line);
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-grid {
+  display: block;
+  margin-top: 16px;
+  border-top: 1px solid var(--ui-control-line);
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 24px;
+  align-items: baseline;
+  padding: 14px 0;
+  border: 0;
+  border-bottom: 1px solid var(--ui-line);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ui-muted);
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card:hover {
+  background: transparent;
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card:hover h3 {
+  text-decoration: underline;
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card h3 {
+  grid-column: 1;
+  grid-row: 1;
+  font-size: 18px;
+  margin: 0;
+  color: var(--ui-ink);
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card p {
+  grid-column: 1;
+  grid-row: 2;
+  margin-top: 4px;
+}
+@media (max-width: 520px) {
+  .modern-ui .adhdity-seo #meal-list .recipe-directory-card {
+    grid-template-columns: 1fr;
+  }
+}
+.modern-ui .legacy-page.adhdity-seo details,
+.modern-ui .legacy-page.adhdity-seo details > summary {
+  background: transparent;
+  color: var(--ui-ink);
+}
+.modern-ui .legacy-page.adhdity-seo details {
+  border: 0;
+  border-bottom: 1px solid var(--ui-line);
+  border-radius: 0;
+}
+.modern-ui .legacy-page.adhdity-seo details > summary {
+  font-weight: 600;
+}
+.modern-ui .adhdity-seo .seo-section {
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0;
+  box-shadow: none;
+}
+.modern-ui .adhdity-seo .seo-section .seo-section,
+.modern-ui .adhdity-seo .seo-section > p:first-of-type {
+  border: 0;
+}
+
+/* Canvas recipe layout: ingredients left, steps right on wide screens. */
+.modern-ui .adhdity-recipe .adhdity-panel {
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  border: 0;
+  border-top: 1px solid var(--ui-control-line);
+}
+.modern-ui .adhdity-recipe .adhdity-panel {
+  padding: 24px 0;
+}
+@media (min-width: 960px) {
+  .modern-ui .adhdity-recipe .adhdity-recipe__shell {
+    max-width: 1040px;
+    display: flow-root;
+  }
+  .modern-ui .adhdity-recipe .adhdity-recipe__shell > section.adhdity-panel:not(#stepsSection) {
+    float: left;
+    width: 40%;
+  }
+  .modern-ui .adhdity-recipe .adhdity-recipe__shell > #stepsSection {
+    float: right;
+    width: 54%;
+  }
+  .modern-ui .adhdity-recipe .adhdity-recipe__shell > details.adhdity-panel {
+    clear: both;
+  }
+}
+
+/* Info page: flat steps and answers (canvas layout). */
+.modern-ui .method-flow li {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--ui-control-line);
+  border-radius: 0;
+  box-shadow: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+.modern-ui .method-guide :is(.meal-help, .method-faq, [class*="faq"]) {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--ui-control-line);
+  border-radius: 0;
+  box-shadow: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Home list: two columns to keep the page short. */
+@media (min-width: 760px) {
+  .modern-ui .home-reading-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 48px;
+  }
+  .modern-ui .home-reading-links > a {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 14px 0;
+  }
+}
