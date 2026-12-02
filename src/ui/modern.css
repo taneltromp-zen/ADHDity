@@ -2419,3 +2419,27 @@ body {
   margin-inline: 0;
   align-self: flex-start;
 }
+
+/* Own flat icons, same Twemoji-style palette as the food grid. */
+.modern-ui .home-reading-links > a {
+  padding-left: 60px;
+}
+.modern-ui .reading-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+}
+.modern-ui .seo-hero .hero-icon {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 12px;
+}
+.modern-ui .seo-hero .hero-icon {
+  margin-inline: 0 auto;
+  margin-right: auto;
+  align-self: flex-start;
+}

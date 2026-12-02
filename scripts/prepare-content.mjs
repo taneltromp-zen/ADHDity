@@ -279,6 +279,17 @@ const output = pages.map((p) => {
         );
       });
     }
+    const HERO_ICON = {
+      "5-minute-meals": "timer",
+      "adhd-breakfast-ideas": "egg-fried",
+      "executive-dysfunction-meals": "battery",
+      "3-ingredient-meals": "basket",
+      "25-easy-adhd-meals": "checklist",
+    }[p.slug];
+    if (HERO_ICON)
+      $(".seo-hero").prepend(
+        `<img class="hero-icon" src="/wp-content/icons/${HERO_ICON}.svg" alt="" width="56" height="56">`,
+      );
     // Long explanatory sections sit behind one disclosure; the meal list and FAQ stay open.
     const extra = $(".seo-wrap > section.seo-section")
       .not("#meal-list, #faq")
