@@ -57,7 +57,7 @@ export default function IngredientTool({ recipes, onAdd }) {
             src="/wp-content/uploads/2026/03/mealresuce_logo1-1.png"
             alt="ADHDity Meal Rescue"
           />
-          <h1 id="dinner-title">Dinner, decided.</h1>
+          <h1 id="dinner-title">Meal, decided.</h1>
           <p>Tap 1–2 foods you have. Get one easy meal.</p>
         </header>
         <div className="ingredients-grid">
