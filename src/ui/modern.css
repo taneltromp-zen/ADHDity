@@ -1603,3 +1603,6 @@ html.modern-ui body {
 .original-home * {
   text-transform: none !important;
 }
+.modern-ui .adhdity-tool .brain-reason span {
+  text-transform: capitalize !important;
+}
