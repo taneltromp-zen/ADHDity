@@ -153,11 +153,12 @@ export default function ReadAloud({
       utterance.voice = v;
       utterance.lang = v.lang;
     } else utterance.lang = "en-GB";
-    utterance.rate = v?.name.startsWith("Google")
+    const baseRate = v?.name.startsWith("Google")
       ? 0.75
       : v?.name.startsWith("Grandpa")
         ? 0.85
         : 0.88;
+    utterance.rate = baseRate * 0.75;
     utterance.pitch = v?.name.startsWith("Google")
       ? 0.6
       : v?.name.startsWith("Grandpa")
