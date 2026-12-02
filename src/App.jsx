@@ -236,7 +236,7 @@ function CookMode({ steps, step, setStep, title }) {
           className="primary"
           onClick={() => (complete ? setStep(null) : setStep((s) => s + 1))}
         >
-          {complete ? "Finish" : "Done →"}
+          {complete ? "Finish" : "Done"}
         </button>
       </section>
     </div>
@@ -272,7 +272,7 @@ function Rotation() {
           <h2>A place for the meals you come back to.</h2>
           <p>Save recipes from their pages to keep them here on this device.</p>
           <a className="info-cta" href="/25-easy-adhd-meals/">
-            Explore simple recipes →
+            Explore simple recipes
           </a>
           <p>
             Looking for the meals you saved in the picker?{" "}

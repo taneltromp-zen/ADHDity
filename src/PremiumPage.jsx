@@ -56,7 +56,7 @@ export default function PremiumPage({ page }) {
             ready.
           </p>
           <p>
-            <a href="/#adhdityPlanner">Open my meal planner →</a>
+            <a href="/#adhdityPlanner">Open my meal planner</a>
           </p>
           <button
             onClick={async () => {

@@ -177,7 +177,7 @@ html.modern-ui body {
   --text-soft: var(--ui-muted) !important;
   --accent: var(--ui-accent-line) !important;
   --accent-mid: var(--ui-accent-ink) !important;
-  --accent-light: #f1ebf7 !important;
+  --accent-light: #edf0f5 !important;
   --font-body: var(--ui-font);
   --font-display: var(--ui-font);
   --shadow-sm: none;
@@ -302,7 +302,7 @@ html.modern-ui body {
   height: 16px;
 }
 .modern-ui #adhdityTool .ing-btn.selected {
-  background: #f1ebf7;
+  background: #edf0f5;
   border-color: var(--ui-accent-line);
   box-shadow: inset 0 0 0 1px var(--ui-accent-line);
 }
@@ -508,7 +508,7 @@ html.modern-ui body {
   border-radius: var(--ui-radius);
 }
 .modern-ui #adhdityTool #resultArea .rc-v2 .adh-por-toggle {
-  background: #eeebf2;
+  background: #ebeef2;
   border-color: var(--ui-line);
 }
 .modern-ui #adhdityTool #resultArea .rc-v2 .rc-chip {
@@ -533,7 +533,7 @@ html.modern-ui body {
   box-shadow: none;
 }
 .modern-ui #adhdityTool .adhdity-step.is-start {
-  background: #f4eff9;
+  background: #f1f3f7;
   border-color: var(--ui-accent-line);
 }
 .modern-ui #adhdityTool .adhdity-step.is-done .adhdity-step__text {
@@ -547,7 +547,7 @@ html.modern-ui body {
 .modern-ui #adhdityTool .cooking-options button,
 .modern-ui #adhdityTool .cooking-help button {
   border-radius: var(--ui-radius-sm);
-  background: #f3eef8;
+  background: #eff2f7;
   color: var(--ui-accent-ink);
   border-color: var(--ui-accent-line);
 }
@@ -590,7 +590,7 @@ html.modern-ui body {
 }
 .modern-ui .adp .adp-tab[aria-selected="true"] {
   border-bottom-color: var(--ui-accent-line) !important;
-  background: #efe8f7 !important;
+  background: #ebeef4 !important;
   color: var(--ui-accent-ink) !important;
   box-shadow: none;
 }
@@ -655,7 +655,7 @@ html.modern-ui body {
   --bg: var(--ui-canvas);
   --panel: var(--ui-surface);
   --panel-2: var(--ui-subtle);
-  --panel-3: #eeeaf2;
+  --panel-3: #eaedf2;
   --ink: var(--ui-ink);
   --soft: var(--ui-muted) !important;
   --line: var(--ui-line);
@@ -663,7 +663,7 @@ html.modern-ui body {
   --amber-dim: var(--ui-peach);
   --amber-bdr: #dcc5b0;
   --green: var(--ui-accent-ink) !important;
-  --green-dim: #f0e9f8 !important;
+  --green-dim: #eceff5 !important;
   --green-bdr: var(--ui-accent-line) !important;
   --blue: #38536c;
   --blue-dim: #eaf0f7;
@@ -671,7 +671,7 @@ html.modern-ui body {
   --c-amber: var(--ui-accent-ink);
   --c-hot: #8f4654;
   --c-healthy: #4a6358;
-  --c-nocook: #6b4b7f;
+  --c-nocook: #4b5e7f;
   --c-microwave: #405c79;
   --font-display: var(--ui-font);
   --font-body: var(--ui-font);
@@ -805,7 +805,7 @@ html.modern-ui body {
   box-shadow: none;
 }
 .modern-ui .adhdity-recipe .adhdity-step.is-start {
-  background: #f4eff9 !important;
+  background: #f1f3f7 !important;
   border-color: var(--ui-accent-line);
 }
 .modern-ui .adhdity-recipe .adhdity-step.is-done {
@@ -855,7 +855,7 @@ html.modern-ui body {
   color: var(--ui-ink);
 }
 .modern-ui .method-hero {
-  background: #f0ebf5;
+  background: #ebeff4;
   padding: 36px;
   border-color: var(--ui-line);
   border-radius: var(--ui-radius-lg);
@@ -867,7 +867,7 @@ html.modern-ui body {
 }
 .modern-ui .method-note,
 .modern-ui .method-end {
-  background: #f0ebf5;
+  background: #ebeff4;
   border-radius: var(--ui-radius);
 }
 .modern-ui .information-page {
@@ -887,7 +887,7 @@ html.modern-ui body {
 }
 .modern-ui .privacy-choices {
   max-width: var(--ui-reading);
-  background: #f1ecf6;
+  background: #edf0f5;
   border-color: var(--ui-line);
   border-radius: var(--ui-radius);
 }
@@ -1531,7 +1531,7 @@ html.modern-ui body {
 }
 .modern-ui .adhdity-seo #meal-list .recipe-directory-card:hover {
   border-color: var(--ui-accent-line);
-  background: #f3edf8;
+  background: #eff2f6;
 }
 .modern-ui .adhdity-seo #meal-list .recipe-directory-card h3 {
   font-size: 21px;
@@ -1579,4 +1579,30 @@ html.modern-ui body {
 .modern-ui #adhdityTool #resultArea .rc-another .rc-count {
   color: var(--ui-accent-ink);
   opacity: 1;
+}
+
+/* Visible "How ADHDity works" paragraph (replaces the old visually hidden SEO text) */
+.modern-ui .home-how {
+  max-width: var(--ui-reading);
+  margin: 40px 0 24px;
+  padding: 0;
+}
+.modern-ui .home-how h2 {
+  margin: 0 0 12px;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+.modern-ui .home-how p {
+  margin: 0;
+  max-width: 62ch;
+  color: var(--ui-ink);
+}
+
+/* No all-caps labels: they are harder to read for many people */
+.modern-ui *,
+.original-home * {
+  text-transform: none !important;
+}
+.modern-ui .adhdity-tool .brain-reason span {
+  text-transform: capitalize !important;
 }
