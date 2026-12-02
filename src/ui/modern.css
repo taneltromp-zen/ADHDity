@@ -1901,3 +1901,176 @@ html,
 body {
   overflow-x: clip;
 }
+
+/* Home: larger first line, how-it-works as three plain columns. */
+.modern-ui #adhdityTool .home-intro {
+  margin: 56px 0 36px;
+}
+.modern-ui #adhdityTool .home-intro h1 {
+  font-size: clamp(44px, 8vw, 84px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+.modern-ui #adhdityTool .home-intro .home-lead {
+  font-size: clamp(17px, 2vw, 20px);
+  max-width: 34ch;
+}
+.modern-ui .home-how {
+  max-width: none;
+  margin: 48px 0 24px;
+}
+.modern-ui .home-how-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 32px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.modern-ui .home-how-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 0 0;
+  border-top: 2px solid var(--ui-ink);
+}
+.modern-ui .home-how-list strong {
+  font: 650 17px/1.3 var(--ui-font);
+  color: var(--ui-ink);
+}
+.modern-ui .home-how-list span {
+  color: var(--ui-muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+@media (max-width: 760px) {
+  .modern-ui .home-how-list {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+/* Footer everywhere: one dark closing band. */
+.modern-ui .app-footer-shell,
+.modern-ui .accessibility-tools {
+  background: var(--ui-ink);
+  color: #d7dcea;
+  box-shadow: 0 0 0 100vmax var(--ui-ink);
+  clip-path: inset(0 -100vmax);
+}
+.modern-ui .app-footer-shell {
+  margin-top: 72px;
+  padding: 56px 0 8px;
+  border-top: 0;
+}
+.modern-ui .app-footer-grid {
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 48px;
+  padding-bottom: 40px;
+}
+.modern-ui .app-footer-story .brand {
+  display: inline-flex;
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  background: #fff;
+  border-radius: var(--ui-radius-sm);
+}
+.modern-ui .app-footer-story .brand img {
+  margin: 0;
+  width: 72px;
+  height: 53px;
+}
+.modern-ui .app-footer-story p {
+  max-width: 14ch;
+  margin: 0 0 20px;
+  font: 650 clamp(26px, 3.4vw, 38px)/1.12 var(--ui-font);
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+.modern-ui .app-footer-shell .app-footer-contact,
+.modern-ui .app-footer-shell .adhdity-footer__link,
+.modern-ui .app-footer-shell .legal-links a {
+  color: #d7dcea;
+}
+.modern-ui .app-footer-shell .app-footer-contact {
+  text-decoration: underline;
+}
+.modern-ui .app-footer-shell .adhdity-footer__nav h2 {
+  color: var(--ui-peach);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+.modern-ui .app-footer-shell a:hover {
+  color: #fff;
+}
+.modern-ui .app-footer-bottom {
+  border-top: 1px solid #3a4258;
+  padding-top: 8px;
+}
+.modern-ui .app-footer-bottom > p {
+  color: #b9c0d3;
+}
+.modern-ui .app-footer-shell .legal-links a {
+  font-size: 13px;
+}
+.modern-ui .app-share {
+  margin-top: 0;
+  color: #d7dcea;
+}
+.modern-ui .app-share summary {
+  color: #d7dcea;
+}
+.modern-ui .app-share :is(a, button) {
+  color: #fff;
+  border-color: #5a6482;
+}
+.modern-ui .accessibility-tools {
+  padding: 8px 0 40px;
+  color: #b9c0d3;
+}
+.modern-ui .accessibility-tools__title {
+  color: #fff;
+}
+.modern-ui .accessibility-tools__intro p {
+  color: #b9c0d3;
+}
+.modern-ui .accessibility-tools__actions > :is(a, button) {
+  color: #fff;
+  background: transparent;
+  border: 1px solid #5a6482;
+}
+.modern-ui .accessibility-tools button[aria-pressed="true"] {
+  background: var(--ui-peach);
+  color: var(--ui-ink);
+}
+.modern-ui .accessibility-tools .accessibility-tools__state {
+  color: inherit;
+}
+.modern-ui :is(.app-footer-shell, .accessibility-tools) :is(a, button, summary):focus-visible {
+  outline: 3px solid var(--ui-peach) !important;
+  outline-offset: 3px !important;
+  box-shadow: none !important;
+}
+@media (max-width: 1220px) {
+  .modern-ui .app-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 24px;
+  }
+}
+@media (max-width: 520px) {
+  .modern-ui .app-footer-shell {
+    margin-top: 56px;
+    padding-top: 40px;
+  }
+  .modern-ui .app-footer-shell .adhdity-footer__link {
+    font-size: 14px;
+  }
+}
+.modern-ui .app-footer-story p {
+  max-width: 20ch;
+}
+.modern-ui .accessibility-tools__state {
+  background: transparent !important;
+  color: inherit !important;
+  border: 1px solid currentColor;
+}
