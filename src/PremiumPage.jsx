@@ -28,6 +28,7 @@ export default function PremiumPage({ page }) {
     };
   }, []);
   const recovery = page.path.includes("password-reset");
+  const thanks = page.path.includes("thank-you");
   return (
     <section className="premium-page" aria-busy={checking}>
       <header className="premium-intro">
@@ -35,14 +36,22 @@ export default function PremiumPage({ page }) {
         <h1>
           {active
             ? "Your meal routine, ready."
-            : recovery
-              ? "Find your Premium access."
-              : "Less planning. More breathing room."}
+            : thanks
+              ? "Thank you. One more step."
+              : recovery
+                ? "Find your Premium access."
+                : "Less planning. More breathing room."}
         </h1>
         <p>
-          Keep familiar meals close, make a simple plan and take the list with
-          you.
+          {thanks
+            ? "Your purchase went through. Enter the access code from your Gumroad receipt to turn Premium on in this browser."
+            : "Keep familiar meals close, make a simple plan and take the list with you."}
         </p>
+        {thanks && !active && !checking && (
+          <button onClick={() => showPaywall("planner")}>
+            Activate Premium
+          </button>
+        )}
       </header>
       {checking ? (
         <p className="premium-checking" role="status">
