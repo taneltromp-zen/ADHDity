@@ -153,7 +153,7 @@ export function AppFooter() {
             <a className="adhdity-footer__link" href="/rotation/">
               My rotation
             </a>
-            <a className="adhdity-footer__link" href="/games/foureyes/">
+            <a className="adhdity-footer__link" href="/games/foureyes/" target="_blank" rel="noopener">
               Play Four Eyes
             </a>
             <a className="adhdity-footer__link" href="mailto:info@adhdity.com">
