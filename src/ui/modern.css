@@ -2452,3 +2452,59 @@ body {
 .modern-ui .reading-icon {
   left: 4px;
 }
+
+/* Footer logo sits directly on the dark band. */
+.modern-ui .app-footer-story .brand {
+  padding: 0;
+  background: transparent;
+  border-radius: 0;
+}
+.modern-ui .app-footer-story .brand img {
+  width: 96px;
+  height: auto;
+}
+
+/* 404 */
+.modern-ui .empty.not-found {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  padding: 48px 20px;
+}
+.modern-ui .not-found img {
+  width: 140px;
+  height: auto;
+  margin-bottom: 4px;
+}
+.modern-ui .not-found h1 {
+  margin: 0;
+}
+.modern-ui .not-found p {
+  margin: 0;
+  max-width: 34ch;
+  color: var(--ui-muted);
+}
+.modern-ui .not-found .ui-eyebrow {
+  color: var(--ui-muted);
+}
+.modern-ui .not-found .not-found__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 28px;
+  margin-top: 8px;
+  border-radius: var(--ui-radius-sm);
+  background: var(--ui-ink);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.modern-ui .not-found__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 20px;
+  margin-top: 12px;
+}

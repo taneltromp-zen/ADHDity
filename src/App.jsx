@@ -315,9 +315,24 @@ export default function App({
                 )}
               </>
             ) : (
-              <section className="empty">
-                <h1>Page not found</h1>
-                <a href="/">Find a meal</a>
+              <section className="empty not-found">
+                <img
+                  src="/wp-content/uploads/2026/02/brain-e1771768970286.png"
+                  alt=""
+                  width="140"
+                  height="140"
+                />
+                <p className="ui-eyebrow">Error 404</p>
+                <h1>This page isn’t here.</h1>
+                <p>The link may be old or mistyped. Your meal picker still works.</p>
+                <a className="not-found__cta" href="/">
+                  Find a meal
+                </a>
+                <nav className="not-found__links" aria-label="Popular pages">
+                  <a href="/5-minute-meals/">5 minute meals</a>
+                  <a href="/25-easy-adhd-meals/">25 easy meals</a>
+                  <a href="/method/">How it works</a>
+                </nav>
               </section>
             )}
           </main>
