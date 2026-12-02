@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Menu, Heart, ArrowRight } from "lucide-react";
 import AccessibilityTools from "./AccessibilityTools.jsx";
 
@@ -43,6 +43,20 @@ function NavLinks({ path }) {
   );
 }
 export function AppHeader({ path = "/" }) {
+  const menuRef = useRef(null);
+  useEffect(() => {
+    // Close the mobile menu on any press or keyboard focus outside it.
+    const closeIfOutside = (event) => {
+      const menu = menuRef.current;
+      if (menu?.open && !menu.contains(event.target)) menu.open = false;
+    };
+    document.addEventListener("pointerdown", closeIfOutside);
+    document.addEventListener("focusin", closeIfOutside);
+    return () => {
+      document.removeEventListener("pointerdown", closeIfOutside);
+      document.removeEventListener("focusin", closeIfOutside);
+    };
+  }, []);
   return (
     <header className="sitehead app-header">
       <a className="brand" href="/" aria-label="ADHDity Meal Rescue — home">
@@ -53,6 +67,11 @@ export function AppHeader({ path = "/" }) {
       </nav>
       <details
         className="app-mobile-menu"
+        ref={menuRef}
+        onClick={(event) => {
+          // Choosing a link closes the menu (same-page links do not reload).
+          if (event.target.closest?.("nav a")) event.currentTarget.open = false;
+        }}
         onKeyDown={(event) => {
           if (event.key === "Escape") {
             event.currentTarget.open = false;
