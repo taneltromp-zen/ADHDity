@@ -2237,3 +2237,15 @@ body {
     margin: 4px 0 0;
   }
 }
+
+/* The header and its open menu sit above page content such as the Listen button. */
+.modern-ui .app-header {
+  position: relative;
+  z-index: 1000;
+}
+.modern-ui .app-header {
+  z-index: 10000;
+}
+.modern-ui .adhdity-listen-btn {
+  z-index: 1;
+}
