@@ -2359,3 +2359,87 @@ body {
 .modern-ui #adhdityTool small {
   font-size: 13px !important;
 }
+
+/* Hub pages: food icon on each meal row, long explanation folded away. */
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card {
+  padding-left: 64px;
+  min-height: 64px;
+}
+.modern-ui .recipe-directory-card__icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+}
+.modern-ui .legacy-page.adhdity-seo details.seo-more {
+  margin: 32px 0;
+  border: 1px solid var(--ui-line);
+  border-radius: var(--ui-radius-sm);
+  background: #fff;
+}
+.modern-ui .legacy-page.adhdity-seo details.seo-more > summary {
+  padding: 16px 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.modern-ui .legacy-page.adhdity-seo details.seo-more > section {
+  padding: 0 20px 8px;
+}
+
+/* How it works: icons on steps and levels, quick answers folded. */
+.modern-ui .method-icon {
+  display: block;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 12px;
+}
+.modern-ui .method-flow li > .method-icon {
+  margin-bottom: 14px;
+}
+.modern-ui .method-faq {
+  margin: 32px 0;
+  border: 1px solid var(--ui-line);
+  border-radius: var(--ui-radius-sm);
+  background: #fff;
+}
+.modern-ui .method-faq > summary {
+  padding: 16px 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.modern-ui .method-faq .meal-help {
+  padding: 0 20px 12px;
+}
+.modern-ui .method-faq .meal-help > h2 {
+  display: none;
+}
+.modern-ui .method-icon {
+  margin-inline: 0;
+  align-self: flex-start;
+}
+
+/* Own flat icons, same Twemoji-style palette as the food grid. */
+.modern-ui .home-reading-links > a {
+  padding-left: 60px;
+}
+.modern-ui .reading-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+}
+.modern-ui .seo-hero .hero-icon {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin-bottom: 12px;
+}
+.modern-ui .seo-hero .hero-icon {
+  margin-inline: 0 auto;
+  margin-right: auto;
+  align-self: flex-start;
+}

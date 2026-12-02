@@ -263,6 +263,42 @@ const output = pages.map((p) => {
         .children("span")
         .wrapAll('<div class="recipe-directory-tags"></div>');
       $(".seo-hero").after($("#meal-list"));
+      const ICONS = [
+        [/egg/i, "1f95a"], [/cheese|quesadilla/i, "1f9c0"], [/yogurt|milk/i, "1f95b"],
+        [/peanut|apple/i, "1f95c"], [/tuna|fish|salmon/i, "1f41f"], [/tomato/i, "1f345"],
+        [/rice/i, "1f35a"], [/pasta|noodle|spaghetti/i, "1f35d"], [/potato|hash/i, "1f954"],
+        [/bacon|ham|sausage/i, "1f953"], [/chicken|turkey/i, "1f357"], [/beef|burger/i, "1f969"],
+        [/bean|lentil|chickpea/i, "1fad8"], [/spinach|broccoli|veg|salad|avocado/i, "1f966"],
+        [/toast|wrap|bread|sandwich|roll|crackers|oats/i, "1f35e"],
+      ];
+      recipeLinks.each((_, el) => {
+        const title = $(el).find("h3").text();
+        const hit = ICONS.find(([re]) => re.test(title));
+        $(el).prepend(
+          `<img class="recipe-directory-card__icon" src="/wp-content/emoji/${hit ? hit[1] : "1f35a"}.svg" alt="" width="36" height="36" loading="lazy">`,
+        );
+      });
+    }
+    const HERO_ICON = {
+      "5-minute-meals": "timer",
+      "adhd-breakfast-ideas": "egg-fried",
+      "executive-dysfunction-meals": "battery",
+      "3-ingredient-meals": "basket",
+      "25-easy-adhd-meals": "checklist",
+    }[p.slug];
+    if (HERO_ICON)
+      $(".seo-hero").prepend(
+        `<img class="hero-icon" src="/wp-content/icons/${HERO_ICON}.svg" alt="" width="56" height="56">`,
+      );
+    // Long explanatory sections sit behind one disclosure; the meal list and FAQ stay open.
+    const extra = $(".seo-wrap > section.seo-section")
+      .not("#meal-list, #faq")
+      .filter((_, el) => !/Need more than/i.test($(el).find("h2").first().text()));
+    if (extra.length > 2) {
+      extra.first().before(
+        '<details class="seo-more"><summary>Why these meals work, and how to use them</summary></details>',
+      );
+      $(".seo-more").append(extra);
     }
   } else if (p.slug === "support") {
     styleKind = "ar-support";
