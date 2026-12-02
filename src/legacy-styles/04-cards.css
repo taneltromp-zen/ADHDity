@@ -1,0 +1,327 @@
+/* =============================================================================
+   ADHDity — 04-cards.css
+   Sections: 8. Results Grid · 9. Card Base · 10. Card Pill · 11. Expanded Content
+   ============================================================================= */
+
+
+/* 8. RECIPES APP — Results Grid
+   ============================================================================= */
+
+.adhdity-recipes .ar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 320px));
+  justify-content: center;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+
+/* 9. RECIPES APP — Card Base
+   ============================================================================= */
+
+.adhdity-recipes .ar-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 20px;
+  border: none;
+  padding: 18px 20px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(15,23,42,0.06) !important;
+  transition: transform .18s ease, box-shadow .18s ease;
+  position: relative;
+  min-height: 360px;
+  width: 320px;
+  max-width: 320px;
+}
+
+.adhdity-recipes .ar-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px rgba(0,0,0,0.08);
+}
+
+.adhdity-recipes .ar-card[data-open="true"] {
+  box-shadow: 0 14px 38px rgba(0,0,0,0.10);
+}
+
+.adhdity-recipes .ar-more {
+  display: none;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1.5px solid #F1F5F9;
+  animation: arFadeIn .18s ease;
+}
+
+.adhdity-recipes .ar-card[data-open="true"] .ar-more {
+  display: block;
+}
+
+.adhdity-recipes .ar-card-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+  padding: 10px 18px;
+  font-weight: 600;
+  font-size: 14px;
+  background: #FFFFFF;
+  color: #111827;
+  border: 2px solid #D1D5DB;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all .15s ease;
+}
+
+.adhdity-recipes .ar-card-cta:hover {
+  background: #E5E7EB;
+}
+
+
+/* 10. RECIPES APP — Card Pill Variant
+   ============================================================================= */
+
+.adhdity-recipes .ar-card.ar-card--pill {
+  position: relative;
+  background: #FFFFFF;
+  border-radius: 24px;
+  border: none;
+  padding: 28px 28px 24px;
+  box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+  overflow: hidden;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-wash {
+  display: none;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-brain {
+  margin-bottom: 16px;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-brain__kicker {
+  margin: 0 0 7px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #6B7280;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-brain__pill {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bb, #111827);
+  color: #fff;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-title.ar-card-title--xl {
+  margin: 0 0 14px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-title__emoji {
+  font-size: 34px;
+  line-height: 1;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-stat__label {
+  font-size: 14px;
+  color: #94A3B8;
+  font-weight: 700;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-stat__value {
+  font-size: 16px;
+  font-weight: 500;
+  color: #0F172A;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.adhdity-recipes .ar-card--pill .ar-card-chevron {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  color: rgba(15,23,42,0.22);
+  font-size: 14px;
+}
+
+.adhdity-recipes .ar-card--pill .ar-more {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1.5px solid #F1F5F9;
+}
+
+.adhdity-recipes .ar-card.ar-card--pill[data-open="true"] {
+  box-shadow: 0 16px 44px rgba(15,23,42,0.12);
+}
+
+@media (max-width: 420px) {
+  .adhdity-recipes .ar-card.ar-card--pill { padding: 24px 22px 20px; }
+  .adhdity-recipes .ar-card--pill .ar-card-title.ar-card-title--xl { font-size: 21px; }
+  .adhdity-recipes .ar-card--pill .ar-card-title__emoji { font-size: 62px; }
+}
+
+
+/* 11. RECIPES APP — Card Expanded Content
+   ============================================================================= */
+
+/* ADHD note box */
+.adhdity-recipes .ar-note {
+  background: #FFFFFF;
+  border: 1px solid #EAECF0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  color: #000000;
+  font-size: 15px;
+  line-height: 1.6;
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* Section labels */
+.adhdity-recipes .ar-label {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #9CA3AF;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  background: none;
+  padding: 0;
+  border: 0;
+}
+
+/* Ingredients list */
+.adhdity-recipes .ar-ul {
+  margin: 0 0 14px;
+  padding-left: 18px;
+}
+
+.adhdity-recipes .ar-ul li {
+  margin: 8px 0;
+  font-size: 15.5px;
+  line-height: 1.6;
+  font-weight: 600;
+  color: rgba(20,20,20,.88);
+}
+
+.adhdity-recipes .ar-ul li::marker {
+  color: rgba(20,20,20,.35);
+  font-size: 0.9em;
+}
+
+/* Steps (ordered list — legacy) */
+.adhdity-recipes .ar-ol {
+  margin: 4px 0 16px;
+  padding-left: 20px;
+}
+
+.adhdity-recipes .ar-ol li {
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: rgba(20,20,20,.88);
+  margin: 8px 0;
+}
+
+.adhdity-recipes .ar-ol li::marker {
+  font-weight: 700;
+  color: rgba(20,20,20,.55);
+}
+
+/* Tip box */
+.adhdity-recipes .ar-tip {
+  background: #F0FDF4;
+  border: 1.5px solid #86EFAC;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  color: #14532D;
+  font-size: 14.5px;
+  line-height: 1.6;
+  font-weight: 650;
+}
+
+/* Tag pills */
+.adhdity-recipes .ar-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.adhdity-recipes .ar-tag {
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .02em;
+  border: 1.5px solid;
+  white-space: nowrap;
+  background: #FFFFFF !important;
+  color: rgba(17,24,39,.72) !important;
+  border-color: rgba(17,24,39,.14) !important;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.03);
+}
+
+/* Premium Buttons */
+.ar-premium-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.ar-premium-btn {
+  padding: 10px 16px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.ar-premium-btn:hover {
+  background: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.ar-premium-lock {
+  margin-top: 15px;
+  font-size: 13px;
+  color: #999;
+  text-align: center;
+}

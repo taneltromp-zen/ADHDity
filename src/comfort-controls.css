@@ -1,0 +1,103 @@
+.accessibility-tools {
+  box-sizing: border-box;
+  max-width: 1080px;
+  margin: 24px auto;
+  padding: 22px 24px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #e3ddec;
+  border-radius: 18px;
+  background: #faf8fc;
+  color: #322b3c;
+  text-align: left;
+}
+.accessibility-tools__title {
+  font-size: 16px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.accessibility-tools__intro p {
+  margin: 3px 0 0;
+  color: #51465d;
+  font: inherit;
+}
+.accessibility-tools__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.accessibility-tools__actions > button,
+.accessibility-tools__actions > a {
+  box-sizing: border-box;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid #c4b8d3;
+  border-radius: 12px;
+  background: #fff;
+  color: #44364f;
+  font: inherit;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  cursor: pointer;
+}
+.accessibility-tools__actions svg {
+  flex-shrink: 0;
+}
+.accessibility-tools__actions > a {
+  border-color: transparent;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.accessibility-tools__actions > :hover {
+  background: #f0eaf6;
+}
+.accessibility-tools__actions > :focus-visible {
+  outline: 3px solid #5d4773;
+  outline-offset: 3px;
+}
+.accessibility-tools__actions button[aria-pressed="true"] {
+  background: #e7dcf2;
+  color: #33253f;
+  border-color: #8c75a5;
+}
+.accessibility-tools__state {
+  min-width: 29px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: #f2eef6;
+  color: #51445e;
+  font-size: 12px;
+  font-weight: 650;
+}
+.accessibility-tools button[aria-pressed="true"] .accessibility-tools__state {
+  background: #fff;
+  color: #443052;
+}
+@media (max-width: 1128px) {
+  .accessibility-tools {
+    margin: 24px;
+  }
+}
+@media (max-width: 600px) {
+  .accessibility-tools {
+    margin: 16px;
+    padding: 18px;
+    gap: 14px;
+  }
+  .accessibility-tools__actions {
+    width: 100%;
+    align-items: stretch;
+  }
+  .accessibility-tools__actions > button,
+  .accessibility-tools__actions > a {
+    flex: 1 1 210px;
+  }
+}

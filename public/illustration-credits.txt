@@ -1,0 +1,10 @@
+ADHDity recipe illustrations
+
+Dish layouts and recipe-specific compositions: ADHDity.
+Food motifs reuse the site's self-hosted Twemoji artwork, adapted into serving illustrations.
+Twemoji graphics: Copyright Twitter, Inc. and other contributors.
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/twitter/twemoji
+
+The cat-and-bird favicon is derived from the owner's supplied character artwork.

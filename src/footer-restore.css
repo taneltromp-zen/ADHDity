@@ -1,0 +1,8 @@
+.adhdity-footer__nav--main {
+  align-items: center;
+}
+.adhdity-footer__nav--main > .adhdity-footer__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
