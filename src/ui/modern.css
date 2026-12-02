@@ -1837,3 +1837,29 @@ html.modern-ui body {
   overflow-x: clip;
   overflow-y: visible;
 }
+
+/* WCAG 2.2: focus not obscured (2.4.11) and target size (2.5.8). */
+html {
+  scroll-padding-bottom: 120px;
+  scroll-padding-top: 16px;
+}
+.modern-ui .page-content :where(section, div, article, header, nav, li, details, footer) > a,
+.modern-ui .page-content p > a:only-child {
+  display: inline-block;
+  min-height: 24px;
+  line-height: 1.5;
+}
+.modern-ui input[type="checkbox"],
+.modern-ui input[type="radio"] {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+}
+
+/* Phones: no action bar until a food is chosen. */
+@media (max-width: 760px) {
+  .modern-ui #adhdityTool .picker-layout:not(:has(.ing-btn.selected)) .picker-action {
+    display: none;
+  }
+}
