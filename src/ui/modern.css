@@ -2443,3 +2443,12 @@ body {
   margin-right: auto;
   align-self: flex-start;
 }
+
+/* Reading links sit on the heading's left edge; icon and chevron stay inside the row. */
+.modern-ui .home-reading-links > a {
+  margin-inline: 0;
+  padding-inline: 56px 40px;
+}
+.modern-ui .reading-icon {
+  left: 4px;
+}
