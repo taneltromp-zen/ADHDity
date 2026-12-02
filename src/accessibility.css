@@ -1,0 +1,219 @@
+/* Shared accessibility corrections; recovered owner styles remain intact. */
+html {
+  scroll-padding-top: 24px;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+:where(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid #123e6d !important;
+  outline-offset: 4px !important;
+  box-shadow: 0 0 0 7px #fff !important;
+}
+:where(
+  button,
+  input:not([type="checkbox"]):not([type="radio"]),
+  select,
+  summary
+) {
+  min-height: 44px;
+}
+:where(input, select, textarea) {
+  border-color: #626d5d;
+}
+:where(input, textarea)::placeholder {
+  color: #555c50;
+  opacity: 1;
+}
+:where(nav a) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+:where(p a, li a) {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+button,
+a,
+summary {
+  touch-action: manipulation;
+}
+:where([tabindex="-1"]) {
+  scroll-margin-top: 24px;
+}
+.skip-link {
+  position: fixed;
+  left: 12px;
+  top: -120px;
+  z-index: 100000;
+  padding: 12px 18px;
+  background: #fff;
+  color: #143b24;
+  border: 2px solid #143b24;
+  border-radius: 8px;
+  font:
+    700 16px/1.5 system-ui,
+    sans-serif;
+}
+.skip-link:focus {
+  top: 12px;
+}
+.sitehead nav[aria-label] {
+  color: #4a4d42;
+  flex-wrap: wrap;
+}
+.ar-support__sub {
+  color: #4e5148;
+}
+.ar-supportbtn {
+  background: #174aab;
+}
+.adhdity-recipe,
+.adhdity-seo {
+  --soft: #c6c3bb !important;
+}
+.legacy-page.adhdity-seo details,
+.legacy-page.adhdity-seo details > summary {
+  background: #262a31;
+  color: #f2ece0;
+}
+.adp,
+.adhdity-tool {
+  --text-mid: #4c5045;
+  --accent-mid: #2e583b;
+}
+.original-home .adp .adp-tab[aria-selected="true"] {
+  background: #305b3d;
+  color: #fff;
+}
+.original-home .adp .adp-note,
+.original-home .adp .adp-free-count,
+.original-home .adp .adp-h3 {
+  color: #4c5045;
+}
+.original-home .adp .adp-linkbtn {
+  color: #694514;
+}
+.adp-pw__buy {
+  background: #285637 !important;
+  color: #fff !important;
+  min-height: 44px;
+}
+.premium-page button {
+  background: #285637;
+  color: #fff;
+}
+.accessibility-tools {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+  background: #f5f6f0;
+  color: #243828;
+  font:
+    14px/1.6 system-ui,
+    sans-serif;
+}
+.accessibility-tools button {
+  background: #fff;
+  color: #243828;
+  border: 1px solid #596b53;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font: inherit;
+}
+.accessibility-tools button[aria-pressed="true"] {
+  background: #244c32;
+  color: #fff;
+}
+html[data-less-motion="true"] *,
+html[data-less-motion="true"] *::before,
+html[data-less-motion="true"] *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+html[data-less-motion="true"] img[src$=".gif"] {
+  visibility: hidden !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  img[src$=".gif"] {
+    visibility: hidden !important;
+  }
+}
+@media (forced-colors: active) {
+  button,
+  input,
+  select,
+  summary,
+  .adhdity-step {
+    border: 1px solid ButtonText !important;
+  }
+  [aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -4px;
+  }
+}
+@media (max-width: 480px) {
+  .sitehead {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .sitehead nav[aria-label] {
+    gap: 8px 18px;
+  }
+  .cook-mode {
+    max-height: calc(100dvh - 32px);
+    overflow: auto;
+  }
+}
+
+.legacy-page .ar-support__sub {
+  color: #454a40 !important;
+}
+.legacy-page .ar-supportbtn {
+  background: #174aab !important;
+}
+.page-content a[href^="mailto:"] {
+  color: #254c6b;
+}
+.legacy-page:not(.adhdity-recipe):not(.adhdity-seo)
+  .page-content
+  a:not(.ar-supportbtn) {
+  color: #254c6b;
+}
+.adhdity-recipe .adhdity-recipe__eyebrow {
+  color: #ffe0ae;
+}
+.original-home .adp,
+.adhdity-tool {
+  --accent: #305b3d;
+  --text-soft: #4c5045;
+}
+dialog.adp-pw {
+  --pw-mid: #43483d;
+  --pw-accent: #2e583b;
+  --pw-accent-mid: #254c32;
+  --pw-warm: #694514;
+  --pw-rose: #8e2b29;
+}
+.dialog.adp-pw .adp-pw__help a,
+dialog.adp-pw .adp-pw__help a {
+  color: #174c79;
+}
+/* The support mail link is also a filled button. */
+.legacy-page .page-content a.ar-supportbtn {
+  color: #fff !important;
+}

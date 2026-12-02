@@ -1,0 +1,205 @@
+/* Soft surfaces with dark ink: pastel controls keep readable contrast. */
+:root {
+  --pastel-lilac: #e6ddf5;
+  --pastel-lilac-hover: #dbceef;
+  --pastel-peach: #fbe5d2;
+  --pastel-blue: #e1edf7;
+  --pastel-surface: #f8f5fb;
+  --pastel-ink: #3f334b;
+  --pastel-muted: #554960;
+  --pastel-border: #8b789e;
+}
+.original-home .adp,
+.adp,
+#adhdityTool {
+  --accent: #8b789e !important;
+  --accent-mid: #4d3b60 !important;
+  --accent-light: #f0eaf8 !important;
+  --text-mid: #554960 !important;
+  --text-soft: #554960 !important;
+  --shadow-glow: 0 0 0 4px #e6ddf580 !important;
+}
+#adhdityTool .app::before {
+  background:
+    radial-gradient(ellipse at 20% 0%, #e6ddf52b, transparent 60%),
+    radial-gradient(ellipse at 80% 100%, #fbe5d22b, transparent 60%);
+}
+#adhdityTool .meal-preferences,
+#adhdityTool #resultArea .rc-v2 .needs-block {
+  background: var(--pastel-surface);
+  border-color: #e3dbea;
+}
+#adhdityTool .effort-choices button {
+  color: var(--pastel-ink);
+  border-color: #a293b3;
+}
+#adhdityTool .effort-choices button[aria-pressed="true"] {
+  background: var(--pastel-lilac);
+  border-color: var(--pastel-border);
+  color: var(--pastel-ink);
+  box-shadow: 0 0 0 2px #eee7f7;
+}
+#adhdityTool .effort-choices button span,
+#adhdityTool .effort-choices button[aria-pressed="true"] span,
+#adhdityTool .meal-preferences__heading > span,
+#adhdityTool .preference-toggle small,
+#adhdityTool .extra-preferences summary,
+#adhdityTool .preference-feedback p,
+#adhdityTool #supportReset,
+#adhdityTool .display-settings summary,
+#adhdityTool #resultArea .rc-v2 .recipe-eyebrow,
+#adhdityTool #resultArea .rc-v2 .step-action {
+  color: var(--pastel-muted);
+}
+#adhdityTool .extra-preferences,
+#adhdityTool .preference-feedback {
+  border-color: #ddd2e8;
+}
+#adhdityTool input,
+.adp input {
+  accent-color: #82709a;
+}
+#adhdityTool .cta-btn:not(:disabled),
+#adhdityTool #resultArea .rc-another,
+.original-home .adp .adp-tab[aria-selected="true"],
+.adp .adp-btn:not(:disabled),
+.adp .adp-btn:hover:not(:disabled),
+.premium-page button,
+.premium-page .adp-pw__buy,
+dialog.adp-pw .adp-pw__buy,
+.accessibility-tools button[aria-pressed="true"] {
+  background: var(--pastel-lilac) !important;
+  color: var(--pastel-ink) !important;
+  border-color: var(--pastel-border) !important;
+  box-shadow: 0 3px 12px #6d557b18;
+}
+#adhdityTool .cta-btn:hover:not(:disabled),
+#adhdityTool #resultArea .rc-another:hover,
+.adp .adp-btn:hover:not(:disabled),
+.premium-page button:hover,
+dialog.adp-pw .adp-pw__buy:hover {
+  background: var(--pastel-lilac-hover) !important;
+  color: var(--pastel-ink) !important;
+}
+#adhdityTool .ing-btn.selected {
+  background: #f0eaf8;
+  border-color: var(--pastel-border);
+}
+#adhdityTool .ing-btn .check {
+  background: var(--pastel-lilac);
+  color: var(--pastel-ink);
+}
+#adhdityTool .ing-btn .check svg {
+  stroke: var(--pastel-ink);
+}
+#adhdityTool .selection-info span {
+  color: var(--pastel-ink);
+}
+#adhdityTool #resultArea .rc-v2 .adh-por-toggle {
+  background: #eee7f5;
+  border-color: #ded3e8;
+}
+#adhdityTool #resultArea .rc-v2 .adh-por-toggle button.on {
+  color: var(--pastel-ink);
+}
+#adhdityTool #resultArea .rc-v2 .adhdity-step.is-start .adhdity-step__num,
+#adhdityTool #resultArea .rc-v2 .adhdity-step.is-active .adhdity-step__num,
+#adhdityTool #resultArea .rc-v2 .adhdity-step.is-done .adhdity-step__num,
+.adp .adp-detail li.is-done::before {
+  background: var(--pastel-lilac);
+  color: var(--pastel-ink);
+}
+#adhdityTool #resultArea .rc-v2 .adhdity-step.is-done {
+  background: #f3eef9;
+  border-color: #c5b5d5;
+}
+#adhdityTool #resultArea .rc-v2 .adhdity-step.is-done .adhdity-step__text,
+#adhdityTool #resultArea .rc-v2 .adhdity-progressText {
+  color: var(--pastel-muted);
+}
+#adhdityTool #resultArea .rc-v2 .adhdity-progressBar__fill {
+  background: #9b85b4;
+}
+#adhdityTool .cooking-help button,
+#adhdityTool .cooking-options button,
+#adhdityTool .resume-meal,
+#adhdityTool .reset-support,
+.adp .adp-chip[aria-pressed="true"] {
+  background: var(--pastel-blue);
+  color: #34465a;
+  border-color: #7b8fa3;
+}
+.wordpress-home .recipe-listen-slot .adhdity-listen-btn,
+.wordpress-home .recipe-listen-slot .adhdity-listen-btn.is-active,
+.reader-controls .adhdity-listen-btn.is-active {
+  background: var(--pastel-peach);
+  color: #503b29;
+}
+dialog.adp-pw {
+  --pw-accent: #8b789e;
+  --pw-accent-mid: #4d3b60;
+  --pw-accent-light: #f0eaf8;
+  --pw-mid: #554960;
+}
+dialog.adp-pw .adp-pw__list li::before {
+  background: var(--pastel-lilac);
+  color: var(--pastel-ink);
+}
+.accessibility-tools {
+  background: #f8f5fb;
+  color: var(--pastel-ink);
+}
+.accessibility-tools button {
+  color: var(--pastel-ink);
+  border-color: var(--pastel-border);
+}
+.brand,
+.brand span {
+  color: #51405f;
+}
+.adhdity-recipes .ar-title em {
+  color: #51405f;
+}
+.adhdity-recipe,
+.adhdity-seo {
+  --green: #e6ddf5 !important;
+  --green-dim: #e6ddf51a !important;
+  --green-bdr: #e6ddf56b !important;
+  --amber: #fbe5d2;
+}
+.adhdity-note--green,
+.adhdity-status--green {
+  border-color: #b3a1c7;
+}
+/* Shared page chrome and the remaining editorial accents. */
+body .sitehead .brand,
+body .sitehead .brand span,
+.skip-link {
+  color: var(--pastel-ink);
+}
+.skip-link {
+  border-color: var(--pastel-border);
+}
+.ar-dot--functional {
+  background: var(--pastel-lilac);
+}
+.adhdity-recipe .adhdity-step.is-start {
+  background: #e6ddf50f !important;
+}
+.legacy-page .page-content a.ar-supportbtn {
+  background: var(--pastel-blue) !important;
+  color: #34465a !important;
+  border-color: #7b8fa3 !important;
+}
+.ar-tier input:checked + .ar-tier__content {
+  background: var(--pastel-lilac);
+  color: var(--pastel-ink);
+  border-color: var(--pastel-border);
+}
+.recipe-tools .primary,
+.cook-mode .primary {
+  background: var(--pastel-blue);
+  color: #34465a;
+  border-color: #7b8fa3;
+  box-shadow: 0 3px 12px #6d557b18;
+}

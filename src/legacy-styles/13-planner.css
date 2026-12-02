@@ -1,0 +1,326 @@
+/* =============================================================================
+   ADHDity — adhdity-planner.css
+   Styles for Snippet 3 (Planner). Same tokens as 12-tool.css.
+   Sections: 40. Tokens · 41. Shell & Tabs · 42. Rows & Lists · 43. Meal Detail
+             44. Buttons & Inputs · 45. Grocery · 46. No Energy · 47. Star & Toast
+   ============================================================================= */
+
+
+/* 40. TOKENS
+   The planner sits BELOW .adhdity-tool, so it does not inherit its variables.
+   Same values are repeated here.
+   ============================================================================= */
+
+.adp, .adp-star, .adp-toast {
+  --bg: #FAFAF7; --surface: #FFFFFF; --surface-alt: #F4F3EF; --border: #E9E7E0;
+  --text: #1D1B16; --text-mid: #5C5950; --text-soft: #5C5950;
+  --accent: #4A7C59; --accent-light: #E8F0EA; --accent-mid: #3D6A4A;
+  --warm: #C4882F; --warm-bg: #FEF6EA; --rose: #C0605B; --rose-bg: #FCEEED;
+  --pill-bg: #F0EEE8;
+  --tip-bg: #FFF9EE; --tip-border: #F0DFB8; --tip-text: #8A6D2F;
+  --shadow-sm: 0 1px 3px rgba(29,27,22,.04), 0 4px 12px rgba(29,27,22,.04);
+  --shadow-md: 0 2px 8px rgba(29,27,22,.05), 0 12px 40px rgba(29,27,22,.08);
+  --shadow-glow: 0 0 0 4px rgba(74,124,89,.12);
+  --r: 20px; --r-pill: 60px;
+  --font-body: "DM Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --ease: cubic-bezier(.22,.68,0,1);
+}
+
+
+/* 41. SHELL & TABS
+   ============================================================================= */
+
+.adp {
+  max-width: 600px; margin: 56px auto 0; padding: 0 10px;
+  font-family: var(--font-body); color: var(--text); line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+.adp, .adp * { box-sizing: border-box; }
+.adp button { font-family: inherit; text-transform: none; letter-spacing: normal; }
+
+.adp .adp-title {
+  font-family: var(--font-display); font-size: 1.85rem; font-weight: 700;
+  letter-spacing: -.03em; line-height: 1.2; color: var(--text); margin: 0 0 6px;
+}
+.adp .adp-sub { font-size: 1.05rem; color: var(--text-soft); margin: 0 0 22px; }
+
+.adp .adp-tabs {
+  display: flex; flex-wrap: wrap; gap: 8px; padding: 4px 2px 8px; margin: 0 0 16px;
+}
+
+.adp .adp-tab {
+  flex: 1 1 auto; white-space: nowrap; cursor: pointer; text-align: center;
+  padding: 11px 18px; font-size: .98rem; font-weight: 600; line-height: 1.2;
+  color: var(--text-mid); background: var(--surface);
+  border: 2px solid var(--border); border-radius: var(--r-pill);
+  box-shadow: var(--shadow-sm); transition: all .2s var(--ease);
+}
+.adp .adp-tab:hover { border-color: var(--accent); color: var(--accent-mid); background: var(--surface); }
+.adp .adp-tab[aria-selected="true"] {
+  background: var(--accent); border-color: var(--accent); color: #fff;
+  box-shadow: 0 4px 16px rgba(74,124,89,.25);
+}
+
+.adp .adp-panel {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+  padding: 28px 26px; box-shadow: var(--shadow-md);
+  animation: adpCardIn .35s var(--ease);
+}
+.adp .adp-panel[hidden] { display: none; }
+
+.adp .adp-note { font-size: .98rem; color: var(--text-soft); margin: 0 0 14px; line-height: 1.5; }
+.adp .adp-h3 {
+  display: block; font-size: .78rem; font-weight: 800; text-transform: uppercase;
+  letter-spacing: .12em; color: var(--text-soft); margin: 22px 0 10px;
+}
+
+
+/* 42. ROWS & LISTS
+   ============================================================================= */
+
+.adp .adp-list { list-style: none; margin: 0 0 8px; padding: 0; }
+.adp .adp-list > li { margin: 0; padding: 0; border: 0; }
+.adp .adp-list > li::before { content: none; }
+
+.adp .adp-row {
+  display: flex; align-items: center; gap: 12px;
+  padding: 14px 0; border-bottom: 1px solid var(--surface-alt);
+}
+.adp .adp-list > li:last-child .adp-row { border-bottom: none; }
+
+.adp .adp-row__main { flex: 1 1 auto; min-width: 0; }
+.adp .adp-row__name { display: block; font-size: 1.08rem; font-weight: 700; color: var(--text); line-height: 1.3; }
+.adp .adp-row__meta { display: block; font-size: .9rem; color: var(--text-soft); margin-top: 2px; }
+
+.adp .adp-open {
+  flex: 1 1 auto; min-width: 0; text-align: left; cursor: pointer;
+  background: none; border: 0; padding: 4px 6px; margin: -4px -6px;
+  border-radius: 12px; color: inherit; box-shadow: none; transition: background .18s ease;
+}
+.adp .adp-open:hover { background: var(--surface-alt); }
+.adp .adp-open:hover .adp-row__name { color: var(--accent-mid); }
+
+.adp .adp-chev {
+  display: inline-block; margin-left: 8px; font-size: .8em; color: var(--accent);
+  transition: transform .25s var(--ease);
+}
+.adp .adp-open[aria-expanded="true"] .adp-chev { transform: rotate(180deg); }
+
+.adp .adp-day {
+  flex: 0 0 48px; font-size: .9rem; font-weight: 800; color: var(--accent-mid);
+  background: var(--accent-light); border-radius: 12px; padding: 8px 0; text-align: center;
+}
+
+
+/* 43. MEAL DETAIL (opened meal: tags, steps, tip)
+   Steps copy the look of .tool-step-btn in 12-tool.css.
+   ============================================================================= */
+
+.adp .adp-detail { padding: 6px 0 18px; border-bottom: 1px solid var(--surface-alt); }
+.adp .adp-list > li:last-child .adp-detail { border-bottom: none; }
+
+.adp .adp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+.adp .adp-tag {
+  font-size: .92rem; font-weight: 600; padding: 6px 14px; border-radius: 999px;
+  background: var(--accent-light); color: var(--accent-mid); line-height: 1.2;
+}
+
+.adp .adp-detail ol { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 10px; counter-reset: adpstep; }
+.adp .adp-detail li {
+  counter-increment: adpstep; position: relative; cursor: pointer; margin: 0;
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 14px 15px; border: 1.5px solid #E7E5E4; border-radius: 18px; background: #FFFFFF;
+  font-size: 16px; line-height: 1.55; font-weight: 600; color: var(--text);
+  transition: border-color .18s ease, background .18s ease, transform .18s ease;
+  -webkit-tap-highlight-color: transparent; user-select: none;
+}
+.adp .adp-detail li::before {
+  content: counter(adpstep);
+  flex: 0 0 36px; width: 36px; height: 36px; border-radius: 999px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #F3F4F6; color: #47604C; font-size: 15px; font-weight: 800; line-height: 1;
+}
+.adp .adp-detail li:hover { background: #FCFCFD; border-color: #D7DDE5; transform: translateY(-1px); }
+.adp .adp-detail li.is-done { background: #F4F7FB; border-color: #D4DCE7; color: #5B6472; text-decoration: line-through; text-decoration-thickness: 1.5px; text-decoration-color: #8B95A5; }
+.adp .adp-detail li.is-done::before { content: "✓"; background: #2FA660; color: #FFFFFF; }
+
+.adp .adp-tip {
+  display: flex; gap: 10px; align-items: flex-start; margin: 0 0 12px;
+  background: var(--tip-bg); border: 1.5px solid var(--tip-border); border-radius: 14px;
+  padding: 14px 16px; font-size: .96rem; line-height: 1.55; color: var(--tip-text); font-weight: 600;
+}
+.adp .adp-tip__icon { font-size: 1.15rem; flex-shrink: 0; line-height: 1.4; }
+.adp .adp-detail .adp-note { font-size: .88rem; margin: 0; }
+
+
+/* 44. BUTTONS & INPUTS
+   Primary = .cta-btn look. Ghost = .another-btn look.
+   ============================================================================= */
+
+.adp .adp-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 6px; }
+
+.adp .adp-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 14px 24px; cursor: pointer; text-decoration: none;
+  font-size: 1.02rem; font-weight: 700; line-height: 1.2; letter-spacing: -.01em;
+  color: #fff; background: var(--accent); border: 2px solid var(--accent); border-radius: var(--r-pill);
+  box-shadow: 0 4px 20px rgba(74,124,89,.25); transition: all .25s var(--ease);
+}
+.adp .adp-btn:hover:not([disabled]) { background: var(--accent-mid); border-color: var(--accent-mid); color: #fff; transform: translateY(-2px); }
+.adp .adp-btn:active:not([disabled]) { transform: scale(.98); }
+.adp .adp-btn[disabled] { background: var(--border); border-color: var(--border); color: var(--text-soft); box-shadow: none; cursor: not-allowed; }
+
+.adp .adp-btn--ghost {
+  color: var(--accent-mid); background: var(--accent-light); border-color: transparent; box-shadow: none;
+}
+.adp .adp-btn--ghost:hover:not([disabled]) { background: #DAE9DC; border-color: var(--accent); color: var(--accent-mid); }
+
+.adp .adp-icon {
+  flex: 0 0 auto; width: 42px; height: 42px; padding: 0; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 1rem; line-height: 1; color: var(--text-mid);
+  background: var(--surface); border: 1.5px solid var(--border); border-radius: 12px;
+  box-shadow: none; transition: all .2s var(--ease);
+}
+.adp .adp-icon:hover { border-color: var(--accent); color: var(--accent-mid); background: var(--accent-light); }
+.adp .adp-icon[data-remove]:hover { border-color: var(--rose); color: var(--rose); background: var(--rose-bg); }
+
+.adp .adp-search {
+  width: 100%; margin: 0 0 6px; padding: 15px 16px 15px 48px;
+  font-family: var(--font-body); font-size: 1.02rem; font-weight: 500; color: var(--text);
+  background-color: #FFFFFF;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%234A7C59' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cline x1='20' y1='20' x2='16.2' y2='16.2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: 16px center; background-size: 20px 20px;
+  border: 2px solid #CFCBC0; border-radius: 14px;
+  box-shadow: 0 1px 2px rgba(29,27,22,.06), 0 4px 14px rgba(29,27,22,.06);
+  outline: none; -webkit-appearance: none; appearance: none;
+  transition: border-color .2s var(--ease), box-shadow .2s var(--ease);
+}
+.adp .adp-search:hover { border-color: var(--accent); }
+.adp .adp-search:focus { border-color: var(--accent); box-shadow: var(--shadow-glow), 0 4px 14px rgba(29,27,22,.06); }
+.adp .adp-search::placeholder { color: #8A867C; font-weight: 400; }
+
+.adp .adp-tab:focus-visible, .adp .adp-btn:focus-visible, .adp .adp-icon:focus-visible,
+.adp .adp-open:focus-visible, .adp .adp-chip:focus-visible, .adp-star:focus-visible {
+  outline: 3px solid rgba(74,124,89,.45); outline-offset: 2px;
+}
+
+
+/* 45. GROCERY
+   ============================================================================= */
+
+.adp .adp-check {
+  display: flex; align-items: center; gap: 12px; cursor: pointer;
+  padding: 12px 0; border-bottom: 1px solid var(--surface-alt);
+  font-size: 1.08rem; font-weight: 500; color: var(--text);
+}
+.adp .adp-check input { width: 22px; height: 22px; margin: 0; flex-shrink: 0; accent-color: var(--accent); cursor: pointer; }
+.adp .adp-check small { font-size: .85rem; color: var(--text-soft); font-weight: 600; }
+.adp .adp-check.is-got span { text-decoration: line-through; color: var(--text-soft); }
+
+
+/* 46. NO ENERGY TONIGHT
+   Chips = small .ing-btn look.
+   ============================================================================= */
+
+.adp .adp-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+.adp .adp-chip {
+  cursor: pointer; min-height: 42px; padding: 9px 14px;
+  font-size: .95rem; font-weight: 500; line-height: 1.2; color: var(--text-mid);
+  background: var(--surface); border: 2px solid var(--border); border-radius: var(--r-pill);
+  box-shadow: none; transition: all .2s var(--ease); -webkit-tap-highlight-color: transparent;
+}
+.adp .adp-chip:hover { border-color: var(--accent); background: var(--surface); color: var(--text-mid); }
+.adp .adp-chip[aria-pressed="true"] {
+  background: var(--accent-light); border-color: var(--accent); color: var(--accent-mid);
+  font-weight: 600; box-shadow: var(--shadow-glow);
+}
+
+.adp .adp-pick {
+  margin: 18px 0 4px; padding: 24px 22px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 22px;
+  box-shadow: var(--shadow-sm); animation: adpCardIn .35s var(--ease);
+}
+.adp .adp-pick h3 {
+  font-family: var(--font-display); font-size: 1.5rem; font-weight: 700;
+  letter-spacing: -.02em; line-height: 1.2; margin: 0 0 4px; color: var(--text);
+}
+.adp .adp-pick .adp-row__meta { margin: 0 0 14px; }
+.adp .adp-pick .adp-detail { border-bottom: none; padding-bottom: 0; }
+.adp #adpTiredOut > .adp-note strong { color: var(--warm); }
+
+
+/* 47. STAR BUTTON (on result cards) & TOAST
+   ============================================================================= */
+
+.adp-star {
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+  margin: 4px 0 16px; padding: 9px 16px;
+  font-family: var(--font-body); font-size: .95rem; font-weight: 700; line-height: 1.2;
+  text-transform: none; letter-spacing: normal;
+  color: var(--warm); background: var(--warm-bg);
+  border: 2px solid transparent; border-radius: 999px; box-shadow: none;
+  transition: all .2s var(--ease);
+}
+.adp-star:hover { border-color: var(--warm); color: var(--warm); background: var(--warm-bg); }
+.adp-star[aria-pressed="true"] { color: #fff; background: var(--warm); border-color: var(--warm); }
+
+.adp-toast {
+  position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 9999;
+  padding: 11px 18px; border-radius: 999px;
+  font-family: var(--font-body); font-size: 14px; font-weight: 700;
+  color: #fff; background: var(--text); box-shadow: var(--shadow-md);
+}
+
+
+/* MOBILE
+   ============================================================================= */
+
+@media (max-width: 640px) {
+  .adp { margin-top: 44px; }
+  .adp .adp-tabs { display: grid; grid-template-columns: 1fr 1fr; }
+  .adp .adp-tab { padding: 11px 10px; font-size: .92rem; white-space: normal; }
+  .adp .adp-title { font-size: 1.6rem; }
+  .adp .adp-panel { padding: 22px 18px; border-radius: 20px; }
+  .adp .adp-detail li { gap: 12px; padding: 13px 14px; border-radius: 16px; font-size: 15px; line-height: 1.5; }
+  .adp .adp-detail li::before { flex-basis: 34px; width: 34px; height: 34px; font-size: 14px; }
+  .adp .adp-actions .adp-btn { flex: 1 1 100%; }
+}
+
+@media (max-width: 420px) {
+  .adp .adp-day { flex-basis: 42px; font-size: .82rem; }
+  .adp .adp-detail li { padding: 12px; gap: 10px; font-size: 14.5px; }
+  .adp .adp-detail li::before { flex-basis: 32px; width: 32px; height: 32px; font-size: 13px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .adp *, .adp-star { transition: none !important; animation: none !important; }
+}
+
+/* Own name, so it never overrides the tool's animation */
+@keyframes adpCardIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+
+/* 48. PREMIUM LOCK
+   ============================================================================= */
+
+.adp .adp-locked {
+  text-align: center; padding: 26px 20px;
+  background: var(--warm-bg); border: 2px dashed #EACB94; border-radius: 18px;
+}
+.adp .adp-locked--inline { margin: 0 0 20px; padding: 20px 18px; }
+.adp .adp-locked__title {
+  font-family: var(--font-display); font-size: 1.3rem; font-weight: 700;
+  letter-spacing: -.02em; color: var(--text); margin: 0 0 6px;
+}
+.adp .adp-locked .adp-note { max-width: 420px; margin: 0 auto 16px; }
+.adp .adp-locked .adp-btn { background: var(--warm); border-color: var(--warm); box-shadow: 0 4px 16px rgba(196,136,47,.28); }
+.adp .adp-locked .adp-btn:hover:not([disabled]) { background: #AE7627; border-color: #AE7627; }
+
+.adp .adp-free-count { font-size: .92rem; }
+.adp .adp-linkbtn {
+  background: none; border: 0; padding: 0; margin: 0 0 0 4px; cursor: pointer; box-shadow: none;
+  font: inherit; font-weight: 700; color: var(--warm); text-decoration: underline; text-underline-offset: 3px;
+}
+.adp .adp-linkbtn:hover { color: #AE7627; background: none; }

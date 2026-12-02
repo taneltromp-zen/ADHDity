@@ -1,0 +1,353 @@
+.adhdity-tool .cooking-options {
+  margin: 0 0 22px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  font-size: 15px;
+}
+.adhdity-tool .cooking-options summary,
+.adhdity-tool .cooking-note summary {
+  padding: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.adhdity-tool .cooking-options__body {
+  display: grid;
+  gap: 12px;
+  padding: 0 14px 14px;
+}
+.adhdity-tool .cooking-options label {
+  display: block;
+  line-height: 1.5;
+}
+.adhdity-tool .cooking-options p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-mid);
+}
+.adhdity-tool .cooking-options input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  vertical-align: middle;
+  margin-right: 8px;
+  accent-color: var(--accent-mid);
+}
+.adhdity-tool .cooking-options select,
+.adhdity-tool .cooking-options input[type="number"],
+.adhdity-tool .cooking-note textarea {
+  font: inherit;
+  color: var(--text);
+  background: white;
+  border: 1px solid #a5a295;
+  border-radius: 8px;
+  padding: 10px;
+  width: 100%;
+}
+.adhdity-tool .cooking-options button,
+.adhdity-tool .cooking-help button,
+.adhdity-tool .resume-meal,
+.adhdity-tool .reset-support {
+  min-height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--accent-mid);
+  background: var(--accent-light);
+  color: #264a30;
+  padding: 10px 14px;
+  font: inherit;
+  cursor: pointer;
+}
+.adhdity-tool .cooking-help {
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+.adhdity-tool .cooking-help__focus {
+  width: 100%;
+}
+.adhdity-tool .cooking-note {
+  margin-top: 10px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.adhdity-tool .cooking-note label {
+  display: block;
+  padding: 0 12px 12px;
+  font-size: 14px;
+}
+.adhdity-tool .cooking-note textarea {
+  margin-top: 8px;
+  resize: vertical;
+}
+.adhdity-tool .cooking-note p {
+  margin: 0 12px 8px;
+  font-size: 13px;
+}
+.adhdity-tool .focus-cooking .adhdity-step:not(.is-start):not(.is-active) {
+  display: none !important;
+}
+.adhdity-tool .focus-cooking .rc-desc,
+.adhdity-tool .focus-cooking .rc-tip {
+  display: none;
+}
+.adhdity-tool .recipe-extras {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 12px 0 0;
+  color: var(--text-mid);
+}
+.adhdity-tool .timer-display {
+  font-size: 32px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+.adhdity-tool .cooking-timer__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.adhdity-tool .resume-meal {
+  display: block;
+  width: 100%;
+  margin: 0 0 16px;
+}
+.adhdity-tool .resume-meal[hidden],
+.adhdity-tool .cooking-options[hidden] {
+  display: none;
+}
+html[data-less-motion="true"] .original-home *,
+html[data-less-motion="true"] .adhdity-gnome-container {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+html[data-less-motion="true"] .adhdity-gnome-container {
+  display: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .original-home * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+html[data-less-motion="true"] .adhdity-tool .ing-btn:hover {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .adhdity-gnome-container {
+    display: none !important;
+  }
+}
+/* A short, visible choice next to the action it changes. */
+.adhdity-tool .food-step-title {
+  font: 700 16px var(--font-body);
+  margin: 0 0 14px;
+  color: var(--text);
+}
+.adhdity-tool .meal-preferences {
+  margin: 0 0 20px;
+  padding: 20px;
+  background: #f4f6f1;
+  border: 1px solid #dce5d9;
+  border-radius: 20px;
+  font-size: 15px;
+}
+.adhdity-tool .meal-preferences__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.adhdity-tool .meal-preferences__heading h2 {
+  margin: 0;
+  font: 700 17px var(--font-body);
+}
+.adhdity-tool .meal-preferences__heading > span {
+  color: #59634f;
+  font-size: 13px;
+}
+.adhdity-tool .effort-choices {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.adhdity-tool .effort-choices button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 76px;
+  padding: 10px 4px;
+  border: 1.5px solid #ccd6c8;
+  border-radius: 14px;
+  background: white;
+  color: #293529;
+  cursor: pointer;
+  font: inherit;
+}
+.adhdity-tool .effort-choices button strong {
+  font-size: 15px;
+}
+.adhdity-tool .effort-choices button span {
+  font-size: 12px;
+  color: #586552;
+}
+.adhdity-tool .effort-choices button[aria-pressed="true"] {
+  background: #3d6a4a;
+  border-color: #3d6a4a;
+  color: white;
+  box-shadow: 0 0 0 2px #c8dac8;
+}
+.adhdity-tool .effort-choices button[aria-pressed="true"] span {
+  color: white;
+}
+.adhdity-tool .preference-toggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  cursor: pointer;
+  padding: 8px 0;
+  line-height: 1.4;
+}
+.adhdity-tool .preference-toggle input {
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  accent-color: #3d6a4a;
+}
+.adhdity-tool .preference-toggle span {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.adhdity-tool .preference-toggle strong {
+  font-size: 15px;
+  font-weight: 600;
+}
+.adhdity-tool .preference-toggle small {
+  font-size: 13px;
+  color: #52604d;
+}
+.adhdity-tool .extra-preferences {
+  border-top: 1px solid #dce5d9;
+  margin-top: 4px;
+}
+.adhdity-tool .extra-preferences summary {
+  padding: 13px 0;
+  cursor: pointer;
+  color: #355740;
+  font-weight: 600;
+}
+.adhdity-tool .preference-feedback {
+  border-top: 1px solid #dce5d9;
+  margin-top: 4px;
+  padding-top: 12px;
+}
+.adhdity-tool .preference-feedback p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #3f513c;
+}
+.adhdity-tool #supportReset {
+  border: 0;
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: #355740;
+  padding: 10px 0 0;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.adhdity-tool #supportReset[hidden] {
+  display: none;
+}
+.adhdity-tool .display-settings {
+  margin-top: 22px;
+  background: transparent;
+}
+.adhdity-tool .display-settings summary {
+  font-size: 14px;
+  font-weight: 500;
+  color: #52604d;
+}
+@media (max-width: 420px) {
+  .adhdity-tool .meal-preferences {
+    padding: 16px 12px;
+  }
+  .adhdity-tool .effort-choices button strong {
+    font-size: 14px;
+  }
+}
+.adhdity-tool .rc-timer-shortcut {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid #b8a6ca;
+  background: #f0eaf7;
+  color: #443052;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+.adhdity-tool .cooking-help .cooking-timer {
+  margin-bottom: 12px;
+}
+.adhdity-tool .timer-adjust {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 96px) 44px;
+  gap: 8px;
+  width: min(100%, 200px);
+  align-items: center;
+}
+.adhdity-tool .timer-adjust input {
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+  height: 44px;
+  padding: 8px 4px;
+  border: 1px solid #b8a6ca;
+  border-radius: 10px;
+  background: #fff;
+  color: #443052;
+  text-align: center;
+  font-size: 18px;
+  font-variant-numeric: tabular-nums;
+}
+.adhdity-tool .timer-adjust button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 6px;
+  border: 1px solid #b8a6ca;
+  border-radius: 10px;
+  background: #f0eaf7;
+  color: #443052;
+  font-size: 22px;
+  cursor: pointer;
+}
+.adhdity-tool .timer-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.adhdity-tool .timer-presets[hidden] {
+  display: none;
+}
+.adhdity-tool .timer-presets button {
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid #b8a6ca;
+  border-radius: 10px;
+  background: #faf7fd;
+  color: #443052;
+  font: inherit;
+  cursor: pointer;
+}
+.adhdity-tool .timer-source,
+.adhdity-tool #timerTimeHint {
+  color: #51445e;
+}

@@ -1,0 +1,331 @@
+/* =============================================================================
+   ADHDity — 06-pick-shutdown.css
+   Sections: 13. Empty State · 14. CTA · 15. Pick Mode · 16. Full Shutdown
+             17. Diet Labels · 18. Copy Button & Toast · 19. UI Polish
+   ============================================================================= */
+
+
+/* 13. Empty State
+   ============================================================================= */
+
+.adhdity-recipes .ar-empty { text-align: center; padding: 60px 20px; }
+.adhdity-recipes .ar-empty-title { font-size: 18px; font-weight: 700; color: #374151; }
+.adhdity-recipes .ar-empty-sub { color: #9CA3AF; font-size: 14px; font-weight: 700; }
+
+.adhdity-recipes .ar-reset {
+  margin-top: 16px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 28px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+/* 14. CTA Block
+   ============================================================================= */
+
+.adhdity-recipes .ar-cta {
+  margin-top: 32px;
+  background: #1E1B4B;
+  border-radius: 24px;
+  padding: 34px 28px;
+  text-align: center;
+  color: #fff;
+}
+
+.adhdity-recipes .ar-cta-kicker { margin: 0 0 6px; font-size: 11px; font-weight: 700; opacity: .6; letter-spacing: .12em; text-transform: uppercase; }
+.adhdity-recipes .ar-cta-title { margin: 0 0 10px; font-size: 24px; font-weight: 700; line-height: 1.2; }
+.adhdity-recipes .ar-cta-sub { margin: 0 auto 24px; opacity: .8; font-size: 14px; max-width: 480px; font-weight: 650; }
+
+.adhdity-recipes .ar-cta-btn {
+  background: var(--accent);
+  color: #1E1B4B;
+  border: none;
+  border-radius: 999px;
+  padding: 15px 36px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+/* 15. Pick Mode (Single Recipe)
+   ============================================================================= */
+
+.adhdity-recipes .ar-pick { margin: 8px 0 10px; }
+
+.adhdity-recipes #arPickSlot.is-swap-in {
+  animation: arPickSwapIn .45s cubic-bezier(.2,.9,.2,1);
+}
+
+.adhdity-recipes .ar-pick-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid rgba(17,24,39,0.10);
+}
+
+.adhdity-recipes .ar-pick-btn { border: none; border-radius: 999px; padding: 12px 16px; font-weight: 700; cursor: pointer; }
+
+.adhdity-recipes .ar-pick-link {
+  background: transparent;
+  border: none;
+  padding: 10px 4px;
+  color: rgba(17,24,39,.60);
+  font-weight: 800;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.adhdity-recipes .ar-pick-link:hover { color: rgba(17,24,39,.80); text-decoration: none; }
+
+/* Secondary buttons (Full + Next + Browse) */
+.adhdity-recipes .ar-pick-btn--full,
+.adhdity-recipes .ar-pick-btn--next,
+.adhdity-recipes .ar-browseall {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #F3F4F6;
+  color: #374151;
+  border: 1px solid #E5E7EB;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+.adhdity-recipes .ar-pick-btn--full:hover,
+.adhdity-recipes .ar-pick-btn--next:hover,
+.adhdity-recipes .ar-browseall:hover {
+  background: #E5E7EB;
+  border-color: #D1D5DB;
+}
+
+.adhdity-recipes .ar-pick-btn--full {
+  border-radius: 999px;
+  padding: 14px 18px;
+  font-weight: 800;
+  background: rgba(255,255,255,0.65);
+  border: 1.5px solid rgba(15,23,42,0.16);
+  box-shadow: var(--shadow-soft2);
+}
+
+.adhdity-recipes .ar-pick-btn--full::after {
+  content: "";
+  width: 6px; height: 6px;
+  border-right: 2px solid #374151;
+  border-bottom: 2px solid #374151;
+  transform: rotate(45deg);
+  margin-left: 4px;
+  transition: transform .2s ease;
+}
+
+.adhdity-recipes .ar-pick-btn--full:hover::after { transform: rotate(45deg) translateY(1px); }
+
+/* Mode switches */
+.adhdity-recipes[data-revealed="false"] .ar-panel,
+.adhdity-recipes[data-revealed="false"] .ar-grid,
+.adhdity-recipes[data-revealed="false"] .ar-empty { display: none !important; }
+
+.adhdity-recipes[data-mode="pick"] .ar-panel,
+.adhdity-recipes[data-mode="pick"] .ar-grid { display: none !important; }
+
+.adhdity-recipes[data-mode="browse"] .ar-pick { display: none !important; }
+
+.adhdity-recipes[data-mode="pick"] .ar-wrap { max-width: 760px; padding: 18px 18px 64px; }
+
+.adhdity-recipes[data-mode="pick"] .ar-pick-actions {
+  display: flex; align-items: center; justify-content: center;
+  gap: 14px; margin: 26px 0 18px; border-top: 0; padding-top: 0;
+}
+
+.adhdity-recipes[data-state="1"] .ar-pick-link,
+.adhdity-recipes[data-state="2"] .ar-pick-link,
+.adhdity-recipes[data-state="1"] .ar-pick-btn.ar-pick-btn--full,
+.adhdity-recipes[data-state="2"] .ar-pick-btn.ar-pick-btn--full { display: none !important; }
+
+.adhdity-recipes.is-fullshutdown .ar-pick-link { display: none !important; }
+
+
+/* 16. Full Shutdown Mode
+   ============================================================================= */
+
+.adhdity-recipes.is-fullshutdown { background: var(--fs-bg); }
+.adhdity-recipes.is-fullshutdown .ar-pick-slot { background: transparent; margin-bottom: 20px; }
+
+.adhdity-recipes .ar-fs { padding: 12px 4px 0; position: relative; }
+.adhdity-recipes .ar-fs .ar-copy-btn { top: 16px; right: 16px; z-index: 5; }
+
+.adhdity-recipes .ar-fs__state {
+  display: inline-block; font-size: 16px; font-weight: 700;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: rgba(17, 24, 39, 0.75); margin-bottom: 18px;
+}
+
+.adhdity-recipes .ar-fs__title {
+  margin: 0 0 14px;
+  font-size: clamp(28px, 4.8vw, 44px);
+  line-height: 1.06; letter-spacing: -0.04em;
+  color: var(--fs-ink); font-weight: 700;
+}
+
+.adhdity-recipes .ar-fs__do {
+  margin: 16px 0 16px;
+  font-size: clamp(20px, 4.0vw, 30px);
+  line-height: 1.2; letter-spacing: -0.02em;
+  font-weight: 600; color: var(--fs-ink);
+}
+
+.adhdity-recipes .ar-fs__details { border-top: 1px solid var(--fs-line); padding-top: 16px; margin-top: 10px; }
+.adhdity-recipes .ar-fs__details summary { cursor: pointer; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; color: rgba(17,24,39,.75); list-style: none; }
+.adhdity-recipes .ar-fs__details summary:hover { text-decoration: none; }
+.adhdity-recipes .ar-fs__details summary::-webkit-details-marker { display: none; }
+
+.adhdity-recipes .ar-fs__meta { margin: 12px 0 0; color: var(--fs-muted); font-size: 14px; font-weight: 750; }
+
+.adhdity-recipes .ar-fs__ul { margin: 10px 0 0; padding-left: 18px; }
+.adhdity-recipes .ar-fs__ul li { margin: 8px 0; color: rgba(17,24,39,.86); font-size: 15.5px; line-height: 1.6; font-weight: 600; }
+
+.ar-fs__line { display: block; margin: 0 0 12px; }
+.ar-fs__line:last-child { margin-bottom: 0; }
+
+/* FS Stats — 3-column strip */
+.adhdity-recipes .ar-card-stats.ar-card-stats--fs {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0; background: #F3ECE2; border: 1px solid rgba(20,20,20,.08);
+  border-radius: 14px; overflow: hidden; margin: 10px 0 12px;
+}
+
+.adhdity-recipes .ar-card-stats--fs .ar-card-stat {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 12px 10px; gap: 4px; min-height: 58px;
+}
+
+.adhdity-recipes .ar-card-stats--fs .ar-card-stat + .ar-card-stat { border-left: 1px solid rgba(20,20,20,.10); }
+.adhdity-recipes .ar-card-stats--fs .ar-card-stat__label { font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: none; color: rgba(20,20,20,.60); line-height: 1.1; }
+.adhdity-recipes .ar-card-stats--fs .ar-card-stat__value { font-size: 18px; font-weight: 500; letter-spacing: -0.02em; color: rgba(20,20,20,.92); line-height: 1.05; }
+
+@media (max-width: 420px) {
+  .adhdity-recipes .ar-card-stats--fs .ar-card-stat { padding: 10px 8px; min-height: 54px; }
+  .adhdity-recipes .ar-card-stats--fs .ar-card-stat__value { font-size: 17px; }
+}
+
+/* Hide steps inside Full Shutdown */
+.adhdity-recipes.is-fullshutdown .ar-label + .ar-ol { display: none; }
+.adhdity-recipes.is-fullshutdown .ar-label:has(+ .ar-ol) { display: none; }
+
+/* UI Polish: Full Shutdown "hero card" */
+.adhdity-recipes.is-fullshutdown[data-mode="pick"] .ar-wrap { max-width: 820px; }
+
+.adhdity-recipes.is-fullshutdown #arPickSlot {
+  background: radial-gradient(900px 520px at 10% -10%, var(--wash-1), transparent 55%),
+              radial-gradient(700px 420px at 90% 0%, var(--wash-2), transparent 55%),
+              linear-gradient(180deg, rgba(255,255,255,0.55), rgba(255,255,255,0.25));
+  border: 1px solid rgba(20,20,20,0.08);
+  border-radius: 26px; box-shadow: var(--shadow-soft); padding: 22px 22px 26px;
+}
+
+.adhdity-recipes.is-fullshutdown .ar-fs__state {
+  display: inline-flex; align-items: center; gap: 10px; padding: 10px 14px;
+  border-radius: 999px; background: rgba(224,82,82,0.14); color: #B23A3A;
+  border: 1px solid rgba(224,82,82,0.25); letter-spacing: .10em; font-size: 13px;
+}
+
+.adhdity-recipes.is-fullshutdown .ar-fs__title {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 12px 0 10px;
+}
+
+.adhdity-recipes.is-fullshutdown .ar-fs__title .ar-card-title__emoji { font-size: 64px; }
+.adhdity-recipes.is-fullshutdown .ar-fs__do { margin: 6px 0 8px; font-weight: 700; letter-spacing: -0.02em; }
+
+/* FS stats → 3 pill cards */
+.adhdity-recipes.is-fullshutdown .ar-card-stats.ar-card-stats--fs {
+  background: transparent; border: 0; border-radius: 0; overflow: visible;
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 24px 0 22px;
+}
+
+.adhdity-recipes.is-fullshutdown .ar-card-stats--fs .ar-card-stat {
+  background: rgba(255,255,255,0.70); border: 1px solid rgba(20,20,20,0.08);
+  border-radius: 999px; box-shadow: var(--shadow-soft2); min-height: 56px; padding: 12px 14px; gap: 2px;
+}
+
+.adhdity-recipes.is-fullshutdown .ar-card-stats--fs .ar-card-stat + .ar-card-stat { border-left: none; }
+.adhdity-recipes.is-fullshutdown .ar-card-stats--fs .ar-card-stat__label { font-size: 11px; opacity: .65; }
+.adhdity-recipes.is-fullshutdown .ar-card-stats--fs .ar-card-stat__value { font-size: 16px; font-weight: 500; }
+
+.adhdity-recipes.is-fullshutdown .ar-dietpills { margin: 10px 0 14px; }
+
+.adhdity-recipes.is-fullshutdown .ar-note {
+  background: rgba(255, 255, 255, 0.9); border: 1.5px solid rgba(245, 158, 11, 0.35);
+  border-radius: 16px; box-shadow: 0 10px 26px rgba(15,23,42,0.06); padding: 14px 16px;
+}
+
+.adhdity-recipes.is-fullshutdown .ar-tip { border-radius: 14px; padding: 12px 14px; }
+.adhdity-recipes.is-fs-full-open #arPickSlot { padding-bottom: 22px; }
+
+
+/* 17. Diet Labels
+   ============================================================================= */
+
+.adhdity-recipes .ar-dietpills {
+  display: flex; gap: 18px; flex-wrap: wrap; align-items: center;
+  margin: 12px 0 16px; min-height: 64px;
+}
+
+.adhdity-recipes .ar-dietpill {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 14px; font-weight: 800; letter-spacing: .02em;
+  color: rgba(20,20,20,.75); padding: 0; border: none; background: none;
+}
+
+.adhdity-recipes .ar-dietpill--vegan { color: #2F9E44; }
+.adhdity-recipes .ar-dietpill--gf    { color: #E07C00; }
+.adhdity-recipes .ar-dietpill--lf    { color: #2563EB; }
+
+
+/* 18. Copy Button & Toast
+   ============================================================================= */
+
+.adhdity-recipes .ar-copy-btn {
+  position: absolute; top: 16px; right: 16px; width: 40px; height: 40px;
+  display: flex; align-items: center; justify-content: center;
+  border: 1px solid rgba(15,23,42,0.10); background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(4px); border-radius: 12px; cursor: pointer;
+  box-shadow: 0 6px 18px rgba(15,23,42,0.08);
+  transition: transform .15s ease, background .15s ease, border-color .15s ease, opacity .15s ease;
+  opacity: .9;
+}
+
+.adhdity-recipes .ar-copy-btn:hover { transform: translateY(-1px); background: #F3F4F6; border-color: rgba(15,23,42,0.14); opacity: 1; }
+.adhdity-recipes .ar-copy-btn svg { width: 18px; height: 18px; color: rgba(15,23,42,0.65); }
+
+.adhdity-recipes .ar-copy-toast {
+  position: fixed; left: 50%; bottom: 22px;
+  transform: translateX(-50%) translateY(8px);
+  background: #111827; color: #fff; padding: 12px 16px;
+  border-radius: 999px; font-size: 14px; font-weight: 700;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.25);
+  opacity: 0; pointer-events: none;
+  transition: opacity .18s ease, transform .18s ease;
+  z-index: 99999;
+}
+
+.adhdity-recipes .ar-copy-toast.is-visible { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+
+/* 19. UI Polish Overrides
+   ============================================================================= */
+
+.adhdity-recipes .ar-legitem { display: flex; align-items: center; gap: 6px; }
+.adhdity-recipes .ar-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }

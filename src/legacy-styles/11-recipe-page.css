@@ -1,0 +1,850 @@
+/* =============================================================================
+   ADHDity — 11-recipe-page.css  (Dark Focus Edition)
+   Section: 29. Recipe Detail Page (.adhdity-recipe)
+   Ported from the "7 Dinners for Fried Brains" dark print aesthetic
+   ============================================================================= */
+
+/* ─── Design tokens ────────────────────────────────────────────────────────── */
+.adhdity-recipe {
+  /* Break out of WordPress page container */
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+
+  --bg:        #16181d;
+  --panel:     #1f2228;
+  --panel-2:   #262a31;
+  --panel-3:   #2c313b;
+  --ink:       #f2ece0;
+  --soft:      #a8a59d;
+  --line:      #343842;
+  --amber:     #ffb86b;
+  --amber-dim: rgba(255,184,107,.14);
+  --amber-bdr: rgba(255,184,107,.28);
+  --green:     #8bd17c;
+  --green-dim: rgba(139,209,124,.12);
+  --green-bdr: rgba(139,209,124,.28);
+  --blue:      #7cc3ff;
+  --blue-dim:  rgba(124,195,255,.10);
+  --blue-bdr:  rgba(124,195,255,.22);
+  --shadow:    0 8px 28px rgba(0,0,0,.35);
+  --shadow-sm: 0 2px 10px rgba(0,0,0,.25);
+  --radius:    18px;
+
+  font-family: 'Atkinson Hyperlegible', system-ui, -apple-system, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+.adhdity-recipe * { box-sizing: border-box; }
+
+/* ─── Shell ─────────────────────────────────────────────────────────────────── */
+.adhdity-recipe__shell {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  background: var(--bg);
+  padding: 20px 20px 48px;
+  border-radius: 0;
+}
+
+/* ─── Breadcrumbs ────────────────────────────────────────────────────────────── */
+.adhdity-recipe__crumbs {
+  font-size: 13px;
+  color: var(--soft);
+  margin-bottom: 14px;
+  line-height: 1.4;
+}
+.adhdity-recipe__crumbs a {
+  color: var(--amber);
+  text-decoration: none;
+  transition: opacity .15s;
+}
+.adhdity-recipe__crumbs a:hover { opacity: .75; }
+.adhdity-recipe__crumbs span { margin: 0 6px; color: var(--line); }
+
+/* ─── Hero panel ─────────────────────────────────────────────────────────────── */
+.adhdity-recipe__hero {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+  box-shadow: var(--shadow);
+  margin-bottom: 18px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* subtle amber top-accent bar */
+.adhdity-recipe__hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--amber), rgba(255,184,107,.2));
+}
+
+.adhdity-recipe__eyebrow {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--amber-dim);
+  border: 1px solid var(--amber-bdr);
+  color: var(--amber);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.adhdity-recipe__title {
+  margin: 0 0 20px;
+  font-size: 36px;
+  line-height: 1.0;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.adhdity-recipe__ctaRow { display: flex; flex-wrap: wrap; gap: 10px; }
+.adhdity-recipe__ctaRow--top { margin-bottom: 22px; }
+
+/* ─── Sensory tags ───────────────────────────────────────────────────────────── */
+.adhdity-recipe__sensory {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+  margin-top: 6px;
+}
+.adhdity-recipe__sensory span {
+  background: var(--amber-dim);
+  color: var(--amber);
+  border: 1px solid var(--amber-bdr);
+  padding: 7px 13px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ─── Meta grid ──────────────────────────────────────────────────────────────── */
+.adhdity-recipe__gridmeta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.adhdity-meta {
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+}
+.adhdity-meta__label {
+  font-size: 11px;
+  color: var(--soft);
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+.adhdity-meta__value {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.adhdity-recipe__desc {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--soft);
+  font-weight: 400;
+}
+
+/* ─── Buttons ────────────────────────────────────────────────────────────────── */
+.adhdity-btn {
+  appearance: none;
+  border: none;
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  gap: 8px;
+  min-height: 52px;
+  border-radius: 999px;
+  padding: 0 20px;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease,
+              background .2s ease, opacity .2s ease;
+  font-family: inherit;
+}
+
+.adhdity-btn--primary {
+  background: var(--amber);
+  color: #0c0d10;
+  border: none;
+}
+.adhdity-btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(255,184,107,.30);
+  background: #ffc880;
+}
+
+.adhdity-btn--ghost {
+  background: transparent;
+  color: var(--amber);
+  border: 1.5px solid var(--amber-bdr);
+}
+.adhdity-btn--ghost:hover {
+  background: var(--amber-dim);
+  border-color: rgba(255,184,107,.45);
+}
+
+.adhdity-btn--small {
+  min-height: 44px;
+  padding: 0 16px;
+  background: var(--panel-2);
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+.adhdity-btn--small:hover {
+  background: var(--panel-3);
+  border-color: #45505e;
+}
+
+/* ─── Panels ─────────────────────────────────────────────────────────────────── */
+.adhdity-panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 14px;
+}
+
+.adhdity-panel__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.adhdity-panel h2 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+/* ─── Toggle ─────────────────────────────────────────────────────────────────── */
+.adhdity-toggle {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--soft);
+  cursor: pointer;
+  transition: color .15s;
+}
+.adhdity-toggle:hover { color: var(--amber); }
+.adhdity-toggle input { transform: translateY(2px); accent-color: var(--amber); }
+
+/* ─── Pantry highlight ───────────────────────────────────────────────────────── */
+.adhdity-pantry {
+  background: var(--blue-dim);
+  border: 1px solid var(--blue-bdr);
+  color: var(--blue);
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+/* ─── Lists ──────────────────────────────────────────────────────────────────── */
+.adhdity-list { margin: 0; padding-left: 20px; }
+.adhdity-list li {
+  margin: 0 0 10px;
+  line-height: 1.6;
+  color: var(--soft);
+  font-size: 15px;
+  font-weight: 400;
+}
+.adhdity-list li::marker { color: var(--line); }
+
+/* ─── Notes ──────────────────────────────────────────────────────────────────── */
+.adhdity-note {
+  padding: 12px 14px;
+  border-radius: 12px;
+  margin: 0 0 14px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.adhdity-note--green {
+  background: var(--green-dim);
+  border: 1px solid var(--green-bdr);
+  color: var(--green);
+}
+.adhdity-note--green strong { color: var(--green); font-weight: 800; }
+
+.adhdity-copy   { margin: 0 0 14px; color: var(--soft); line-height: 1.6; font-size: 15px; }
+.adhdity-smallNote { margin: 0; color: var(--soft); line-height: 1.6; font-size: 14px; opacity: .7; }
+
+/* ─── Progress bar ───────────────────────────────────────────────────────────── */
+.adhdity-progressWrap { margin-bottom: 14px; }
+
+.adhdity-progressText,
+.adhdity-cookmode__progressText {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--soft);
+  margin-bottom: 10px;
+  letter-spacing: .04em;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.adhdity-progressText::before,
+.adhdity-cookmode__progressText::before {
+  content: "→";
+  font-weight: 900;
+  opacity: .5;
+  color: var(--amber);
+}
+
+.adhdity-progressBar {
+  width: 100%;
+  height: 8px;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.adhdity-progressBar__fill {
+  width: 25%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--amber), #ffc880);
+  border-radius: 999px;
+  transition: width .28s ease;
+}
+
+/* ─── Steps ──────────────────────────────────────────────────────────────────── */
+.adhdity-steps { display: flex; flex-direction: column; gap: 10px; }
+
+.adhdity-step {
+  width: 100%;
+  display: block;
+  text-align: left;
+  border: 1.5px solid var(--line);
+  background: var(--panel-2);
+  border-radius: 16px;
+  padding: 14px 16px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: border-color .18s, background .18s, transform .16s, box-shadow .18s;
+}
+.adhdity-step:hover {
+  transform: translateY(-1px);
+  background: var(--panel-3);
+  border-color: #45505e;
+}
+
+.adhdity-step__eyebrow {
+  display: none;
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--green);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.adhdity-step__row { display: flex; align-items: center; gap: 12px; }
+.adhdity-step__icon {
+  width: 28px; height: 28px;
+  display: flex; align-items: center; justify-content: center;
+  flex: 0 0 28px; font-size: 26px; line-height: 1;
+}
+.adhdity-step__num {
+  width: 28px; height: 28px; min-width: 28px;
+  display: flex; align-items: center; justify-content: center;
+  flex: 0 0 28px; border-radius: 999px;
+  background: var(--amber); color: #0c0d10;
+  font-size: 13px; font-weight: 800; line-height: 1;
+}
+.adhdity-step__text {
+  font-size: 17px; font-weight: 700;
+  line-height: 1.3; color: var(--ink);
+}
+
+/* State: start */
+.adhdity-step.is-start {
+  background: rgba(139,209,124,.06);
+  border-color: rgba(139,209,124,.22);
+}
+.adhdity-step.is-start .adhdity-step__eyebrow { display: block; }
+.adhdity-step.is-start .adhdity-step__num {
+  background: rgba(139,209,124,.20);
+  color: var(--green);
+}
+
+/* State: active */
+.adhdity-step.is-active {
+  background: rgba(255,184,107,.06);
+  border-color: rgba(255,184,107,.30);
+  box-shadow: 0 0 0 3px rgba(255,184,107,.08);
+}
+.adhdity-step.is-active .adhdity-step__eyebrow { display: block; color: var(--amber); }
+.adhdity-step.is-active .adhdity-step__num { background: var(--amber); color: #0c0d10; }
+
+/* State: done */
+.adhdity-step.is-done {
+  background: var(--panel);
+  border-color: var(--line);
+  opacity: .55;
+}
+.adhdity-step.is-done .adhdity-step__num { background: var(--green); color: #0c0d10; }
+.adhdity-step.is-done .adhdity-step__text {
+  text-decoration: line-through;
+  text-decoration-color: rgba(139,209,124,.5);
+  text-decoration-thickness: 1.5px;
+}
+
+/* ─── Linkbtn ─────────────────────────────────────────────────────────────────── */
+.adhdity-linkbtn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: var(--soft);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: color .15s;
+}
+.adhdity-linkbtn:hover { color: var(--amber); }
+
+/* ─── Accordion ──────────────────────────────────────────────────────────────── */
+.adhdity-accordion {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--panel-2);
+  border-radius: 14px;
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  color: var(--soft);
+  font-family: inherit;
+  transition: background .18s, border-color .18s, color .18s;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.adhdity-accordion::after {
+  content: '+';
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--soft);
+  transition: color .15s, transform .2s;
+}
+.adhdity-accordion.is-open {
+  background: var(--panel-3);
+  border-color: rgba(255,184,107,.25);
+  color: var(--ink);
+}
+.adhdity-accordion.is-open::after {
+  content: '−';
+  color: var(--amber);
+}
+.adhdity-accordion:hover {
+  background: var(--panel-3);
+  border-color: #45505e;
+  color: var(--ink);
+}
+
+.adhdity-accordionBox { display: none; padding-top: 14px; }
+.adhdity-accordionBox.is-open { display: block; }
+
+.adhdity-detailList { margin: 0; padding-left: 20px; }
+.adhdity-detailList li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  color: var(--soft);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+/* ─── Cook mode ──────────────────────────────────────────────────────────────── */
+.adhdity-cookmode {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+  padding: 22px;
+}
+.adhdity-cookmode.is-hidden { display: none; }
+
+.adhdity-cookmode__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.adhdity-cookmode__meta {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .10em;
+  text-transform: uppercase;
+  color: var(--amber);
+  background: var(--amber-dim);
+  border: 1px solid var(--amber-bdr);
+  border-radius: 999px;
+  padding: 7px 12px;
+}
+
+.adhdity-cookmode__title {
+  margin: 0 0 12px;
+  font-size: 32px;
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+}
+
+.adhdity-cookmode__quick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.adhdity-cookmode__quick span {
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 13px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--soft);
+}
+
+.adhdity-cookmode__ingredients {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--soft);
+  margin-bottom: 16px;
+}
+.adhdity-cookmode__ingredients strong {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.adhdity-cookmode__progress { margin-bottom: 18px; }
+
+/* ─── Cook step card ─────────────────────────────────────────────────────────── */
+.adhdity-cookstepCard {
+  min-height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--panel-2);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 28px 24px;
+  margin-bottom: 18px;
+  cursor: pointer;
+  transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* amber glow accent on top */
+.adhdity-cookstepCard::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--amber), rgba(255,184,107,.2));
+}
+
+.adhdity-cookstepCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255,184,107,.25);
+  box-shadow: 0 10px 32px rgba(0,0,0,.35);
+}
+.adhdity-cookstepCard:active { transform: scale(.98); }
+
+.adhdity-cookstepCard__icon {
+  font-size: 52px;
+  line-height: 1;
+  margin-bottom: 16px;
+}
+.adhdity-cookstepCard__label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .10em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 12px;
+}
+.adhdity-cookstepCard__text {
+  font-size: 32px;
+  line-height: 1.15;
+  font-weight: 800;
+  color: var(--ink);
+  max-width: 14ch;
+  letter-spacing: -0.02em;
+}
+
+.adhdity-cookmode__controls { display: flex; gap: 10px; justify-content: space-between; }
+
+/* ─── Recipe navigation ──────────────────────────────────────────────────────── */
+.adhdity-recipe-nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 32px 0 0;
+}
+
+.adhdity-recipe-nav__item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 88px;
+  padding: 18px 20px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--panel);
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform .18s ease, border-color .18s ease,
+              background .18s ease, box-shadow .18s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.adhdity-recipe-nav__item::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(255,184,107,.3), transparent);
+}
+
+.adhdity-recipe-nav__item:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255,184,107,.22);
+  background: var(--panel-2);
+  box-shadow: 0 10px 28px rgba(0,0,0,.35);
+}
+
+.adhdity-recipe-nav__eyebrow {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .10em;
+  text-transform: uppercase;
+  color: var(--soft);
+}
+
+.adhdity-recipe-nav__title {
+  display: block;
+  font-size: 18px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.adhdity-recipe-nav__item--disabled {
+  opacity: .35;
+  pointer-events: none;
+  background: var(--panel-2);
+}
+
+/* ─── Mobile ─────────────────────────────────────────────────────────────────── */
+@media (max-width: 640px) {
+  .adhdity-recipe__shell   { padding: 14px 14px 40px; }
+  .adhdity-recipe__hero,
+  .adhdity-panel,
+  .adhdity-cookmode        { padding: 16px; border-radius: 18px; }
+  .adhdity-recipe__title,
+  .adhdity-cookmode__title { font-size: 28px; }
+  .adhdity-panel h2        { font-size: 24px; }
+  .adhdity-cookstepCard    { min-height: 240px; padding: 22px 20px; }
+  .adhdity-cookstepCard__text { font-size: 26px; }
+  .adhdity-recipe__gridmeta   { grid-template-columns: 1fr 1fr; }
+  .adhdity-recipe__ctaRow,
+  .adhdity-cookmode__controls { flex-direction: column; }
+  .adhdity-btn             { width: 100%; }
+  .adhdity-step__text      { font-size: 16px; }
+  .adhdity-recipe-nav      { grid-template-columns: 1fr; gap: 10px; margin-top: 24px; }
+  .adhdity-recipe-nav__item { min-height: 76px; padding: 16px; border-radius: 16px; }
+  .adhdity-recipe-nav__title { font-size: 16px; }
+}
+
+/* ─── Recipe Listen / voice button (fixed top-right) ─────────────────────────── */
+.adhdity-listen-btn {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 9999;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 18px;
+  border: none;
+  border-radius: 999px;
+  background: #ffb86b;
+  color: #0c0d10;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 4px 20px rgba(255,184,107,.45);
+
+  transition:
+    background .2s ease,
+    transform .2s ease,
+    box-shadow .2s ease;
+}
+
+.adhdity-listen-btn:hover {
+  background: #262a31;
+  border-color: rgba(255,184,107,.35);
+  color: #f2ece0;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 24px rgba(0,0,0,.55);
+}
+
+.adhdity-listen-btn.is-active {
+  background: rgba(255,184,107,.14);
+  border-color: rgba(255,184,107,.45);
+  color: #ffb86b;
+  box-shadow:
+    0 4px 16px rgba(0,0,0,.4),
+    0 0 0 3px rgba(255,184,107,.10);
+}
+
+.adhdity-listen-btn.is-active:hover {
+  background: rgba(255,184,107,.22);
+  border-color: rgba(255,184,107,.65);
+  transform: translateY(-1px);
+}
+
+.adhdity-listen-btn svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+/* Wave animation paths */
+.adhdity-listen-wave {
+  opacity: .3;
+  transition: opacity .3s ease;
+}
+
+.adhdity-listen-btn.is-active .adhdity-listen-wave--1 {
+  opacity: 1;
+  animation: adhdityListenWave 1.4s ease-in-out infinite;
+}
+
+.adhdity-listen-btn.is-active .adhdity-listen-wave--2 {
+  opacity: 1;
+  animation: adhdityListenWave 1.4s ease-in-out .35s infinite;
+}
+
+@keyframes adhdityListenWave {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: .25; }
+}
+
+/* ─── Reading highlight ──────────────────────────────────────────────────────── */
+.adhdity-reading {
+  outline: 2px solid rgba(255,184,107,.55) !important;
+  outline-offset: 4px;
+  border-radius: 6px;
+  background-color: rgba(255,184,107,.06) !important;
+  transition: background-color .2s ease, outline .2s ease;
+}
+
+/* Panels get a glow instead */
+.adhdity-panel.adhdity-reading,
+.adhdity-meta.adhdity-reading {
+  outline-width: 2px;
+  box-shadow: 0 0 0 3px rgba(255,184,107,.12) !important;
+}
+
+@media (max-width: 640px) {
+  .adhdity-listen-btn {
+    top: 14px;
+    right: 14px;
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+/* ─── Elementor container padding reset ─────────────────────────────────────── */
+.elementor-element:has(.adhdity-recipe),
+.elementor-element:has(.adhdity-recipe) > .e-con,
+.e-con:has(.adhdity-recipe) {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Specific element ID fallback for older browsers */
+.elementor-element-363a475,
+.elementor-element-acf5a4f {
+  padding: 0 !important;
+}
+
+/* ─── Elementor container padding overrides ──────────────────────────────────
+   Removes Elementor's default padding that boxes in the recipe on mobile.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+/* Widget container holding .adhdity-recipe */
+.elementor-widget-html:has(.adhdity-recipe),
+.elementor-widget-html:has(.adhdity-recipe) .elementor-widget-container {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Parent e-con / flex container */
+.e-con:has(.adhdity-recipe),
+.e-flex:has(.adhdity-recipe) {
+  --container-default-padding-top: 0px;
+  --container-default-padding-right: 0px;
+  --container-default-padding-bottom: 0px;
+  --container-default-padding-left: 0px;
+  padding: 0 !important;
+}
+
+/* Grandparent container if nested */
+.e-con:has(.adhdity-recipe) > .e-con,
+.e-con:has(.adhdity-recipe) > .elementor-widget-html {
+  padding: 0 !important;
+}

@@ -1,0 +1,45 @@
+{
+  "name": "adhdity-supabase-frontend",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "prepare": "node scripts/prepare-content.mjs",
+    "build": "node scripts/check-env.mjs && node scripts/prepare-content.mjs && vite build && node scripts/prerender.mjs",
+    "preview": "node scripts/serve.mjs",
+    "lint": "eslint .",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "playwright test",
+    "verify:remote": "node scripts/verify-remote.mjs",
+    "generate:database": "node scripts/prepare-content.mjs && node scripts/generate-database.mjs && node scripts/generate-ingredient-database.mjs",
+    "format": "prettier --write src scripts tests *.js *.json",
+    "postbuild": "node scripts/game-postbuild.mjs",
+    "prebuild": "node scripts/prepare-gnome.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.0",
+    "@vercel/analytics": "^2.0.1",
+    "dompurify": "^3.4.17",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sanitize-html": "^2.18.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@electric-sql/pglite": "^0.5.15",
+    "@eslint/js": "^9.39.5",
+    "@playwright/test": "^1.65.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "cheerio": "^1.2.0",
+    "eslint": "^9.39.5",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.14.0",
+    "prettier": "^3.9.10",
+    "vite": "^6.0.0"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
