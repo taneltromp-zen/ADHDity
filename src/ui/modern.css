@@ -2249,3 +2249,113 @@ body {
 .modern-ui .adhdity-listen-btn {
   z-index: 1;
 }
+
+/* Readable text sizes on the home page (nothing under 13px, labels 14px). */
+.modern-ui #adhdityTool .ing-btn .label,
+.modern-ui #adhdityTool .optional-label,
+.modern-ui #adhdityTool .effort-choices button strong,
+.modern-ui #adhdityTool .extra-preferences summary,
+.modern-ui #adhdityTool .nothing-text,
+.modern-ui #adhdityTool .selection-info,
+.modern-ui .adp .adp-tab,
+.modern-ui .app-share summary,
+.modern-ui .app-share :is(a, button),
+.modern-ui .app-footer-shell .legal-links a,
+.modern-ui .accessibility-tools__actions > :is(a, button) {
+  font-size: 14px !important;
+}
+.modern-ui #adhdityTool .effort-choices button span,
+.modern-ui #adhdityTool .preference-toggle small,
+.modern-ui #adhdityTool .preference-feedback p,
+.modern-ui #adhdityTool .nothing-sub,
+.modern-ui .adp .adp-h3,
+.modern-ui .adp small,
+.modern-ui .accessibility-tools__state,
+.modern-ui .accessibility-tools__intro p,
+.modern-ui .app-footer-bottom > p {
+  font-size: 13px !important;
+}
+
+/* Rows that are links must look like links: underlined title, arrow, hover tint. */
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card,
+.modern-ui .home-reading-links > a {
+  position: relative;
+  margin-inline: -12px;
+  padding-inline: 12px;
+  border-radius: var(--ui-radius-sm);
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card h3,
+.modern-ui .home-reading-links > a > strong {
+  text-decoration: underline;
+  text-decoration-color: var(--ui-line);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 5px;
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card:hover,
+.modern-ui .home-reading-links > a:hover {
+  background: rgba(27, 32, 48, 0.05);
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card:active,
+.modern-ui .home-reading-links > a:active {
+  background: rgba(27, 32, 48, 0.09);
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card:hover h3,
+.modern-ui .home-reading-links > a:hover > strong {
+  text-decoration-color: var(--ui-ink);
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card::after,
+.modern-ui .home-reading-links > a::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  align-self: center;
+  justify-self: end;
+  border-top: 2px solid var(--ui-ink);
+  border-right: 2px solid var(--ui-ink);
+  transform: rotate(45deg);
+  transition: transform 0.15s ease;
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card:hover::after,
+.modern-ui .home-reading-links > a:hover::after {
+  transform: translateX(3px) rotate(45deg);
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card {
+  grid-template-columns: minmax(0, 1fr) auto 20px;
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card::after {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+}
+.modern-ui .home-reading-links > a {
+  grid-template-columns: minmax(180px, 1fr) minmax(0, 1.4fr) 20px;
+}
+@media (max-width: 640px) {
+  .modern-ui .adhdity-seo #meal-list .recipe-directory-card,
+  .modern-ui .home-reading-links > a {
+    grid-template-columns: minmax(0, 1fr) 20px;
+  }
+  .modern-ui .adhdity-seo #meal-list .recipe-directory-card::after,
+  .modern-ui .home-reading-links > a::after {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+  }
+}
+/* The tag chips above the list are not filters; show them as plain text. */
+.modern-ui .adhdity-seo .recipe-directory-tags span {
+  background: transparent;
+  border: 0;
+  padding: 0 12px 0 0;
+  color: var(--ui-muted);
+  font-size: 14px;
+}
+.modern-ui .adhdity-seo #meal-list .recipe-directory-card,
+.modern-ui .home-reading-links > a {
+  border-radius: 0;
+}
+.modern-ui #adhdityTool .app-footer,
+.modern-ui #adhdityTool .app-footer p,
+.modern-ui #adhdityTool small {
+  font-size: 13px !important;
+}
