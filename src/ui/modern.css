@@ -1807,10 +1807,13 @@ html.modern-ui body {
     grid-template-columns: 1fr auto;
     align-items: center;
     gap: 4px 12px;
-    margin: 16px -16px 0;
-    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    margin: 16px 0 0;
+    padding: 12px 12px calc(12px + env(safe-area-inset-bottom));
+    border: 1px solid var(--ui-control-line);
+    border-radius: var(--ui-radius-sm);
+    box-shadow: 0 -6px 16px rgba(26, 31, 46, 0.08);
+    background: #fff;
     background: var(--ui-canvas);
-    border-top: 1px solid var(--ui-control-line);
   }
   .modern-ui #adhdityTool .picker-action .selection-info {
     grid-column: 1;
@@ -1819,15 +1822,9 @@ html.modern-ui body {
   }
   .modern-ui #adhdityTool .picker-action .cta-btn {
     grid-column: 2;
-    grid-row: 1 / span 2;
+    grid-row: 1;
     width: auto;
     min-width: 150px;
-    margin: 0;
-  }
-  .modern-ui #adhdityTool .picker-action .clear-btn {
-    grid-column: 1;
-    grid-row: 2;
-    justify-self: start;
     margin: 0;
   }
 }
@@ -1862,4 +1859,45 @@ html {
   .modern-ui #adhdityTool .picker-layout:not(:has(.ing-btn.selected)) .picker-action {
     display: none;
   }
+}
+
+/* Three action types: primary button, secondary outlined button, tertiary text link. */
+.modern-ui #adhdityTool .nothing-btn {
+  margin: 12px 0 0;
+  padding: 14px 16px;
+  border: 1.5px solid var(--ui-ink);
+  border-radius: var(--ui-radius-sm);
+  background: #fff;
+  min-height: 52px;
+  align-items: center;
+}
+.modern-ui #adhdityTool .nothing-btn:hover {
+  background: var(--ui-subtle);
+}
+.modern-ui #adhdityTool .nothing-btn.active {
+  background: var(--ui-peach);
+  padding: 14px 16px;
+}
+.modern-ui #adhdityTool .clear-btn.visible {
+  display: block;
+  margin: 12px auto 0;
+  padding: 8px 12px;
+  min-height: 44px;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  color: var(--ui-ink);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.modern-ui #adhdityTool .clear-btn.visible:hover {
+  background: none;
+  color: var(--ui-ink);
+  text-decoration-thickness: 2px;
+}
+/* Page never scrolls sideways. */
+html,
+body {
+  overflow-x: clip;
 }
