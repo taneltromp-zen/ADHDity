@@ -137,7 +137,11 @@ const output = pages.map((p) => {
         const text = $(node).text().trim();
         if (index === 0) {
           $(node).replaceWith(
-            $('<span class="adhdity-recipe__eyebrow"></span>').text(text),
+            $('<span class="adhdity-recipe__eyebrow"></span>').text(
+              text === text.toUpperCase() && /[A-Z]/.test(text)
+                ? text.charAt(0) + text.slice(1).toLowerCase()
+                : text,
+            ),
           );
           return;
         }

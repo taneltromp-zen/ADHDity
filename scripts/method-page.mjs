@@ -3,7 +3,7 @@ export const METHOD_PAGE = `<div class="method-guide">
 <header class="method-hero"><p class="info-eyebrow">How Meal Rescue works</p>
 <h1>A meal that fits your energy today.</h1>
 <p class="info-lead">Start with what you have. Choose how much cooking feels doable. Get one idea, without a long list to sort through.</p>
-<a class="info-cta" href="/#ingredientGrid">Find a meal →</a>
+<a class="info-cta" href="/#ingredientGrid">Find a meal</a>
 <a class="method-quiet-link" href="#energy-labels">What do the energy labels mean?</a></header>
 <section aria-labelledby="method-start"><h2 id="method-start">From “what can I eat?” to a next step</h2>
 <ol class="method-flow"><li><strong>Choose 1–2 foods</strong><span>Pick from the foods in the meal finder. One is enough.</span></li><li><strong>Make it doable</strong><span>Try No heat, 10 min max or Fewer dishes. These filters are optional.</span></li><li><strong>Try one idea</strong><span>Check everything you need, then follow the steps. Another idea is always available.</span></li></ol></section>

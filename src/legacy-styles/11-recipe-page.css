@@ -321,7 +321,7 @@
 }
 .adhdity-progressText::before,
 .adhdity-cookmode__progressText::before {
-  content: "→";
+  content: "";
   font-weight: 900;
   opacity: .5;
   color: var(--amber);
