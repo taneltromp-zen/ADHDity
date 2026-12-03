@@ -2756,3 +2756,62 @@ html.modern-ui:has(.modern-home) body {
   border: 0;
   color: #10313a;
 }
+
+/* Home v2: soft strokes instead of hard black, steps fit the screen */
+.modern-ui .modern-home {
+  --h-line: #bcdcd8;
+}
+.modern-ui .modern-home #adhdityTool .ing-btn,
+.modern-ui .home-reading-links > a {
+  border: 1.5px solid var(--h-line);
+  box-shadow: 0 3px 0 var(--h-line);
+}
+.modern-ui .modern-home #adhdityTool .ing-btn.selected,
+.modern-ui .modern-home #adhdityTool .ing-btn.selected:hover:not(:disabled) {
+  border-color: #e0a91f;
+  box-shadow: 0 0 0 transparent;
+}
+.modern-ui .modern-home #adhdityTool .meal-preferences,
+.modern-ui .modern-home #adhdityTool .picker-action,
+.modern-ui .modern-home #adhdityTool .effort-choices button {
+  border: 1.5px solid var(--h-line);
+}
+.modern-ui .modern-home #adhdityTool .effort-choices button[aria-pressed="true"] {
+  border-color: #e0a91f;
+}
+.modern-ui .modern-home #adhdityTool .cta-btn:not(:disabled) {
+  border: 0 !important;
+  box-shadow: 0 4px 0 #8f2a21 !important;
+}
+.modern-ui .modern-home #adhdityTool .cta-btn:not(:disabled):active {
+  box-shadow: 0 0 0 #8f2a21 !important;
+}
+.modern-ui .modern-home #adhdityTool .cta-btn:disabled {
+  border: 1.5px dashed #7fb5b1;
+}
+.modern-ui .modern-home .home-how-list {
+  flex-wrap: wrap;
+  overflow: visible;
+  gap: 8px;
+}
+.modern-ui .modern-home .home-how-list li {
+  flex: 1 1 100%;
+  white-space: normal;
+  border: 1.5px solid var(--h-line);
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: 700;
+}
+.modern-ui .modern-home .home-how-list li::before {
+  flex: 0 0 28px;
+}
+@media (min-width: 720px) {
+  .modern-ui .modern-home .home-how-list li {
+    flex: 0 1 auto;
+    border-radius: 999px;
+  }
+}
+.modern-ui .modern-home #adhdityTool .nothing-btn {
+  border: 1.5px solid var(--h-line);
+  box-shadow: none;
+}
