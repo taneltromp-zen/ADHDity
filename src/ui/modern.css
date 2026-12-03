@@ -2508,3 +2508,251 @@ body {
   gap: 4px 20px;
   margin-top: 12px;
 }
+
+/* ==== Home v2: the page is a tactile board. Foods are chunky tiles that press in when chosen. ==== */
+body:has(.modern-home) {
+  --h-bg: #e6f3f1;
+  --h-ink: #10313a;
+  --h-sun: #ffcc4d;
+  --h-coral: #c8382c;
+  --h-teal: #0b8f93;
+  background: var(--h-bg);
+}
+body:has(.modern-home) .app-header {
+  background: transparent;
+}
+.modern-ui .modern-home #adhdityTool .home-intro h1 {
+  font-size: clamp(44px, 9vw, 84px);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  color: var(--h-ink);
+  margin: 0 0 14px;
+}
+.modern-ui .modern-home #adhdityTool .home-lead {
+  font-size: clamp(18px, 2.4vw, 22px);
+  color: var(--h-ink);
+  max-width: 28ch;
+  margin: 0;
+}
+.modern-ui .modern-home #adhdityTool .home-how-link {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--h-ink);
+  font-weight: 700;
+}
+.modern-ui .modern-home #adhdityTool .picker-section-head h2 {
+  font-size: 24px;
+  color: var(--h-ink);
+}
+.modern-ui .modern-home #adhdityTool .picker-section-head p {
+  color: var(--h-ink);
+}
+/* Food tiles */
+.modern-ui .modern-home #adhdityTool .ingredients-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+@media (min-width: 720px) {
+  .modern-ui .modern-home #adhdityTool .ingredients-grid {
+    grid-template-columns: repeat(auto-fill, minmax(116px, 1fr));
+  }
+}
+.modern-ui .modern-home #adhdityTool .ing-btn {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  aspect-ratio: 1 / 1;
+  min-height: 96px;
+  padding: 8px 4px;
+  background: #fff;
+  border: 2px solid var(--h-ink);
+  border-radius: 20px;
+  box-shadow: 0 4px 0 var(--h-ink);
+  color: var(--h-ink);
+  transition:
+    transform 0.08s ease,
+    box-shadow 0.08s ease,
+    background-color 0.08s ease;
+}
+.modern-ui .modern-home #adhdityTool .ing-btn .emoji img {
+  width: 44px;
+  height: 44px;
+}
+.modern-ui .modern-home #adhdityTool .ing-btn .label {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  color: var(--h-ink);
+}
+.modern-ui .modern-home #adhdityTool .ing-btn:hover:not(:disabled) {
+  background: #fffbea;
+}
+.modern-ui .modern-home #adhdityTool .ing-btn.selected {
+  background: var(--h-sun);
+  border-color: var(--h-ink);
+  transform: translateY(4px);
+  box-shadow: 0 0 0 var(--h-ink);
+}
+.modern-ui .modern-home #adhdityTool .ing-btn .check {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+}
+/* Options + action */
+.modern-ui .modern-home #adhdityTool .meal-preferences,
+.modern-ui .modern-home #adhdityTool .picker-action {
+  border: 2px solid var(--h-ink);
+  border-radius: 20px;
+  background: #fff;
+}
+.modern-ui .modern-home #adhdityTool .effort-choices button {
+  border: 2px solid var(--h-ink);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--h-ink);
+}
+.modern-ui .modern-home #adhdityTool .effort-choices button[aria-pressed="true"] {
+  background: var(--h-sun);
+  box-shadow: none;
+}
+.modern-ui .modern-home #adhdityTool .cta-btn:not(:disabled) {
+  background: var(--h-coral) !important;
+  color: #fff !important;
+  border: 2px solid var(--h-ink) !important;
+  border-radius: 16px;
+  box-shadow: 0 4px 0 var(--h-ink) !important;
+  font-size: 18px;
+  font-weight: 700;
+}
+.modern-ui .modern-home #adhdityTool .cta-btn:not(:disabled):active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 var(--h-ink) !important;
+}
+.modern-ui .modern-home #adhdityTool .cta-btn:disabled {
+  border: 2px dashed var(--h-ink);
+  background: transparent;
+  color: var(--h-ink);
+  opacity: 0.7;
+}
+/* How it works: three steps, no paragraphs */
+.modern-ui .modern-home .home-how-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.modern-ui .modern-home .home-how-list li {
+  counter-increment: step;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px 10px 10px;
+  border: 2px solid var(--h-ink);
+  border-radius: 999px;
+  background: #fff;
+}
+.modern-ui .modern-home .home-how-list li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--h-ink);
+  color: #fff;
+  font-weight: 700;
+}
+.modern-ui .modern-home .home-how-list li span {
+  display: none;
+}
+/* Pick by the kind of day: icon tiles, titles only */
+.modern-ui .home-reading-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+@media (min-width: 720px) {
+  .modern-ui .home-reading-links {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.modern-ui .home-reading-links > a {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 0;
+  padding: 16px;
+  min-height: 132px;
+  background: #fff;
+  border: 2px solid var(--h-ink, #10313a);
+  border-radius: 20px;
+  box-shadow: 0 4px 0 var(--h-ink, #10313a);
+}
+.modern-ui .home-reading-links > a::after {
+  display: none;
+}
+.modern-ui .home-reading-links > a:hover {
+  background: #fffbea;
+}
+.modern-ui .home-reading-links .reading-icon {
+  position: static;
+  transform: none;
+  width: 56px;
+  height: 56px;
+}
+.modern-ui .home-reading-links > a strong {
+  font-size: 17px;
+  line-height: 1.2;
+  text-decoration: none;
+  border: 0;
+}
+.modern-ui .home-reading-links > a span {
+  display: none;
+}
+.modern-ui .modern-home #adhdityTool .ing-btn {
+  aspect-ratio: auto;
+  min-height: 108px;
+  padding: 10px 4px 12px;
+  gap: 6px;
+}
+.modern-ui .modern-home #adhdityTool .ing-btn .emoji img {
+  width: 40px;
+  height: 40px;
+}
+.modern-ui .modern-home #adhdityTool .ing-btn .label {
+  font-size: 13px;
+}
+.modern-ui .modern-home #adhdityTool .meal-preferences {
+  padding: 16px;
+}
+.modern-ui .modern-home .home-how-list {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 8px;
+}
+.modern-ui .modern-home .home-how-list li {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  padding: 8px 14px 8px 8px;
+}
+html.modern-ui:has(.modern-home),
+html.modern-ui:has(.modern-home) body {
+  background: #e6f3f1;
+}
+.modern-ui .modern-home #adhdityTool .ing-btn.selected,
+.modern-ui .modern-home #adhdityTool .ing-btn.selected:hover:not(:disabled) {
+  background: #ffcc4d;
+}
+.modern-ui .home-reading h2 {
+  border: 0;
+  color: #10313a;
+}
