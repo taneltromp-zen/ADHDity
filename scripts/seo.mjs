@@ -105,6 +105,9 @@ export function structuredData(page) {
       description: page.description,
       inLanguage: "en",
       isPartOf: { "@id": ORIGIN + "/#website" },
+      datePublished: "2025-06-01",
+      dateModified: "2026-12-07",
+      author: { "@id": ORIGIN + "/#organization" },
     },
   ];
   if (page.path === "/")
@@ -119,6 +122,8 @@ export function structuredData(page) {
       browserRequirements:
         "JavaScript is required for the interactive meal finder.",
       publisher: { "@id": ORIGIN + "/#organization" },
+      datePublished: "2025-06-01",
+      dateModified: "2026-12-07",
     });
   else {
     const items = [

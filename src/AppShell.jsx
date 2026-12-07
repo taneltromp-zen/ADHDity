@@ -162,7 +162,7 @@ export function AppFooter() {
           </nav>
         </div>
         <div className="app-footer-bottom">
-          <p>ADHDity · Practical ideas, not medical advice.</p>
+          <p>ADHDity · Practical ideas, not medical advice. Built for low-energy days. Last updated 7 December 2026.</p>
           <nav className="legal-links" aria-label="Legal information">
             <a href="/privacy/">Privacy</a>
             <a href="/terms/">Terms</a>
