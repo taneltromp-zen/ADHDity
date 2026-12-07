@@ -110,7 +110,15 @@ export function structuredData(page) {
       author: { "@id": ORIGIN + "/#organization" },
     },
   ];
-  if (page.path === "/")
+  if (page.path === "/") {
+    graph.push({
+      "@type": "FAQPage",
+      mainEntity: [
+        { "@type": "Question", name: "What is ADHDity?", acceptedAnswer: { "@type": "Answer", text: "ADHDity is a meal finder for low-energy days. Pick 1–2 foods you have and get a simple meal idea with short steps." } },
+        { "@type": "Question", name: "Does it work for ADHD and autism?", acceptedAnswer: { "@type": "Answer", text: "Yes. It is built for decision fatigue, including ADHD and autistic users. It is not medical treatment." } },
+        { "@type": "Question", name: "Do I need to create an account?", acceptedAnswer: { "@type": "Answer", text: "No. Preferences and saved meals stay on your device. Premium features are optional." } }
+      ]
+    });
     graph.push({
       "@type": "WebApplication",
       "@id": ORIGIN + "/#meal-finder",
@@ -125,7 +133,7 @@ export function structuredData(page) {
       datePublished: "2025-06-01",
       dateModified: "2026-12-07",
     });
-  else {
+  } else {
     const items = [
       { "@type": "ListItem", position: 1, name: "Home", item: ORIGIN + "/" },
     ];

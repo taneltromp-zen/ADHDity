@@ -163,6 +163,11 @@ export function AppFooter() {
         </div>
         <div className="app-footer-bottom">
           <p>ADHDity · Practical ideas, not medical advice. Built for low-energy days. Last updated 7 December 2026.</p>
+          <ul style={{ margin: '8px 0 0', paddingLeft: '18px', fontSize: '0.9em' }}>
+            <li>Pick 1–2 foods you already have.</li>
+            <li>Get one simple meal with short steps.</li>
+            <li>Preferences stay on your device. <a href="https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd" rel="noopener noreferrer">NIH on ADHD</a>.</li>
+          </ul>
           <nav className="legal-links" aria-label="Legal information">
             <a href="/privacy/">Privacy</a>
             <a href="/terms/">Terms</a>
