@@ -163,11 +163,17 @@ export function AppFooter() {
         </div>
         <div className="app-footer-bottom">
           <p>ADHDity · Practical ideas, not medical advice. Built for low-energy days. Last updated 7 December 2026.</p>
-          <ul style={{ margin: '8px 0 0', paddingLeft: '18px', fontSize: '0.9em' }}>
-            <li>Pick 1–2 foods you already have.</li>
-            <li>Get one simple meal with short steps.</li>
-            <li>Preferences stay on your device. <a href="https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd" rel="noopener noreferrer">NIH on ADHD</a>.</li>
-          </ul>
+          <section style={{ marginTop: '16px', fontSize: '0.95em' }}>
+            <h2>What is ADHDity?</h2>
+            <p>ADHDity is a meal finder for low-energy days. Pick one or two foods you already have and get one simple meal idea with short steps. It is built for decision fatigue, including ADHD and autistic users. It is not medical treatment.</p>
+            <h3>How do you use it?</h3>
+            <ol>
+              <li>Choose 1–2 foods from the kitchen list.</li>
+              <li>Set how much cooking feels okay (any, 10 minutes, or no heat).</li>
+              <li>Get one meal with ingredient amounts and short steps.</li>
+            </ol>
+            <p>Preferences and saved meals stay on your device. Some planning features are Premium. <a href="https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd" rel="noopener noreferrer">NIH on ADHD</a>.</p>
+          </section>
           <nav className="legal-links" aria-label="Legal information">
             <a href="/privacy/">Privacy</a>
             <a href="/terms/">Terms</a>
