@@ -258,16 +258,22 @@ export default function ReadAloud({
           </span>
         </button>
       </div>
-      {reading && (
-        <div className="adhdity-gnome-container is-speaking" aria-hidden="true">
-          <img
-            src="/wp-content/themes/twentytwentyfive/img/gnome.gif"
-            className="adhdity-gnome-img"
-            alt=""
-          />
-          <div className="adhdity-gnome-mouth is-talking" />
-        </div>
-      )}
+      {reading &&
+        typeof document !== "undefined" &&
+        createPortal(
+          <div
+            className="adhdity-gnome-container is-speaking"
+            aria-hidden="true"
+          >
+            <img
+              src="/wp-content/themes/twentytwentyfive/img/gnome.gif"
+              className="adhdity-gnome-img"
+              alt=""
+            />
+            <div className="adhdity-gnome-mouth is-talking" />
+          </div>,
+          document.body,
+        )}
       {error && <p role="status">{error}</p>}
     </>
   );

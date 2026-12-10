@@ -132,9 +132,12 @@ html[data-less-motion="true"] .adhdity-gnome-container {
 html[data-less-motion="true"] .adhdity-tool .ing-btn:hover {
   transform: none;
 }
+/* System reduced motion: keep the gnome visible while reading, just still. */
 @media (prefers-reduced-motion: reduce) {
-  .adhdity-gnome-container {
-    display: none !important;
+  .adhdity-gnome-container,
+  .adhdity-gnome-mouth {
+    animation: none !important;
+    transition: none !important;
   }
 }
 /* A short, visible choice next to the action it changes. */
