@@ -1,0 +1,131 @@
+/* Extra mascots, same style as home cat + bird. Decorative only (pseudo-elements, no DOM). */
+.modern-ui .adhdity-seo .seo-section:has(.recipe-directory-grid) > h2,
+.modern-ui .original-method .method-hero,
+.modern-ui .adhdity-recipe__hero { position: relative; }
+
+/* Hub pages: cat peeking over the hero, bird hopping on its head */
+.modern-ui .adhdity-seo .seo-section:has(.recipe-directory-grid) > h2::before {
+  content: ""; position: absolute; right: 24px; top: -83px;
+  width: 92px; height: 54px; background: url(/mascots/cat-peek.svg) center/contain no-repeat;
+  pointer-events: none;
+}
+.modern-ui .adhdity-seo .seo-section:has(.recipe-directory-grid) > h2::after {
+  content: ""; position: absolute; right: 56px; top: -103px;
+  width: 31px; height: 22px; background: url(/mascot-bird.png) center/contain no-repeat;
+  pointer-events: none; animation: mascot-hop 6s ease-in-out infinite;
+}
+/* Method page: same peek on the hero card */
+.modern-ui .original-method .method-hero::before {
+  content: ""; position: absolute; right: 48px; top: -44px;
+  width: 88px; height: 52px; background: url(/mascots/cat-peek.svg) center/contain no-repeat;
+  pointer-events: none;
+}
+/* Recipe page: steaming bowl next to the title */
+.modern-ui .adhdity-recipe__hero::after {
+  content: ""; position: absolute; right: 0; top: -8px;
+  width: 64px; height: 56px; background: url(/mascots/steam-bowl.svg) center/contain no-repeat;
+  pointer-events: none;
+}
+.modern-ui .adhdity-recipe__hero .page-title-actions { margin-right: 76px; }
+/* Recipe: bird lands on the "What you need" panel */
+.modern-ui .adhdity-recipe__shell > section.adhdity-panel:not(#stepsSection) { position: relative; }
+.modern-ui .adhdity-recipe__shell > section.adhdity-panel:not(#stepsSection)::after {
+  content: ""; position: absolute; left: 28px; top: -20px; width: 31px; height: 22px;
+  background: url(/mascot-bird.png) center/contain no-repeat; pointer-events: none;
+  animation: mascot-hop 7s ease-in-out 1s infinite;
+}
+/* Footer: sleeping cat with floating z */
+.modern-ui .app-footer-story { position: relative; }
+.modern-ui .app-footer-story::after {
+  content: ""; display: block; width: 110px; height: 63px; margin-top: 14px;
+  background: url(/mascots/cat-sleep.svg) left bottom/contain no-repeat;
+}
+.modern-ui .app-footer-story::before {
+  content: "z"; position: absolute; left: 108px; bottom: 44px;
+  font: 700 16px/1 system-ui, sans-serif; color: #6b6780;
+  animation: mascot-z 3.2s ease-in-out infinite; pointer-events: none;
+}
+/* Paw trail under hub recipe grid */
+.modern-ui .adhdity-seo .recipe-directory-grid::after {
+  content: ""; display: block; grid-column: 1 / -1; height: 28px; margin-top: 8px;
+  background: url(/mascots/paw.svg) 0 0/22px 22px repeat-x; opacity: .7;
+  -webkit-mask: linear-gradient(90deg, #000 0 140px, transparent 140px);
+          mask: linear-gradient(90deg, #000 0 140px, transparent 140px);
+}
+
+/* Recipe CTA: compact solid button instead of the wide pale bar */
+.modern-ui #startCookModeBtn {
+  width: auto; min-height: 48px; padding: 12px 28px; border: 0; border-radius: 14px;
+  background: #c4473a; color: #fff; font-weight: 700; font-size: 17px;
+  box-shadow: 0 4px 0 #8f2a21; cursor: pointer;
+}
+.modern-ui #startCookModeBtn:hover { background: #b23d31; }
+.modern-ui #startCookModeBtn:active { transform: translateY(2px); box-shadow: 0 2px 0 #8f2a21; }
+
+@keyframes mascot-hop {
+  0%, 70%, 100% { transform: translateY(0) scaleX(1); }
+  76% { transform: translateY(-10px) scaleX(1); }
+  82% { transform: translateY(0) scaleX(-1); }
+  88% { transform: translateY(-6px) scaleX(-1); }
+  94% { transform: translateY(0) scaleX(1); }
+}
+@keyframes mascot-z {
+  0% { transform: translate(0,0) scale(.7); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translate(14px,-26px) scale(1.2); opacity: 0; }
+}
+@media (max-width: 640px) {
+  .modern-ui .adhdity-seo .seo-section:has(.recipe-directory-grid) > h2::before { right: 8px; }
+  .modern-ui .adhdity-seo .seo-section:has(.recipe-directory-grid) > h2::after { right: 40px; }
+  .modern-ui .adhdity-recipe__hero::after { width: 48px; height: 42px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .modern-ui .adhdity-seo .seo-section::after,
+  .modern-ui .adhdity-recipe__shell > section.adhdity-panel::after,
+  .modern-ui .app-footer-story::before { animation: none; }
+}
+html[data-less-motion="true"] .modern-ui .seo-section::after,
+html[data-less-motion="true"] .modern-ui .adhdity-panel::after,
+html[data-less-motion="true"] .modern-ui .app-footer-story::before { animation: none; }
+
+/* "Make 2x" toggle: checkbox and label on one line, centred */
+.modern-ui .adhdity-toggle {
+  display: inline-flex; align-items: center; gap: 10px; margin: 0;
+  font-size: 15px; line-height: 1.3; cursor: pointer;
+}
+.modern-ui .adhdity-toggle input[type="checkbox"] { margin: 0; flex: none; width: 22px; height: 22px; }
+.modern-ui .adhdity-panel__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; }
+
+/* Recipe accordions: breathing room */
+html.modern-ui .adhdity-recipe__shell > details.adhdity-panel {
+  padding: 0 22px !important; margin-block: 0 12px; border-radius: 16px;
+}
+html.modern-ui .adhdity-recipe__shell > details.adhdity-panel > summary {
+  padding: 16px 0 !important; min-height: 56px; font-size: 17px;
+}
+.modern-ui .adhdity-recipe__shell > details.adhdity-panel[open] { padding-bottom: 18px; }
+
+/* Display settings: tidy card, checkbox beside its label */
+.modern-ui #adhdityTool .display-settings {
+  margin-top: 16px; border: 1.5px solid #ddd6d0; border-radius: 14px; background: #fbfaf8; padding: 0 18px;
+}
+.modern-ui #adhdityTool .display-settings > summary {
+  display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 0;
+  font-weight: 700; font-size: 16px; color: #2a2733; cursor: pointer; list-style: none;
+}
+.modern-ui #adhdityTool .display-settings > summary::-webkit-details-marker { display: none; }
+.modern-ui #adhdityTool .display-settings > summary::after {
+  content: "+"; margin-left: auto; width: 28px; height: 28px; border-radius: 50%;
+  display: grid; place-items: center; background: #f2e2dc; color: #8f2a21; font-weight: 700;
+}
+.modern-ui #adhdityTool .display-settings[open] > summary::after { content: "–"; }
+.modern-ui #adhdityTool .display-settings .cooking-options__body { padding: 0 0 16px; }
+.modern-ui #adhdityTool .display-settings .preference-toggle {
+  display: flex; align-items: flex-start; gap: 12px; cursor: pointer;
+}
+.modern-ui #adhdityTool .display-settings .preference-toggle input {
+  flex: none; width: 22px; height: 22px; margin: 2px 0 0;
+}
+.modern-ui #adhdityTool .display-settings .preference-toggle span { display: flex; flex-direction: column; gap: 2px; }
+.modern-ui #adhdityTool .display-settings .preference-toggle strong { font-size: 16px; }
+.modern-ui #adhdityTool .display-settings .preference-toggle small { font-size: 14px; color: #5d5868; line-height: 1.45; }

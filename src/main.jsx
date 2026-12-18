@@ -10,6 +10,7 @@ import "./local-fonts-core.css";
 import "./ui/tokens.css";
 import "./accessibility.css";
 import "./ui/modern.css";
+import "./ui/mascots-extra.css";
 import "./styles.css";
 import "./legacy.css";
 import "./legacy-bridge.css";

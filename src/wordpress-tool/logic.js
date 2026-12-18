@@ -280,7 +280,7 @@ export function initIngredientTool() {
     announce(t("tool.selectionCleared"));
   });
 
-  nothingBtn.addEventListener("click", function () {
+  nothingBtn.addEventListener("click", async function () {
     clearTimeout(ctaScrollTimer);
     selected = {};
     selectedOrder = [];
@@ -296,6 +296,13 @@ export function initIngredientTool() {
     nothingMode = true;
     nothingBtn.classList.add("active");
     nothingBtn.setAttribute("aria-pressed", "true");
+    if (!groceryRuns().length && typeof window.ADHdityEnsureMeals === "function") {
+      try {
+        await window.ADHdityEnsureMeals();
+      } catch {
+        /* falls through to the missing message */
+      }
+    }
     groceryIdx = Math.floor(Math.random() * Math.max(1, groceryRuns().length));
 
     renderGrocery();

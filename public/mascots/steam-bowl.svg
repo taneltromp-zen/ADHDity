@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 70"><style>@keyframes rise{0%{transform:translateY(4px);opacity:0}40%{opacity:1}100%{transform:translateY(-6px);opacity:0}}.s1,.s2,.s3{animation:rise 2.4s ease-in-out infinite}.s2{animation-delay:.8s}.s3{animation-delay:1.6s}@media (prefers-reduced-motion:reduce){.s1,.s2,.s3{animation:none}}</style><g stroke="#22202e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round">
+<path class="s1" d="M28 22 c-6 -6 6 -10 0 -18" fill="none"/><path class="s2" d="M40 22 c-6 -6 6 -10 0 -18" fill="none"/><path class="s3" d="M52 22 c-6 -6 6 -10 0 -18" fill="none"/>
+<path d="M8 34 h64 c0 18 -14 30 -32 30 s-32 -12 -32 -30z" fill="#8fd3cf"/>
+<path d="M8 34 c6 -6 58 -6 64 0" fill="#fff8ec"/>
+<ellipse cx="40" cy="31" rx="10" ry="4" fill="#f8d64e" stroke-width="2.4"/>
+</g></svg>
