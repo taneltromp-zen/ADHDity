@@ -84,7 +84,7 @@
 .modern-ui .adhdity-footer__link[href$="/games/foureyes/"] { position: relative; overflow: visible; }
 .modern-ui .adhdity-footer__link[href$="/games/foureyes/"]::after {
   content: ""; position: absolute; left: calc(100% - 64px); bottom: 2px; width: 34px; height: 40px;
-  background: url(/wp-content/themes/twentytwentyfive/img/gnome.gif) center bottom/contain no-repeat;
+  background: url(/mascots/gnome-small.webp) center bottom/contain no-repeat;
   opacity: 0; transform: translateY(10px) scale(.6); transform-origin: bottom center; pointer-events: none;
   animation: gnome-peek 14s ease-in-out 3s infinite;
 }
@@ -96,3 +96,5 @@
 }
 @media (prefers-reduced-motion: reduce) { .modern-ui .adhdity-footer__link[href$="/games/foureyes/"]::after { animation: none; } }
 html[data-less-motion="true"] .modern-ui .adhdity-footer__link[href$="/games/foureyes/"]::after { animation: none; }
+/* Accessibility statement is already in the footer legal links */
+.modern-ui .accessibility-tools__actions > a[href$="/accessibility/"] { display: none !important; }
