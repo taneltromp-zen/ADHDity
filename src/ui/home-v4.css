@@ -86,3 +86,8 @@
 .modern-ui .original-home .picker-options .preference-toggle input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; }
 .modern-ui .original-home .picker-options .preference-toggle span { display: flex; flex-direction: column; gap: 2px; }
 .modern-ui .original-home .picker-options .preference-toggle small { color: #5d5f74; }
+
+/* Menus always above the mascots */
+.modern-ui .app-header { position: relative; z-index: 100 !important; }
+.modern-ui .lang-switch, .modern-ui .lang-switch [role="listbox"], .modern-ui .app-mobile-menu { z-index: 60; }
+.modern-ui .original-home .home-mascot { position: relative; z-index: 1 !important; }
