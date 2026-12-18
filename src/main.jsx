@@ -100,6 +100,8 @@ if (maybeRedirectToPreferredLocale()) {
 
     // Local vite / missing prerender: boot immediately.
     if (!document.getElementById("root")?.hasChildNodes()) startHome();
+    // "Saved meals" link opens the planner: boot now so it can be shown.
+    if (location.hash === "#adhdityPlanner") startHome();
   } else {
     void import("./app-client.jsx");
   }

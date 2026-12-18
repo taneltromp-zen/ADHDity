@@ -2,24 +2,6 @@
 .modern-ui .adhdity-seo .seo-section:has(.recipe-directory-grid) > h2,
 .modern-ui .original-method .method-hero,
 .modern-ui .adhdity-recipe__hero { position: relative; }
-
-/* Hub pages: cat peeking over the hero, bird hopping on its head */
-.modern-ui .adhdity-seo .seo-section:has(.recipe-directory-grid) > h2::before {
-  content: ""; position: absolute; right: 24px; top: -83px;
-  width: 92px; height: 54px; background: url(/mascots/cat-peek.svg) center/contain no-repeat;
-  pointer-events: none;
-}
-.modern-ui .adhdity-seo .seo-section:has(.recipe-directory-grid) > h2::after {
-  content: ""; position: absolute; right: 56px; top: -103px;
-  width: 31px; height: 22px; background: url(/mascot-bird.png) center/contain no-repeat;
-  pointer-events: none; animation: mascot-hop 6s ease-in-out infinite;
-}
-/* Method page: same peek on the hero card */
-.modern-ui .original-method .method-hero::before {
-  content: ""; position: absolute; right: 48px; top: -44px;
-  width: 88px; height: 52px; background: url(/mascots/cat-peek.svg) center/contain no-repeat;
-  pointer-events: none;
-}
 /* Recipe page: steaming bowl next to the title */
 .modern-ui .adhdity-recipe__hero::after {
   content: ""; position: absolute; right: 0; top: -8px;
@@ -37,11 +19,11 @@
 /* Footer: sleeping cat with floating z */
 .modern-ui .app-footer-story { position: relative; }
 .modern-ui .app-footer-story::after {
-  content: ""; display: block; width: 110px; height: 63px; margin-top: 14px;
-  background: url(/mascots/cat-sleep.svg) left bottom/contain no-repeat;
+  content: ""; display: block; width: 64px; height: 64px; margin-top: 14px;
+  background: url(/mascot-cat.png) left bottom/contain no-repeat;
 }
 .modern-ui .app-footer-story::before {
-  content: "z"; position: absolute; left: 108px; bottom: 44px;
+  content: "z"; position: absolute; left: 66px; bottom: 50px;
   font: 700 16px/1 system-ui, sans-serif; color: #6b6780;
   animation: mascot-z 3.2s ease-in-out infinite; pointer-events: none;
 }
@@ -75,8 +57,6 @@
   100% { transform: translate(14px,-26px) scale(1.2); opacity: 0; }
 }
 @media (max-width: 640px) {
-  .modern-ui .adhdity-seo .seo-section:has(.recipe-directory-grid) > h2::before { right: 8px; }
-  .modern-ui .adhdity-seo .seo-section:has(.recipe-directory-grid) > h2::after { right: 40px; }
   .modern-ui .adhdity-recipe__hero::after { width: 48px; height: 42px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -190,8 +170,7 @@ html[data-less-motion="true"] .modern-ui .ar-support .page-content::after { anim
 .modern-ui main.content-shell > [data-page="about"]::after { background-image: url(/mascots/fishbowl.png); }
 .modern-ui main.content-shell > [data-page="privacy"]::after,
 .modern-ui main.content-shell > [data-page="terms"]::after,
-.modern-ui main.content-shell > [data-page="storage"]::after { background-image: url(/mascots/cat-sleep.svg); width: 120px; height: 70px; animation: none; }
-.modern-ui main.content-shell > [data-page="accessibility"]::after { background-image: url(/mascots/cat-peek.svg); width: 100px; height: 60px; animation: none; }
+.modern-ui main.content-shell > [data-page="storage"]::after { background-image: url(/mascot-cat.png); width: 64px; height: 64px; animation: none; }
 .modern-ui main.content-shell > .sitemap-page::after { background-image: url(/mascots/hourglass-bike.png); animation-name: mascot-ride; }
 .modern-ui main.content-shell > .rotation-page::after { background-image: url(/mascots/steam-bowl.svg); width: 80px; height: 70px; animation: none; }
 .modern-ui main.content-shell > .premium-page::after { background-image: url(/mascots/handstand.png); animation-name: mascot-wobble; }

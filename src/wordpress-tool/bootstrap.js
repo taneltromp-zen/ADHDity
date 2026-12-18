@@ -189,7 +189,12 @@ export async function initializeOriginalTool() {
       root.dataset.mealsReady = "1";
       root.dataset.contentSource = "bundled";
 
-      void import("./planner.js").then((mod) => mod.initPlanner());
+      void import("./planner.js").then((mod) => {
+        mod.initPlanner();
+        if (location.hash === "#adhdityPlanner") {
+          document.getElementById("adhdityPlanner")?.scrollIntoView({ block: "start" });
+        }
+      });
       void loadRecipeDetails(locale).then(async (recipeDetails) => {
         window.__ADHDITY_RECIPE_DETAILS__ = recipeDetails;
         rememberRecipeDetails(recipeDetails);
@@ -207,6 +212,17 @@ export async function initializeOriginalTool() {
     return mealsPromise;
   };
   window.ADHdityEnsureMeals = ensureMeals;
+
+  // "Saved meals" links to #adhdityPlanner: the planner is built after meals
+  // load, so load them now and scroll once it exists.
+  const openPlanner = () => {
+    if (location.hash !== "#adhdityPlanner") return;
+    const el = document.getElementById("adhdityPlanner");
+    if (el) el.scrollIntoView({ block: "start" });
+    else void ensureMeals();
+  };
+  openPlanner();
+  window.addEventListener("hashchange", openPlanner);
 
   // Prefetch catalogs only after a real user gesture (keeps lab TBT low).
   const armPrefetch = () => {
