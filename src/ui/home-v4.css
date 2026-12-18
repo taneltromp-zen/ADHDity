@@ -1,0 +1,88 @@
+/* Home v4 — "ink sticker" style taken from the mascots: navy outline, flat warm fills. */
+.modern-ui .original-home {
+  --ink: #23263b; --tomato: #d9473b; --tomato-d: #b5382e; --sun: #ffe3b8; --sweater: #ef7d2d;
+  --teal: #2bb59a; --paper: #fffdf9;
+}
+/* Hero: words left, big cat + bird right */
+.modern-ui .original-home .home-intro {
+  display: grid !important; grid-template-columns: 1fr auto; align-items: center;
+  gap: 8px 40px; padding: 32px 0 28px !important; border: 0 !important;
+}
+.modern-ui .original-home .home-intro > div { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "h m" "l m"; column-gap: 40px; align-items: center; grid-column: 1 / -1; }
+.modern-ui .original-home .home-intro h1 {
+  grid-area: h; margin: 0 !important; font-family: 'Nunito', system-ui, sans-serif !important;
+  font-weight: 900 !important; font-size: clamp(48px, 7vw, 88px) !important; line-height: .95 !important;
+  letter-spacing: -0.03em; color: var(--ink) !important;
+}
+.modern-ui .original-home .home-lead {
+  grid-area: l; margin: 14px 0 0 !important; max-width: 30ch; font-size: clamp(19px, 2vw, 23px) !important;
+  line-height: 1.4; color: #4d5068 !important;
+}
+.modern-ui .original-home .home-brand--mascot { grid-area: m; margin: 0 !important; }
+.modern-ui .original-home .home-mascot { display: inline-block; transform: scale(2.1); transform-origin: center bottom; margin: 70px 40px 0; }
+.modern-ui .original-home .home-how-link {
+  grid-column: 1 / -1; justify-self: start; display: inline-flex; align-items: center; min-height: 40px;
+  padding: 6px 16px; border: 2px solid var(--ink); border-radius: 999px; background: #fff;
+  color: var(--ink) !important; font-weight: 700; text-decoration: none !important; box-shadow: 0 3px 0 var(--ink);
+}
+.modern-ui .original-home .home-how-link:hover { transform: translateY(-1px); box-shadow: 0 4px 0 var(--ink); }
+
+/* The picker becomes one sticker card */
+.modern-ui .original-home .picker-layout {
+  background: var(--paper) !important; border: 2px solid var(--ink) !important; border-radius: 28px !important;
+  box-shadow: 0 8px 0 var(--ink) !important; padding: 32px !important; gap: 36px !important;
+}
+.modern-ui .original-home .picker-layout::before { display: none !important; }
+.modern-ui .original-home .picker-section-head h2 {
+  font-family: 'Nunito', system-ui, sans-serif !important; font-weight: 900 !important; font-size: 28px !important; color: var(--ink) !important;
+}
+.modern-ui .original-home .ing-btn {
+  background: #fff !important; border: 2px solid var(--ink) !important; border-radius: 18px !important;
+  box-shadow: 0 3px 0 var(--ink) !important; transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.modern-ui .original-home .ing-btn:hover { transform: translateY(-2px); box-shadow: 0 5px 0 var(--ink) !important; }
+.modern-ui .original-home .ing-btn.selected,
+.modern-ui .original-home .ing-btn[aria-pressed="true"] {
+  background: var(--sun) !important; border-color: var(--ink) !important; transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--ink) !important;
+}
+.modern-ui .original-home .ing-btn .label { color: var(--ink) !important; font-weight: 700; }
+.modern-ui .original-home .cta-btn {
+  background: var(--tomato) !important; color: #fff !important; border: 2px solid var(--ink) !important;
+  border-radius: 16px !important; box-shadow: 0 5px 0 var(--ink) !important; font-family: 'Nunito', system-ui, sans-serif !important;
+  font-weight: 900 !important; font-size: 21px !important; min-height: 60px;
+}
+.modern-ui .original-home .cta-btn:hover:not(:disabled) { background: var(--tomato-d) !important; }
+.modern-ui .original-home .cta-btn:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 2px 0 var(--ink) !important; }
+.modern-ui .original-home .cta-btn:disabled { background: #ece6df !important; color: #8a8597 !important; border-color: #c9c2ba !important; box-shadow: none !important; }
+.modern-ui .original-home .nothing-btn {
+  border: 2px dashed #b9b3c4 !important; border-radius: 16px !important; background: transparent !important;
+}
+.modern-ui .original-home .result-area:not(:empty) {
+  border: 2px solid var(--ink) !important; border-radius: 28px !important; box-shadow: 0 8px 0 var(--ink) !important; background: var(--paper) !important;
+}
+@media (max-width: 760px) {
+  .modern-ui .original-home .home-intro > div { grid-template-columns: 1fr; grid-template-areas: "m" "h" "l"; }
+  .modern-ui .original-home .home-mascot { transform: scale(1.3); margin: 24px 0 8px 12px; }
+  .modern-ui .original-home .picker-layout { padding: 20px !important; border-radius: 22px !important; }
+}
+.modern-ui .original-home .effort-choices {
+  display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 8px !important;
+  background: transparent !important; border: 0 !important; padding: 0 !important;
+}
+.modern-ui .original-home .effort-choices button {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 12px !important;
+  background: #fff !important; border: 2px solid var(--ink) !important; border-radius: 14px !important;
+  box-shadow: 0 3px 0 var(--ink) !important; color: var(--ink) !important; text-align: left;
+}
+.modern-ui .original-home .effort-choices button[aria-pressed="true"] {
+  background: var(--sun) !important; transform: translateY(2px); box-shadow: 0 1px 0 var(--ink) !important;
+}
+.modern-ui .original-home .effort-choices button strong { font-size: 15px; color: var(--ink) !important; }
+.modern-ui .original-home .effort-choices button span { font-size: 13px; color: #5d5f74 !important; }
+.modern-ui .original-home .picker-options .preference-toggle {
+  display: flex !important; align-items: flex-start; gap: 12px; margin-top: 16px;
+}
+.modern-ui .original-home .picker-options .preference-toggle input { flex: none; width: 22px; height: 22px; margin: 2px 0 0; }
+.modern-ui .original-home .picker-options .preference-toggle span { display: flex; flex-direction: column; gap: 2px; }
+.modern-ui .original-home .picker-options .preference-toggle small { color: #5d5f74; }
