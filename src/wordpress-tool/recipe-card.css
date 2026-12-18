@@ -1,0 +1,229 @@
+/* Recipe cards keep the recovered brand, with a clearer reading order. */
+.adhdity-tool #resultArea .result-card.rc-v2 {
+  padding: 28px;
+  border-radius: 24px;
+  box-shadow: 0 8px 32px #273b2910;
+}
+.adhdity-tool #resultArea .rc-v2 .recipe-eyebrow {
+  margin: 0 0 10px;
+  color: #466a50;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.adhdity-tool #resultArea .rc-v2 .rc-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px 10px;
+  margin-bottom: 22px;
+}
+.adhdity-tool #resultArea .rc-v2 .rc-head .meal-name {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: clamp(28px, 5vw, 36px);
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.adhdity-tool #resultArea .rc-v2 .rc-head .adp-star {
+  grid-column: 1;
+  grid-row: 2;
+  justify-self: start;
+  margin: 0;
+  min-height: 48px;
+  padding: 12px 16px;
+  font-size: 17px;
+  font-weight: 650;
+}
+.adhdity-tool #resultArea .rc-v2 .recipe-listen-slot {
+  grid-column: 2;
+  grid-row: 2;
+}
+.wordpress-home .recipe-listen-slot .reader-controls {
+  padding: 0;
+  margin: 0;
+}
+.wordpress-home .recipe-listen-slot .adhdity-listen-btn {
+  position: static !important;
+  transform: none;
+  min-height: 48px;
+  padding: 12px 16px;
+  font-size: 17px;
+  box-shadow: none;
+}
+.adhdity-tool #resultArea .rc-v2 .prefs-relaxed {
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fff6e8;
+  border: 1px solid #f0d9b0;
+  color: #5c4a2e;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.adhdity-tool #resultArea .rc-v2 .prefs-relaxed .reset-support {
+  display: inline;
+  margin-left: 0.35em;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--brand, #c45c26);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.adhdity-tool #resultArea .rc-v2 .rc-desc {
+  color: #55584f;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0 0 14px;
+}
+.adhdity-tool #resultArea .rc-v2 .rc-chips {
+  margin-bottom: 24px;
+  gap: 8px;
+}
+.adhdity-tool #resultArea .rc-v2 .needs-block {
+  background: #f5f6f1;
+  border: 1px solid #e3e7dc;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 22px;
+}
+.adhdity-tool #resultArea .rc-v2 .needs-block .rc-ingredients-title {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0;
+}
+.adhdity-tool #resultArea .rc-v2 .adh-por-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 4px;
+  border: 1px solid #dce1d4;
+  background: #e8ecdf;
+  border-radius: 12px;
+}
+.adhdity-tool #resultArea .rc-v2 .adh-por-toggle button {
+  min-height: 48px;
+  padding: 10px;
+  white-space: nowrap;
+  font-size: 16px;
+}
+.adhdity-tool #resultArea .rc-v2 .adh-por-list li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #dfe4d8;
+  font-size: 17px;
+  line-height: 1.5;
+}
+.adhdity-tool #resultArea .rc-v2 .adh-por-list li > span {
+  text-align: right;
+  font-weight: 600;
+}
+.adhdity-tool #resultArea .rc-v2 .adh-por-note,
+.adhdity-tool #resultArea .rc-v2 .recipe-amount-hint {
+  color: #53594c;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 12px 0 0;
+}
+.adhdity-tool #resultArea .rc-v2 .recipe-extras {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #dfe4d8;
+  color: #3c4637;
+}
+.adhdity-tool #resultArea .rc-v2 .recipe-extras strong {
+  display: block;
+  font-size: 16px;
+}
+.adhdity-tool #resultArea .rc-v2 .recipe-extras ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+.adhdity-tool #resultArea .rc-v2 .recipe-extras li {
+  padding: 6px 10px;
+  border: 1px solid #dadfd0;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 16px;
+}
+.adhdity-tool #resultArea .rc-v2 .recipe-extras p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.adhdity-tool #resultArea .rc-v2 .rc-steps .adhdity-panel__head h2 {
+  font-size: 22px;
+  line-height: 1.3;
+}
+.adhdity-tool #resultArea .rc-v2 .recipe-step-hint {
+  margin: 10px 0 16px;
+  color: #62675c;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.adhdity-tool #resultArea .rc-v2 .adhdity-step {
+  min-height: 64px;
+  border-radius: 14px;
+}
+.adhdity-tool #resultArea .rc-v2 .adhdity-step__row {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 8px 14px;
+}
+.adhdity-tool #resultArea .rc-v2 .step-action {
+  display: none;
+  grid-column: 2;
+  padding: 0;
+  margin: 0;
+  color: #366342;
+  font-size: 15px;
+  font-weight: 700;
+}
+.adhdity-tool #resultArea .rc-v2 .is-start .step-action,
+.adhdity-tool #resultArea .rc-v2 .is-active .step-action {
+  display: block;
+}
+.adhdity-tool #resultArea .rc-v2 .cooking-help__focus {
+  font-weight: 600;
+  min-height: 48px;
+}
+.adhdity-tool #resultArea .rc-v2 .rc-tip {
+  background: #fff7e5;
+  border: 1px solid #f2e5c4;
+  border-radius: 14px;
+  margin-top: 24px;
+}
+@media (max-width: 480px) {
+  .adhdity-tool #resultArea .result-card.rc-v2 {
+    padding: 20px 16px;
+  }
+  .adhdity-tool #resultArea .rc-v2 .needs-block {
+    padding: 16px 14px;
+  }
+  .adhdity-tool #resultArea .rc-v2 .rc-head .adp-star {
+    font-size: 16px;
+    padding: 12px 14px;
+  }
+  .wordpress-home .recipe-listen-slot .adhdity-listen-btn {
+    padding: 12px 14px;
+    font-size: 16px;
+  }
+  .adhdity-tool #resultArea .rc-v2 .adh-por-list li {
+    gap: 10px;
+    font-size: 16px;
+  }
+}

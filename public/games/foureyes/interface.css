@@ -1,0 +1,21 @@
+@font-face { font-family: "DM Sans"; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/713ca32c3c8b2ada.woff2') format('woff2'); }
+body { display: block; height: auto; min-height: 100dvh; padding: 0 24px 24px; background: var(--ui-canvas); color: var(--ui-ink); font-family: var(--ui-font); overflow: auto; }
+.game-app-header { max-width: var(--ui-rail); min-height: 88px; margin: 0 auto 28px; padding: 12px 0; border-bottom: 1px solid var(--ui-line); display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.game-app-header img { width: 86px; height: 63px; display: block; object-fit: contain; }
+.game-app-header a { min-height: 44px; display: inline-flex; align-items: center; color: var(--ui-accent-ink); font-size: 14px; text-underline-offset: 4px; }
+main { width: 100%; max-width: var(--ui-rail); margin: auto; }
+#title { color: var(--ui-ink); text-shadow: none; text-align: center; font: 650 clamp(22px,3vw,32px)/1.3 var(--ui-font); letter-spacing: -.025em; margin: 0 0 24px; }
+#canvasWrap { display: block; width: min(1100px,100%,calc((100dvh - 250px) * 2.2)); margin: auto; }
+#gameCanvas { border: 1px solid var(--ui-control-line); border-radius: var(--ui-radius); box-shadow: none; }
+.game-hud-box, #gameTimerBox, #gameTimerBox.urgent { background: #fffef5f0; color: var(--ui-ink); border: 1px solid var(--ui-control-line); border-radius: var(--ui-radius-sm); box-shadow: none; }
+.game-top-btn { background: #ffffffed; color: var(--ui-ink); border: 1px solid var(--ui-control-line); border-radius: var(--ui-radius-sm); box-shadow: none; font-family: var(--ui-font); }
+#gameAccessibility { max-width: 780px; margin: 24px auto; padding: 20px; border: 1px solid var(--ui-line); border-radius: var(--ui-radius); background: var(--ui-surface); color: var(--ui-ink); font-size: 14px; }
+#gameAccessibility button { color: var(--ui-accent-ink); background: var(--ui-accent); border: 1px solid var(--ui-accent-line); border-radius: var(--ui-radius-sm); }
+#gameAccessibility details { border-color: var(--ui-control-line); border-radius: var(--ui-radius-sm); }
+#gameAccessibility a { color: var(--ui-accent-ink); }
+#overlay, #endingCard, #recipeCard { color: var(--ui-ink); background: var(--ui-surface); border-color: var(--ui-line); border-radius: var(--ui-radius-lg); box-shadow: none; }
+#overlay h2, #endingCard h2, #recipeCard h2, #overlay p, #endingCard p, #recipeCard p { color: var(--ui-ink); text-shadow: none; }
+#restartBtn, #endingBtn, #recipeDismiss { color: var(--ui-accent-ink); background: var(--ui-accent); border: 1px solid var(--ui-accent-line); border-radius: var(--ui-radius-sm); min-height: 44px; font-family: var(--ui-font); }
+button:focus-visible, a:focus-visible, canvas:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--ui-focus); outline-offset: 4px; box-shadow: 0 0 0 2px white; }
+@media(max-width:600px) { body { padding: 0 16px 16px; } .game-app-header { margin-bottom: 24px; } #title { font-size: 20px; } #canvasWrap { width: 100%; } #gameAccessibility { padding: 16px; } }
+@media(max-height:500px) and (orientation:landscape) { .game-app-header { display: none; } #title { display: none; } #canvasWrap { width: min(1100px,100%,calc((100dvh - 32px) * 2.2)); } }

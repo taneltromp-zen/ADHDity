@@ -1,0 +1,3913 @@
+{
+  "Fork-Fluffed Water Scramble": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Tuna Flake-and-Press Bowl": {
+    "noHeat": true,
+    "approach": "no-chop",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Chicken Shred-and-Sip Bowl": {
+    "noHeat": false,
+    "approach": "no-chop",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Tiny Beef Crumble Bowl": {
+    "noHeat": false,
+    "approach": "no-chop",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Bread Ribbon Dippers": {
+    "noHeat": false,
+    "approach": "hand-food",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Water-Only Rice Cloud": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Short Pasta Spoon Soup": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Spoon-Out Potato Clouds": {
+    "noHeat": false,
+    "approach": "no-chop",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Cheese Folded Bites": {
+    "noHeat": true,
+    "approach": "hand-food",
+    "amounts": {
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Warm Milk Foam Cup": {
+    "noHeat": false,
+    "approach": "drink",
+    "amounts": {
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Fork-Smoothed Yogurt Cup": {
+    "noHeat": true,
+    "approach": "soft",
+    "amounts": {
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Steam-Soft Onion Petals": {
+    "noHeat": false,
+    "approach": "side",
+    "amounts": {
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Gentle Garlic Spoon Mash": {
+    "noHeat": false,
+    "approach": "side",
+    "amounts": {
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Half-Smashed Bean Bowl": {
+    "noHeat": true,
+    "approach": "no-chop",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "One-Bowl Veg Steam-and-Drain": {
+    "noHeat": false,
+    "approach": "side",
+    "amounts": {
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Tuna Cheese Pick-and-Mix": {
+    "noHeat": true,
+    "approach": "separate",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Tuna Yogurt Two-Pocket Bowl": {
+    "noHeat": true,
+    "approach": "separate",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Tuna Bean Fork Smash": {
+    "noHeat": true,
+    "approach": "no-chop",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Chicken Cheese Roll Bites": {
+    "noHeat": true,
+    "approach": "hand-food",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Chicken Yogurt Fork Salad": {
+    "noHeat": true,
+    "approach": "no-chop",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Chicken Bean Separate Bowl": {
+    "noHeat": true,
+    "approach": "separate",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Bread Cheese Tear-and-Stack": {
+    "noHeat": true,
+    "approach": "hand-food",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Bread Yogurt Dip Strips": {
+    "noHeat": true,
+    "approach": "separate",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Bean Yogurt Marbled Bowl": {
+    "noHeat": true,
+    "approach": "soft",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Cheese Yogurt Scoop Plate": {
+    "noHeat": true,
+    "approach": "separate",
+    "amounts": {
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Peanut Yogurt Thick Dip": {
+    "noHeat": true,
+    "approach": "soft",
+    "amounts": {
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Peanut Milk Spoon Shake": {
+    "noHeat": true,
+    "approach": "drink",
+    "amounts": {
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Peanut Bread Pinch Pockets": {
+    "noHeat": true,
+    "approach": "hand-food",
+    "amounts": {
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Tuna Bread Tear-and-Scoop": {
+    "noHeat": true,
+    "approach": "separate",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Chicken Bread Folded Boats": {
+    "noHeat": true,
+    "approach": "hand-food",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Folded Egg Bread Parcel": {
+    "noHeat": false,
+    "approach": "hand-food",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Rice Egg Steam Scramble": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Pasta Egg Ribbon Soup": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Tuna Egg Steam Cup": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Chicken Egg Soft Fold": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Beef Egg Crumble Cups": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Cheese Egg Steamed Scramble": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Milk Egg Gentle Soup": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Egg Yogurt Separate Bowl": {
+    "noHeat": false,
+    "approach": "separate",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Potato Egg Spoon Scramble": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Onion Egg Water-Pan Fold": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Garlic Egg Gentle Ribbons": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Bean Egg Spoon Bake": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Veg Egg Steam Bowl": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Tomato Egg Pocket Pan": {
+    "noHeat": false,
+    "approach": "one-pan",
+    "amounts": {
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Bean Bread Pinch Boats": {
+    "noHeat": true,
+    "approach": "hand-food",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Make three separate portions or use a larger serving dish. No heating is needed."
+  },
+  "Tomato Bread Soft Spoon Bowl": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Potato Bread Soft Fold": {
+    "noHeat": false,
+    "approach": "hand-food",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Veg Bread Toast Scoops": {
+    "noHeat": false,
+    "approach": "separate",
+    "amounts": {
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Beef Bread Open Pockets": {
+    "noHeat": false,
+    "approach": "hand-food",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Bacon Bread Separate Dunkers": {
+    "noHeat": false,
+    "approach": "separate",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Garlic Bread Steam-Soft Strips": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Onion Bread Spoon Stack": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Rice Cheese Covered Melt": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Rice Milk Quick Spoon Porridge": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Rice Yogurt Cool-Side Bowl": {
+    "noHeat": false,
+    "approach": "separate",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Tuna Rice Soft Spoon Mix": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Chicken Rice Steam Layers": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Bean Rice Spoon Mash": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Veg Rice Two-Zone Bowl": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Tomato Rice Steam Bowl": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Peanut Rice Gloss Bowl": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Bacon Rice Steam-Finish Pan": {
+    "noHeat": false,
+    "approach": "one-pan",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Beef Rice Gentle Simmer": {
+    "noHeat": false,
+    "approach": "one-pan",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Garlic Rice Water-Steam Bowl": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Cheese Pasta Water-Cream Bowl": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Milk Pasta Gentle Pot": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Yogurt Pasta Cool-Fold Bowl": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Tuna Pasta Split Bowl": {
+    "noHeat": false,
+    "approach": "separate",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Chicken Pasta Water-Steam Pot": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Bean Pasta Thick Spoon Soup": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Veg Pasta Same-Pot Supper": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Tomato Pasta No-Drain Pot": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Peanut Pasta Off-Heat Gloss": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Beef Pasta Brothy Pot": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Potato Cheese Open Boats": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Potato Yogurt Cool Dip Plate": {
+    "noHeat": false,
+    "approach": "separate",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Potato Tuna Split Boat": {
+    "noHeat": false,
+    "approach": "separate",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Potato Bean Thick Spoon Bowl": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Potato Veg Separate Steam Bowl": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Potato Milk Fork Mash": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Potato Tomato Steam Stew": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Potato Chicken Shred Boat": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Cheese Bean Steam Melt": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Milk Bean Spoon Soup": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Tomato Bean Open-Pot Bowl": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Peanut Bean Smooth Mash": {
+    "noHeat": false,
+    "approach": "soft",
+    "amounts": {
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Veg Bean Steam Mash": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Cheese Veg Blanket Bowl": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Yogurt Veg Separate Dip Bowl": {
+    "noHeat": false,
+    "approach": "separate",
+    "amounts": {
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Peanut Veg Spoon Coating": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Tomato Veg Soft Pot": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Chicken Veg One-Bowl Supper": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Beef Veg Gentle Steam Pan": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Bacon Bean Soft Pan": {
+    "noHeat": false,
+    "approach": "one-pan",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Bacon Tomato Spoon Pan": {
+    "noHeat": false,
+    "approach": "sequential",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Cheese Tomato Covered Spoon Bowl": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ],
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Peanut Tomato Creamy Pot": {
+    "noHeat": false,
+    "approach": "one-pot",
+    "amounts": {
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ],
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Chicken Tomato Steam Bowl": {
+    "noHeat": false,
+    "approach": "microwave",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. For microwave recipes, prepare one portion at a time and repeat the full heating and standing instructions."
+  },
+  "Chicken Peanut Water-Gloss Pan": {
+    "noHeat": false,
+    "approach": "one-pan",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger pan or work in batches; allow extra time. Follow packet instructions for the larger quantity."
+  },
+  "Pan-Rolled Cheese Spirals": {
+    "noHeat": false,
+    "approach": "rolled-pan",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "novelty": "Rolled bread encloses the filling; existing grilled-cheese recipes use flat sandwiches.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Bean-Crust Toast Squares": {
+    "noHeat": false,
+    "approach": "bean-face-crust",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "novelty": "Bean mash forms the seared outer crust, rather than being spooned onto finished toast.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Oven Tomato Bread Crunches": {
+    "noHeat": false,
+    "approach": "dry-coated-bake",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "tomatoes": [
+        "3 tbsp canned chopped tomatoes, drained",
+        "9 tbsp canned chopped tomatoes, drained"
+      ]
+    },
+    "novelty": "Tomato is baked into a thin coating on torn bread, not served as soup, a dip or soft tomato-soaked bread.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Peanut-Crust Bread Sticks": {
+    "noHeat": false,
+    "approach": "nut-coated-bake",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "novelty": "Peanut butter coats the outside and is baked; existing PB bread recipes use an internal filling or spread.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Layered Milk Bread Bake": {
+    "noHeat": false,
+    "approach": "layered-bread-bake",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "novelty": "An oven-set layered bread bake creates a toasted top, unlike the existing warm milk-toast bowls.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Fork-Formed Chicken Bread Bites": {
+    "noHeat": false,
+    "approach": "bread-bound-bake",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ]
+    },
+    "novelty": "Bread is the binder for baked chicken bites; existing chicken-bread recipes are sandwiches or pressed bread.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Soft Tuna Bread Pinwheels": {
+    "noHeat": true,
+    "approach": "cold-pinwheel",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ]
+    },
+    "novelty": "Flattened bread wraps drained tuna in sliced pinwheels; existing tuna-bread meals are sandwiches or separate scoops.",
+    "familyNote": "Amounts above change for 3 people. Use a larger chilled container or make separate portions."
+  },
+  "Rice Bread Oven Fingers": {
+    "noHeat": false,
+    "approach": "bread-bound-rice-bake",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "novelty": "Bread binds rice into baked hand-food; existing rice-bread recipes scatter crumbs over loose rice.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Potato Bread Oven Nuggets": {
+    "noHeat": false,
+    "approach": "potato-bread-dough",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ]
+    },
+    "novelty": "Mashed potato and bread form baked nuggets, rather than potato served inside bread.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Yogurt-Crust Toast Shards": {
+    "noHeat": false,
+    "approach": "yogurt-crust-bake",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "yogurt": [
+        "2 tbsp thick plain yogurt",
+        "6 tbsp thick plain yogurt"
+      ]
+    },
+    "novelty": "Yogurt is baked into a thin surface coating instead of being a cold spread or dip.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Yogurt Egg Sheet Bake": {
+    "noHeat": false,
+    "approach": "tangy-egg-sheet",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "yogurt": [
+        "75 g thick plain yogurt",
+        "225 g thick plain yogurt"
+      ]
+    },
+    "novelty": "Egg and yogurt are baked into sliceable squares; existing versions are fried eggs with yogurt or warm swirls.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Cut-and-Roll Egg Cheese Sheet": {
+    "noHeat": false,
+    "approach": "egg-sheet-ribbons",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "novelty": "A thin oven sheet is cut into ribbons and rolled; existing cheese-egg recipes are omelettes, scrambles, crisps or mugs.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Pasta Egg Nest Cups": {
+    "noHeat": false,
+    "approach": "oven-pasta-nests",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "novelty": "Pasta and egg form individual oven nests; the existing pasta-egg cake is pressed and fried in a pan.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Tomato Egg Oven Squares": {
+    "noHeat": false,
+    "approach": "tomato-egg-sheet",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "tomatoes": [
+        "75 g canned tomato solids, well drained",
+        "225 g canned tomato solids, well drained"
+      ]
+    },
+    "novelty": "Drained tomato is set into an egg sheet, rather than whole eggs poached in sauce or a stir-fry.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Onion Ring Egg Baskets": {
+    "noHeat": false,
+    "approach": "onion-ring-vessel",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "onion": [
+        "1 large onion",
+        "3 large onions"
+      ]
+    },
+    "novelty": "Intact onion rings act as egg containers, unlike chopped-onion omelettes and pancakes.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Bacon Egg Oven Cups": {
+    "noHeat": false,
+    "approach": "bacon-lined-egg-bake",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ]
+    },
+    "novelty": "Bacon forms the liner for baked egg cups; existing bacon-egg recipes are pan scrambles or fried side-by-side.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Peanut Egg Skillet Flatbread": {
+    "noHeat": false,
+    "approach": "peanut-egg-flatbread",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "novelty": "A thin unsweetened pan flatbread differs from the existing sweet peanut-butter egg mug cake.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Milk Egg Steamed Silk": {
+    "noHeat": false,
+    "approach": "gentle-steamed-custard",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "milk": [
+        "100 ml milk",
+        "300 ml milk"
+      ]
+    },
+    "novelty": "Gentle steaming makes a smooth unsweetened set custard, unlike egg-ribbon soup or a sweet microwave custard.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Beef-Filled Egg Halves": {
+    "noHeat": false,
+    "approach": "stuffed-egg-halves",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ]
+    },
+    "novelty": "Hard-boiled egg whites become serving cups for beef, rather than beef cooked into scrambled egg.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Cheese-Shell Bean Tacos": {
+    "noHeat": false,
+    "approach": "cheese-shell-tacos",
+    "amounts": {
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "novelty": "Cheese is a crisp outer shell, not melted into the beans as a dip or topping.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Potato Cheese Nest Cups": {
+    "noHeat": false,
+    "approach": "potato-nest-bake",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "novelty": "Mashed potato forms a cup around cheese, unlike mixed potato-cheese cakes or cheese-topped potato wedges.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Fridge-Strained Yogurt Cheese": {
+    "noHeat": false,
+    "approach": "fridge-strained-cheese",
+    "amounts": {
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "novelty": "Refrigerated draining transforms yogurt into a thick spread; existing yogurt entries are unstrained bowls or drinks.",
+    "familyNote": "Amounts above change for 3 people. Use a larger chilled container or make separate portions.",
+    "makeAhead": true
+  },
+  "Peanut Yogurt Freezer Bark": {
+    "noHeat": false,
+    "approach": "frozen-yogurt-bark",
+    "amounts": {
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "novelty": "The ingredients form frozen, breakable bark instead of a spoonable yogurt-PB swirl.",
+    "familyNote": "Amounts above change for 3 people. Use a larger chilled container or make separate portions.",
+    "makeAhead": true
+  },
+  "Roasted Onion Cheese Flowers": {
+    "noHeat": false,
+    "approach": "onion-flower-roast",
+    "amounts": {
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "novelty": "A whole joined onion opens into filled petals, rather than sliced onion fried with melted cheese.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Roasted Garlic Yogurt Spread": {
+    "noHeat": false,
+    "approach": "roasted-garlic-spread",
+    "amounts": {
+      "garlic": [
+        "4 garlic cloves",
+        "12 garlic cloves"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "novelty": "Soft roasted cloves replace the raw garlic used in the existing yogurt dip.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Bean Rice Oven Fingers": {
+    "noHeat": false,
+    "approach": "bean-bound-rice-bake",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "novelty": "Beans bind rice into baked hand-food; existing bean-rice meals stay loose or spoon-mashed.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Golden-Top Rice Milk Bake": {
+    "noHeat": false,
+    "approach": "oven-rice-pudding",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "novelty": "An oven bake develops a top layer, unlike the existing stovetop porridge and microwave pudding.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Bacon-Wrapped Rice Bundles": {
+    "noHeat": false,
+    "approach": "bacon-wrapped-rice",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ],
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ]
+    },
+    "novelty": "Bacon encloses compact rice parcels; existing bacon-rice meals are stirred together in a pan.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "No-Stir Tomato Rice Bake": {
+    "noHeat": false,
+    "approach": "no-stir-dry-rice-bake",
+    "amounts": {
+      "rice": [
+        "75 g dry white rice",
+        "225 g dry white rice"
+      ],
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ]
+    },
+    "novelty": "Dry rice absorbs tomato liquid in a covered oven dish instead of needing stovetop simmering or ready-cooked rice.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "No-Drain Milk Pasta Bake": {
+    "noHeat": false,
+    "approach": "no-drain-oven-pasta",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "novelty": "Dry pasta cooks in a covered milk-and-water oven dish, instead of being boiled and drained first.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Cheese-Shell Pasta Fold": {
+    "noHeat": false,
+    "approach": "cheese-shell-pasta",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "novelty": "Cheese becomes the external shell instead of a coating or sauce mixed through pasta.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Roasted Onion Tuna Cups": {
+    "noHeat": false,
+    "approach": "roasted-onion-vessel",
+    "amounts": {
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ],
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ]
+    },
+    "novelty": "Roasted onion halves act as cups; existing tuna-onion recipes mix raw chopped onion with tuna.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Onion-Wrapped Beef Parcels": {
+    "noHeat": false,
+    "approach": "onion-wrapped-beef",
+    "amounts": {
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ],
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ]
+    },
+    "novelty": "Onion layers enclose beef parcels, rather than being chopped into a beef skillet.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Chicken-Stuffed Potato Cakes": {
+    "noHeat": false,
+    "approach": "stuffed-potato-cakes",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ]
+    },
+    "novelty": "Mashed potato encloses chicken as a filled cake, instead of chicken served with potato chunks or in a potato skin.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Chicken Veg Oven Parcels": {
+    "noHeat": false,
+    "approach": "covered-oven-parcel",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "novelty": "A covered oven parcel steams the ingredients without pan stirring or repeated microwave bursts.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Beef-Stuffed Potato Cups": {
+    "noHeat": false,
+    "approach": "filled-potato-skins",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ]
+    },
+    "novelty": "Beef fills potato skins, rather than being topped with mash in a cottage-pie skillet.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Bean-Bound Beef Meatballs": {
+    "noHeat": false,
+    "approach": "bean-bound-meatballs",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "beans": [
+        "75 g canned beans, drained",
+        "225 g canned beans, drained"
+      ]
+    },
+    "novelty": "Bean mash binds oven meatballs, unlike loose beef-and-bean chili or skillet mixtures.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Veg-Packed Beef Sheet Fingers": {
+    "noHeat": false,
+    "approach": "vegetable-beef-sheet",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "frozenveg": [
+        "75 g frozen vegetables",
+        "225 g frozen vegetables"
+      ]
+    },
+    "novelty": "Vegetables are enclosed in a cuttable meat sheet, instead of being stir-fried alongside loose beef.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Bread-Lined Beef Muffin Cups": {
+    "noHeat": false,
+    "approach": "bread-lined-meat-cups",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "novelty": "Bread is baked as a cup around beef, rather than used as a sandwich or loose toast pile.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Bacon-Wrapped Tuna Bites": {
+    "noHeat": false,
+    "approach": "bacon-wrapped-tuna",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ]
+    },
+    "novelty": "Bacon encloses the tuna in oven parcels, rather than being crumbled into a tuna bowl.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Air-Fryer Vegetable Roast": {
+    "noHeat": false,
+    "approach": "air-roasted-vegetables",
+    "amounts": {
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "novelty": "Circulating-air roasting produces a drier texture than the existing microwave steam bowl or pan-charred vegetables.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Peanut-Crust Oven Vegetables": {
+    "noHeat": false,
+    "approach": "nut-crusted-vegetables",
+    "amounts": {
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "novelty": "The peanut coating is dried in the oven instead of remaining a sauce in a stir-fry or microwave bowl.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Cheese Veg Mini Waffles": {
+    "noHeat": false,
+    "approach": "vegetable-cheese-waffles",
+    "amounts": {
+      "frozenveg": [
+        "75 g frozen vegetables",
+        "225 g frozen vegetables"
+      ],
+      "cheese": [
+        "60 g grated hard melting cheese",
+        "180 g grated hard melting cheese"
+      ]
+    },
+    "novelty": "A waffle maker shapes small cheese-bound vegetable waffles, unlike the existing cheese-veg pan crisp or melted topping.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Potato Onion Oven Nests": {
+    "noHeat": false,
+    "approach": "shredded-potato-nests",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "onion": [
+        "½ small onion",
+        "1½ small onions"
+      ]
+    },
+    "novelty": "Shredded nests bake on a tray, rather than sliced potato and onion pressed or fried in a pan.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Garlic Potato Oven Parcel": {
+    "noHeat": false,
+    "approach": "covered-potato-roast",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "garlic": [
+        "2 garlic cloves",
+        "6 garlic cloves"
+      ]
+    },
+    "novelty": "Covered oven cooking keeps chunks soft and garlic mellow, unlike existing garlic potato mash or pan-crisped smashed potatoes.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Peanut Milk Freezer Pops": {
+    "noHeat": false,
+    "approach": "frozen-milk-pops",
+    "amounts": {
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "novelty": "Freezing changes the texture and serving format from the existing peanut milk shakes.",
+    "familyNote": "Amounts above change for 3 people. Use a larger chilled container or make separate portions.",
+    "makeAhead": true
+  },
+  "Milk-Braised Onion Rounds": {
+    "noHeat": false,
+    "approach": "oven-milk-braise",
+    "amounts": {
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "novelty": "Intact onion rounds are oven-braised in milk, rather than chopped into a stovetop creamy onion soup.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Air-Fryer Garlic Bean Crunch": {
+    "noHeat": false,
+    "approach": "air-roasted-garlic-beans",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ]
+    },
+    "novelty": "Air roasting dries the beans before garlic is added; existing garlic-bean recipes are warm mash or soft pan beans.",
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Larger portions may need extra time; check doneness rather than tripling the timer."
+  },
+  "Cool Tomato Yogurt Ripple": {
+    "noHeat": true,
+    "approach": "cold-tomato-ripple",
+    "amounts": {
+      "tomatoes": [
+        "100 g ready-to-eat canned tomato solids, drained",
+        "300 g ready-to-eat canned tomato solids, drained"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "novelty": "Drained tomato is served cold with yogurt rather than simmered as the existing hot tomato-yogurt bowl.",
+    "familyNote": "Amounts above change for 3 people. Use a larger chilled container or make separate portions."
+  },
+  "Tuna Peanut Spoon Pate": {
+    "noHeat": true,
+    "approach": "cold-nut-fish-spread",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "novelty": "Tuna is bound into a nutty spread; the existing tuna-PB recipe serves two separate snacks.",
+    "familyNote": "Amounts above change for 3 people. Use a larger chilled container or make separate portions."
+  },
+  "Cool Milk Bread Press": {
+    "noHeat": false,
+    "makeAhead": true,
+    "approach": "cold-soaked-bread",
+    "novelty": "Cold soaking and pressing replaces the hot milk bowls and oven bread bake.",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "milk": [
+        "100 ml cold milk",
+        "300 ml cold milk"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "No-Bake Peanut Bread Bites": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-crumb-binding",
+    "novelty": "Fresh bread crumbs bind into a cold nut mixture instead of folded bread pockets or baked coatings.",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Yogurt Bread Layer Cup": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-layered-soak",
+    "novelty": "Bread is deliberately softened inside yogurt, unlike the separate dip strips, toast and baked crusts.",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Tomato and Cheese Fan Plate": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-sliced-fan",
+    "novelty": "Fresh tomato and cheese remain cold and intact rather than melting together in a covered pan.",
+    "amounts": {
+      "tomatoes": [
+        "1 large fresh tomato (~180 g)",
+        "3 large fresh tomatoes (~540 g)"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Peanut-Filled Cheese Rolls": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-cheese-wrapper",
+    "novelty": "Cheese acts as a soft wrapper, rather than the existing separate cheese-and-peanut snack plate.",
+    "amounts": {
+      "cheese": [
+        "2 flexible cheese slices (~40 g)",
+        "6 flexible cheese slices (~120 g)"
+      ],
+      "peanutbutter": [
+        "1 tbsp peanut butter",
+        "3 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Rinsed Onion Bean Salad": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-rinsed-onion-salad",
+    "novelty": "A cold, crisp preparation replaces the existing warm onion bean skillet, stew and soup.",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "onion": [
+        "¼ small onion",
+        "¾ small onion"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Fresh Tomato Bean Crush": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-fresh-tomato-salad",
+    "novelty": "Fresh tomato juice lightly coats cold beans; existing same-pair recipes are cooked chili, stew or baked beans.",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "tomatoes": [
+        "1 large fresh tomato (~180 g)",
+        "3 large fresh tomatoes (~540 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Cold Peanut White-Bean Dip": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-nut-bean-dip",
+    "novelty": "A cold ready-to-eat dip avoids the heating and hot thick texture of the existing peanut bean mash and stew.",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Fresh Tomato Tuna Nests": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "fresh-tomato-vessel",
+    "novelty": "Fresh tomato halves become cold filled vessels, unlike the warm tuna tomato pan.",
+    "amounts": {
+      "tomatoes": [
+        "1 large fresh tomato (~180 g)",
+        "3 large fresh tomatoes (~540 g)"
+      ],
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Chicken and Tuna Fork Spread": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-shred-binding",
+    "novelty": "The two proteins form one fork-mashed spread rather than the existing separate chicken-and-tuna plate.",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Chilled Peanut Tomato Soup": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-emulsified-soup",
+    "novelty": "A ready-to-eat cold soup replaces the simmered peanut tomato stew and thick hot pot.",
+    "amounts": {
+      "tomatoes": [
+        "150 g smooth ready-to-eat canned tomatoes",
+        "450 g smooth ready-to-eat canned tomatoes"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "No-Heat Garlic Bean Cream": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-garlic-emulsion",
+    "novelty": "Cold crushed garlic and uncooked canned beans give a spread instead of warm mash or air-roasted garlic beans.",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "garlic": [
+        "½ small garlic clove",
+        "1½ small garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Crunchy Onion Peanut Scoops": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-petal-dipping",
+    "novelty": "Cold onion petals become scoops instead of the existing cooked peanut onion rice topper.",
+    "amounts": {
+      "onion": [
+        "¼ small onion",
+        "¾ small onion"
+      ],
+      "peanutbutter": [
+        "1 tbsp peanut butter",
+        "3 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Fork-Whipped Cheese Yogurt Spread": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-fine-shred-spread",
+    "novelty": "Fine cheese is incorporated throughout a thick spread rather than separate cheese pieces beside yogurt.",
+    "amounts": {
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Smooth Vegetable Spoon Soup": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "single-veg-puree",
+    "novelty": "Vegetables become a blended soup instead of the existing steamed bowl, charred pan or air-fryer roast.",
+    "amounts": {
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Tuna Flake Broth": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "single-fish-broth",
+    "novelty": "Canned tuna is gently simmered as a light soup rather than cold mash or a dressed plate.",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Little Beef Meatball Broth": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "water-poached-meatballs",
+    "novelty": "Poaching small beef balls creates a soft texture instead of the original pan patties or fried crumbles.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Slow Tomato Spoon Spread": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "single-tomato-reduction",
+    "novelty": "Longer uncovered reduction concentrates tomatoes into a spread rather than the existing ten-minute soup.",
+    "amounts": {
+      "tomatoes": [
+        "200 g canned chopped tomatoes",
+        "600 g canned chopped tomatoes"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Accordion Baked Potato": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "single-accordion-roast",
+    "novelty": "The potato stays joined while thin ridges bake, unlike wedges, mash or smashed whole potatoes.",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Firm Water-Poached Eggs": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "firm-water-poach",
+    "novelty": "Shell-free water poaching differs from fried eggs, shell-boiled eggs and stirred scrambles.",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Smooth Bean Egg Steam Set": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "mashed-bean-steam-set",
+    "novelty": "Mashed beans form an even steamed set instead of whole beans with eggs in a bowl or spoon bake.",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Steamed Egg Bread Pudding": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bread-steam-pudding",
+    "novelty": "Steam sets egg-soaked bread without the fried surface of French toast or a folded bread parcel.",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Vegetable Egg Sheet Squares": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "shallow-vegetable-egg-bake",
+    "novelty": "A thin oven sheet yields portionable squares instead of pan frittata, mug scramble or steamed vegetable eggs.",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Peanut Egg Oven Puffs": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "nut-egg-mini-bake",
+    "novelty": "Small oven puffs differ from the existing microwave mug cake and flat skillet peanut-egg bread.",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Chicken Egg Fork Patties": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "shred-bound-pan-patties",
+    "novelty": "Egg binds fine chicken into individual patties instead of an egg cup, soup, scrambled skillet or folded omelette.",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Garlic Cloud Egg Nests": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "whipped-white-oven-nests",
+    "novelty": "Whipped whites bake as airy nests instead of garlic scrambled eggs, fried eggs or ribbon soup.",
+    "amounts": {
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ],
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Rice-Crust Egg Pie": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "pressed-rice-egg-layer-bake",
+    "novelty": "Rice lines the dish as a base around a separate egg layer rather than mixing into a pancake, scramble or mug.",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Potato Egg Breakfast Waffles": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "grated-potato-waffle",
+    "novelty": "Raw grated potato and egg cook in a waffle iron rather than a hash, scramble or pan tortilla.",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Egg-Filled Tomato Halves": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "fresh-tomato-egg-vessels",
+    "novelty": "Fresh tomato halves hold eggs, unlike stirred tomato eggs, tomato sauce pockets or mixed oven squares.",
+    "amounts": {
+      "tomatoes": [
+        "1 large fresh tomato (~200 g)",
+        "3 large fresh tomatoes (~600 g)"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Sliceable Tuna Egg Loaf": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "shallow-fish-egg-loaf",
+    "novelty": "A rested oven loaf gives sliceable portions instead of pan patties, scramble, salad or a steamed cup.",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "eggs": [
+        "2 eggs",
+        "6 eggs"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Vegetable Bread Thick Soup": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bread-thickened-veg-soup",
+    "novelty": "Bread dissolves into soup instead of supporting vegetables as toast, pizza or scoops.",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Chicken Bread Spoon Stew": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bread-thickened-chicken-pot",
+    "novelty": "Bread becomes the thickener in a warm chicken spoon stew instead of a bread wrapper or baked binder.",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Soft Garlic Bread Broth": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "garlic-bread-soup",
+    "novelty": "Bread is softened in a simmered garlic broth rather than toasted, rubbed, baked or briefly steam-softened.",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Bread and Bean Spoon Pot": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bread-bean-potage",
+    "novelty": "Bread thickens a bean soup rather than serving as toast, a pocket or a seared bean crust.",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Soft Onion Bread Pockets": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "onion-enclosed-bread",
+    "novelty": "Soft onion is enclosed in a sealed bread pocket instead of being pressed between slices or piled onto toast.",
+    "amounts": {
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ],
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Potato-Lid Pasta Bake": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "potato-lid-starch-bake",
+    "novelty": "Mashed potato forms a baked lid over pasta instead of potato chunks boiling together with pasta.",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ],
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Toasted Pasta Rice Pilaf": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "dry-toasted-pilaf",
+    "novelty": "Dry pasta is toasted before absorbing water with dry rice, rather than mixing cooked rice with pasta-style seasoning.",
+    "amounts": {
+      "pasta": [
+        "20 g dry thin pasta",
+        "60 g dry thin pasta"
+      ],
+      "rice": [
+        "60 g dry white rice",
+        "180 g dry white rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Rice-Filled Potato Skins": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "potato-vessel-rice",
+    "novelty": "Potato skins become vessels for rice and mash rather than boiling rice and potato chunks together.",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Crisp Bread-Lid Pasta": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "separate-bread-crust-bake",
+    "novelty": "An oven-dried bread lid forms a separate texture layer instead of loose toast crumbs tossed through pasta.",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Cool Rinsed-Onion Pasta": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "cold-rinsed-pasta-salad",
+    "novelty": "Cold rinsed pasta and crisp onion replace warm buttery onion pasta and a hot glossy bowl.",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ],
+      "onion": [
+        "¼ small onion",
+        "¾ small onion"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Oven Bacon Bean Supper": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bacon-lid-bean-bake",
+    "novelty": "A separate oven-cooked bacon lid replaces the chopped bacon stirred through a bean pan.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Bacon-Wrapped Bread Fingers": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bacon-exterior-bread",
+    "novelty": "Bacon wraps individual bread fingers during cooking instead of being a filling in a toast sandwich or a separate dipper.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "bread": [
+        "2 slices",
+        "6 slices"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Bacon-Lid Beef Mini Loaves": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bacon-lid-mini-meatloaf",
+    "novelty": "Beef cooks as shallow oven loaves under bacon rather than the original loose smash burger bowl.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Cheese-Centre Bacon Cups": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bacon-vessel-cheese",
+    "novelty": "Bacon forms an oven-baked vessel around a soft centre instead of bacon pieces embedded in flat cheese crisps.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Bacon Chicken Oven Wraps": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bacon-wrapped-cooked-chicken",
+    "novelty": "Wrapped oven portions replace the existing chopped chicken-and-bacon skillet.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Bacon Vegetable Broth": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bacon-water-broth",
+    "novelty": "A simmered light soup gives a soft texture instead of the existing bacon vegetable pan.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Bacon-Roasted Garlic Cloves": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "whole-clove-bacon-roast",
+    "novelty": "Large soft oven-roasted cloves differ from the existing fried garlic bacon crumble.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "garlic": [
+        "4 garlic cloves",
+        "12 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Light Bacon Milk Soup": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "unthickened-bacon-milk-soup",
+    "novelty": "A spoonable unthickened soup replaces the existing bacon gravy intended for pouring over other food.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Bacon Onion Hoops": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bacon-wrapped-onion-rings",
+    "novelty": "Whole onion rings are wrapped and roasted instead of chopped onion frying with bacon.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Bacon-Roasted Potato Parcels": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bacon-wrapped-potato",
+    "novelty": "Potato chunks bake inside bacon wraps instead of forming hash or receiving a loose topping.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Bacon-Topped Tomato Roast": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "fresh-tomato-bacon-roast",
+    "novelty": "Fresh tomato halves stay intact beneath an oven bacon topping instead of becoming pan sauce.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "tomatoes": [
+        "2 medium fresh tomatoes (~200 g)",
+        "6 medium fresh tomatoes (~600 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Cool Bacon Yogurt Dip": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "cooled-bacon-dip",
+    "novelty": "Cooked cooled bacon is mixed through a dip instead of pouring hot bacon fat over cold yogurt.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Peanut-Centre Bacon Folds": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bacon-nut-fold-bake",
+    "novelty": "The nut spread cooks inside a folded bacon parcel instead of being served as a separate bacon dip.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "peanutbutter": [
+        "1 tbsp peanut butter",
+        "3 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Cool Bacon Pasta Fork Salad": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "cool-bacon-pasta-salad",
+    "novelty": "Rinsed cool pasta with cooled bacon gives a different serving texture from the existing hot bacon pasta.",
+    "amounts": {
+      "bacon": [
+        "3 bacon rashers",
+        "9 bacon rashers"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Peanut-Centre Rice Patties": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "stuffed-sticky-rice-patties",
+    "novelty": "Peanut spread is enclosed inside rice patties rather than coating loose rice in a sauce.",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked sticky short-grain rice",
+        "450 g ready-cooked sticky short-grain rice"
+      ],
+      "peanutbutter": [
+        "1 tbsp peanut butter",
+        "3 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Potato Bean Tray Patties": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bean-potato-bound-patties",
+    "novelty": "Mashed potato binds beans into baked portions instead of a spoon mash or a filled whole potato.",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Silky Bean Vegetable Soup": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bean-vegetable-puree",
+    "novelty": "Blending removes the separate bean and vegetable pieces of the existing soup and steam mash.",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Golden Bean Milk Mash Bake": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "milk-bean-mash-bake",
+    "novelty": "A shallow oven mash has a dry top, rather than the existing bean milk soups and spoon bowls.",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "milk": [
+        "60 ml milk",
+        "180 ml milk"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "White-Bean Cream Pasta": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bean-emulsion-pasta-coating",
+    "novelty": "Mashed beans become the sauce instead of whole beans sharing a brothy pasta pot.",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Bean-Centre Rice Steam Cups": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "rice-vessel-steam",
+    "novelty": "Rice forms a soft vessel around whole beans instead of being mashed together or shaped into oven fingers.",
+    "amounts": {
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ],
+      "rice": [
+        "150 g ready-cooked sticky short-grain rice",
+        "450 g ready-cooked sticky short-grain rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Garlic Beef Oven Buttons": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "garlic-beef-mini-roast",
+    "novelty": "Shallow oven buttons replace the existing quick fried garlic beef.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Milk-Poached Beef Bites": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "milk-poached-meatballs",
+    "novelty": "Small meatballs poach directly in milk instead of fried beef receiving a creamy coating or stroganoff sauce.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Peanut-Bound Beef Bites": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "nut-bound-beef-roast",
+    "novelty": "Peanut spread is incorporated as a binder in baked bites, rather than coating loose beef in the original bowl.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "peanutbutter": [
+        "1 tbsp peanut butter",
+        "3 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Beef-Filled Fresh Tomatoes": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "fresh-tomato-beef-vessel",
+    "novelty": "Fresh tomatoes remain as filled oven vessels instead of becoming beef ragu, sloppy joe sauce or soup.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "tomatoes": [
+        "2 large fresh tomatoes (~300 g)",
+        "6 large fresh tomatoes (~900 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Cheese-Centre Beef Pockets": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "cheese-enclosed-beef",
+    "novelty": "Cheese is enclosed inside the meat rather than melted onto loose beef or used as an outside crisp cup.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "cheese": [
+        "40 g cheese",
+        "120 g cheese"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Chicken-Centre Beef Bites": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "cooked-chicken-stuffed-beef",
+    "novelty": "Chicken is enclosed within beef portions instead of the existing two-protein plate.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "chicken": [
+        "60 g fully cooked chicken",
+        "180 g fully cooked chicken"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Onion Beef Oven Fingers": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "minced-onion-beef-sheet",
+    "novelty": "Finely chopped onion is mixed into thin baked beef fingers, rather than pan-fried loose or wrapped around beef.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "onion": [
+        "½ small onion",
+        "1½ small onions"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Potato-Bound Beef Tray Loaf": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "potato-bound-meatloaf",
+    "novelty": "Mashed potato binds beef throughout a baked loaf instead of being a separate topping, skin or side.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Rice-Coated Beef Simmer Balls": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "rice-coated-meatball-poach",
+    "novelty": "Rice coats individual simmered beef balls instead of loose beef and rice being fried or simmered together.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "rice": [
+        "100 g ready-cooked sticky short-grain rice",
+        "300 g ready-cooked sticky short-grain rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Beef-Filled Pasta Shells": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "filled-pasta-shells-beef",
+    "novelty": "Beef fills individual large shells instead of mixing through pasta sauce, noodles or broth.",
+    "amounts": {
+      "beef": [
+        "125 g ground beef",
+        "375 g ground beef"
+      ],
+      "pasta": [
+        "100 g dry large stuffing pasta shells",
+        "300 g dry large stuffing pasta shells"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Chicken Bean Oven Scoops": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "bean-bound-chicken-bake",
+    "novelty": "Mashed beans bind baked chicken portions instead of remaining whole in a bowl or chili.",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "beans": [
+        "150 g drained, ready-to-eat canned beans",
+        "450 g drained, ready-to-eat canned beans"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Cheese-Shell Chicken Folds": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "cheese-shell-chicken",
+    "novelty": "Hard cheese cooks into the exterior shell rather than melting over chicken or using cold cheese slices as rolls.",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "cheese": [
+        "40 g hard melting cheese, grated",
+        "120 g hard melting cheese, grated"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Garlic Chicken Steam Parcels": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "covered-garlic-chicken-braise",
+    "novelty": "Covered oven steaming avoids the dry frying and sweet glaze of the existing garlic chicken pans.",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Cool Chicken Onion Crunch": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-chicken-onion-salad",
+    "novelty": "A cold crisp preparation replaces the existing chicken onion sauté, crispy skillet and fajita pan.",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "onion": [
+        "¼ small onion",
+        "¾ small onion"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Cool Peanut Chicken Shred Dip": {
+    "noHeat": true,
+    "makeAhead": false,
+    "approach": "cold-chicken-nut-spread",
+    "novelty": "A cold ready-to-eat shredded spread avoids the cooked satay-style and warm glossy chicken pans.",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use separate portions or a larger chilled container."
+  },
+  "Pressed Chicken Rice Tray": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "pressed-rice-chicken-sheet",
+    "novelty": "Pressed sticky rice binds chicken into an oven sheet, unlike loose fried rice, layered steamed rice or porridge.",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "rice": [
+        "150 g ready-cooked sticky short-grain rice",
+        "450 g ready-cooked sticky short-grain rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Chicken Pasta Oven Parcels": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "covered-pasta-chicken-bake",
+    "novelty": "A covered oven finish replaces pan tossing, soup and cold pasta salad.",
+    "amounts": {
+      "chicken": [
+        "120 g fully cooked chicken",
+        "360 g fully cooked chicken"
+      ],
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Roasted Garlic Cheese Scoops": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "whole-roast-garlic-cheese-lid",
+    "novelty": "Whole mellow roasted cloves sit beneath cheese rather than minced garlic frying in quick cheese bites.",
+    "amounts": {
+      "garlic": [
+        "4 garlic cloves",
+        "12 garlic cloves"
+      ],
+      "cheese": [
+        "40 g hard melting cheese, grated",
+        "120 g hard melting cheese, grated"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Soft Onion Garlic Petal Roast": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "whole-petal-covered-roast",
+    "novelty": "Large onion petals and whole garlic roast covered instead of becoming a quick finely chopped soffritto.",
+    "amounts": {
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ],
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "One-Pot Garlic Pasta Broth": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "garlic-pasta-soup",
+    "novelty": "A light no-drain broth replaces oil-coated garlic pasta and dry garlic crackle.",
+    "amounts": {
+      "pasta": [
+        "75 g dry small pasta",
+        "225 g dry small pasta"
+      ],
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Garlic Rice Oven Crackers": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "thin-rice-sheet-roast",
+    "novelty": "Mashed rice dries into thin oven sheets instead of being pan-fried loose or briefly steam-fried with garlic.",
+    "amounts": {
+      "rice": [
+        "150 g ready-cooked sticky short-grain rice",
+        "450 g ready-cooked sticky short-grain rice"
+      ],
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Roasted Tomato Garlic Smear": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "fresh-tomato-garlic-roast",
+    "novelty": "Fresh halves and whole cloves roast before mashing instead of simmering a quick canned tomato garlic sauce.",
+    "amounts": {
+      "tomatoes": [
+        "2 medium fresh tomatoes (~200 g)",
+        "6 medium fresh tomatoes (~600 g)"
+      ],
+      "garlic": [
+        "2 garlic cloves",
+        "6 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Garlic Tuna Covered Bake": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "covered-fish-garlic-bake",
+    "novelty": "Covered oven steaming gives soft flakes and mellow garlic instead of the original quick pan garlic tuna.",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Mellow Garlic Peanut Spread": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "poached-garlic-nut-spread",
+    "novelty": "Whole cloves are softened before mashing into a thick spread rather than raw garlic being mixed into a quick peanut sauce.",
+    "amounts": {
+      "garlic": [
+        "2 garlic cloves",
+        "6 garlic cloves"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Garlic Vegetable Oven Mash": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "covered-vegetable-garlic-mash",
+    "novelty": "Covered oven cooking softens whole garlic into a mash rather than quickly sautéing minced garlic with vegetables.",
+    "amounts": {
+      "garlic": [
+        "1 garlic clove",
+        "3 garlic cloves"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Thin-Layer Milk Potatoes": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "thin-layer-milk-bake",
+    "novelty": "Intact thin potato layers bake in milk instead of becoming mash or blended soup.",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Soft Milk Vegetable Tray": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "oven-milk-vegetable-braise",
+    "novelty": "Whole vegetables are oven-braised in milk instead of blended or simmered as chowder.",
+    "amounts": {
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Soft Garlic Milk Broth": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "whole-garlic-milk-broth",
+    "novelty": "Whole cloves soften in water before making a thin milk broth, unlike the original garlic butter pouring sauce.",
+    "amounts": {
+      "garlic": [
+        "3 garlic cloves",
+        "9 garlic cloves"
+      ],
+      "milk": [
+        "200 ml milk",
+        "600 ml milk"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Onion-Cup Rice Roast": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "onion-vessel-rice",
+    "novelty": "Large soft onion halves hold rice instead of finely chopped onion being stirred into a rice pan.",
+    "amounts": {
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ],
+      "rice": [
+        "150 g ready-cooked rice",
+        "450 g ready-cooked rice"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Onion Vegetable Tray Roast": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "open-onion-vegetable-roast",
+    "novelty": "Open oven roasting gives drier edges than the original quick onion vegetable skillet.",
+    "amounts": {
+      "onion": [
+        "1 small onion",
+        "3 small onions"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Soft Onion Yogurt Dip": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "cooked-cooled-onion-dip",
+    "novelty": "Cooked soft onion replaces the raw onion texture in the existing quick raita.",
+    "amounts": {
+      "onion": [
+        "½ small onion",
+        "1½ small onions"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Crisp Pasta Cheese Nests": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "cheese-bound-pasta-nests",
+    "novelty": "Cheese binds small oven nests rather than making a sauce, a stretchy bowl or a separate cheese shell.",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ],
+      "cheese": [
+        "40 g hard melting cheese, finely grated",
+        "120 g hard melting cheese, finely grated"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Vegetable-Puree Pasta": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "vegetable-puree-coating",
+    "novelty": "Vegetables form the coating rather than remaining as separate pieces in the existing pasta and noodles.",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Fresh Tomato Rubbed Pasta": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "raw-tomato-pasta-coating",
+    "novelty": "Fresh grated tomato coats drained pasta without cooking into the existing canned tomato sauces or no-drain pot.",
+    "amounts": {
+      "pasta": [
+        "100 g dry pasta",
+        "300 g dry pasta"
+      ],
+      "tomatoes": [
+        "1 large ripe fresh tomato (~180 g)",
+        "3 large ripe fresh tomatoes (~540 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Tuna-Filled Pasta Shells": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "filled-pasta-shells-tuna",
+    "novelty": "Tuna fills large pasta shells instead of mixing through a salad, fried pasta or a split bowl.",
+    "amounts": {
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ],
+      "pasta": [
+        "100 g dry large stuffing pasta shells",
+        "300 g dry large stuffing pasta shells"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Gentle Yogurt Pasta Soup": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "tempered-yogurt-pasta-soup",
+    "novelty": "A warm tempered broth replaces the existing thick yogurt coating and cold-fold pasta bowl.",
+    "amounts": {
+      "pasta": [
+        "60 g dry small pasta",
+        "180 g dry small pasta"
+      ],
+      "yogurt": [
+        "150 g plain yogurt",
+        "450 g plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Peanut-Crust Potato Bites": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "roasted-nut-potato-coating",
+    "novelty": "A roasted dry coating replaces the pouring peanut sauce in the existing potato recipe.",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "peanutbutter": [
+        "2 tbsp peanut butter",
+        "6 tbsp peanut butter"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Tuna Potato Waffle Pockets": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "filled-potato-waffle",
+    "novelty": "A waffle iron presses potato around a tuna centre instead of pan-fried mixed cakes or filled potato skins.",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "tuna": [
+        "1 small can, drained (~100 g)",
+        "3 small cans, drained (~300 g)"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Vegetable-Lid Potato Bake": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "separate-vegetable-lid-bake",
+    "novelty": "Separate oven layers differ from hash, soup and the existing steamed side-by-side bowl.",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "frozenveg": [
+        "150 g frozen vegetables",
+        "450 g frozen vegetables"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  },
+  "Yogurt-Crust Potato Roast": {
+    "noHeat": false,
+    "makeAhead": false,
+    "approach": "roasted-yogurt-potato-coating",
+    "novelty": "Yogurt cooks onto the potato surface instead of remaining a cool dip, salad dressing or spooned topping.",
+    "amounts": {
+      "potatoes": [
+        "1 medium potato (~200 g)",
+        "3 medium potatoes (~600 g)"
+      ],
+      "yogurt": [
+        "60 g thick plain yogurt",
+        "180 g thick plain yogurt"
+      ]
+    },
+    "familyNote": "Amounts above change for 3 people. Use a larger vessel or work in batches. Check doneness; do not simply triple the timer."
+  }
+}

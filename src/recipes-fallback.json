@@ -1,0 +1,1050 @@
+[
+  {
+    "id": 1,
+    "name": "The Forgiver Chicken",
+    "type": "meat",
+    "emoji": "🍗",
+    "category": "Dinner",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 240,
+    "badBrainScore": 3,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "slow-cooker",
+      "set-and-forget",
+      "batch",
+      "protein"
+    ],
+    "adhdNote": "Set a reminder and use a food thermometer. Slow cooking still needs safe temperatures; chicken can overcook.",
+    "ingredients": [
+      "4 bone-in chicken thighs",
+      "1 can diced tomatoes",
+      "1 packet onion soup mix",
+      "½ tsp garlic powder"
+    ],
+    "instructions": [
+      "Thaw chicken thighs fully in the refrigerator before adding to the slow cooker. Never put frozen raw chicken in a slow cooker.",
+      "Add diced tomatoes, soup mix and garlic powder. Follow your slow cooker manufacturer’s directions and keep the lid on.",
+      "Cook until a food thermometer reads at least 74°C / 165°F in the thickest part, away from bone. Time alone is not a safety check. Serve with microwave rice."
+    ],
+    "tip": "Buy the microwave rice pouches. Your only job when this is done is opening one and pressing a button. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 4
+  },
+  {
+    "id": 2,
+    "name": "3-Ingredient Sardine Toast",
+    "type": "meat",
+    "emoji": "🐟",
+    "category": "Lunch",
+    "steps": 2,
+    "dishes": 0,
+    "prepMin": 2,
+    "cookMin": 0,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "zero-cleanup",
+      "omega-3",
+      "dopamine-boost"
+    ],
+    "adhdNote": "A quick protein option with no cooking required. Food is not a treatment for ADHD.",
+    "ingredients": [
+      "1 tin sardines in olive oil (lemon or hot sauce variety)",
+      "2 slices sourdough bread",
+      "Hot sauce or mustard"
+    ],
+    "instructions": [
+      "Toast bread (or don't, stale bread works fine).",
+      "Drain tin slightly, fork sardines directly onto toast, add hot sauce."
+    ],
+    "tip": "King Oscar brand in lemon olive oil tastes nothing like the scary sardine stereotype. Try it once. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 3,
+    "name": "Turkey & Cream Cheese Roll-Up Plate",
+    "type": "meat",
+    "emoji": "🌀",
+    "category": "Lunch",
+    "steps": 2,
+    "dishes": 1,
+    "prepMin": 4,
+    "cookMin": 0,
+    "badBrainScore": 3,
+    "glutenFree": true,
+    "lactoseFree": false,
+    "tags": [
+      "no-cook",
+      "no-heat",
+      "protein",
+      "assembly"
+    ],
+    "adhdNote": "No heat. No waiting. No timers. Designed for the days when turning on the stove feels like climbing Everest. Assembly is the whole job.",
+    "ingredients": [
+      "6 slices deli turkey",
+      "2 tbsp cream cheese (any flavor)",
+      "Handful of baby carrots or cucumber slices",
+      "Optional: everything bagel seasoning"
+    ],
+    "instructions": [
+      "Smear cream cheese on each turkey slice, roll it up",
+      "Pile on a plate with carrots. Sprinkle seasoning if you feel fancy."
+    ],
+    "tip": "Pre-portion cream cheese into a ramekin on a good day so you can just scoop on a bad day. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 4,
+    "name": "Ground Beef Chaos Rice Bowl",
+    "type": "meat",
+    "emoji": "🥩",
+    "category": "Dinner",
+    "steps": 4,
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 12,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "one-pan",
+      "batch",
+      "high-protein",
+      "filling"
+    ],
+    "adhdNote": "One pan. Big batch. Makes 4 meals. The 'chaos' means you don't need to measure anything, just taste as you go. ADHD-friendly cooking is permission cooking.",
+    "ingredients": [
+      "500g ground beef",
+      "2 microwave rice pouches",
+      "3 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "1 tsp garlic powder",
+      "Green onions or sesame seeds to top"
+    ],
+    "instructions": [
+      "Cook ground beef in a pan, stirring and breaking it apart. Check it reaches 71°C / 160°F with a food thermometer before tasting.",
+      "Drain excess fat if a lot, leave a little for flavor",
+      "Add soy sauce, sesame oil, garlic powder, stir and taste, add more soy if needed",
+      "Microwave rice pouches, pour beef mixture on top, garnish"
+    ],
+    "tip": "Make the full batch on Sunday. This refrigerates for 4 days and reheats in 90 seconds. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 4
+  },
+  {
+    "id": 5,
+    "name": "Microwave Mug Omelette",
+    "type": "meat",
+    "emoji": "🥚",
+    "category": "Breakfast",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 2,
+    "badBrainScore": 3,
+    "glutenFree": true,
+    "lactoseFree": false,
+    "tags": [
+      "microwave",
+      "protein",
+      "one-mug",
+      "zero-cleanup"
+    ],
+    "adhdNote": "A real omelette requires flipping, timing, and attention. This does not. You make this in the mug you drink coffee from. You eat from the mug. One item to wash.",
+    "ingredients": [
+      "2 eggs",
+      "2 tbsp milk",
+      "2 tbsp shredded cheese",
+      "2 tbsp diced ham or turkey (pre-diced from deli)",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Crack eggs into a large mug, add milk, salt, pepper, whisk with a fork.",
+      "Add ham and cheese, stir.",
+      "Microwave in a microwave-safe mug in short bursts, stirring between bursts, until the egg mixture reaches 71°C / 160°F throughout. Let stand briefly; use oven mitts."
+    ],
+    "tip": "Slightly underdone is fine, carryover heat finishes it. Don't keep microwaving or it goes rubbery. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 6,
+    "name": "Passive Salmon + Frozen Veg",
+    "type": "meat",
+    "emoji": "🐠",
+    "category": "Dinner",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 18,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "sheet-pan",
+      "omega-3",
+      "passive-cook",
+      "minimal-cleanup"
+    ],
+    "adhdNote": "Passive cooking is the ADHD superpower, the oven does the work while you do literally anything else. Set a timer (important: use a phone alarm) and walk away.",
+    "ingredients": [
+      "2 salmon fillets (fresh or thawed)",
+      "1 bag frozen broccoli or mixed veg",
+      "2 tbsp olive oil",
+      "Salt, pepper, garlic powder",
+      "Lemon juice from a bottle"
+    ],
+    "instructions": [
+      "Preheat oven to 200°C / 400°F, line a baking tray with foil (no cleaning)",
+      "Dump frozen veg on tray, add salmon on top, drizzle everything with oil, season",
+      "Bake until the thickest part of the salmon reaches 63°C / 145°F on a food thermometer and vegetables are cooked according to their package. Use oven mitts; add lemon before serving."
+    ],
+    "tip": "Foil liner = no washing the tray. That's the whole trick. Use foil every single time. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 2
+  },
+  {
+    "id": 7,
+    "name": "Anything Scramble",
+    "type": "meat",
+    "emoji": "🍳",
+    "category": "Breakfast",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 2,
+    "cookMin": 5,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": false,
+    "tags": [
+      "fridge-cleanout",
+      "flexible",
+      "protein",
+      "quick"
+    ],
+    "adhdNote": "Use safe leftovers and vegetables you already have. Discard spoiled food or food with uncertain storage history.",
+    "ingredients": [
+      "3 eggs",
+      "Any leftover meat (chopped deli meat, last night's chicken, cooked bacon)",
+      "Fresh, unspoiled vegetables (spinach, pepper, mushroom)",
+      "Cheese",
+      "Butter or oil"
+    ],
+    "instructions": [
+      "Melt butter in a pan on medium. Add unspoiled vegetables and fully cooked leftover meat. Heat leftovers to 74°C / 165°F.",
+      "Add eggs and stir until firm; egg dishes should reach 71°C / 160°F.",
+      "Top with cheese, eat from the pan if the thought of another dish is too much"
+    ],
+    "tip": "Pre-wash your spinach when you buy it. Already-clean spinach gets used. Dirty spinach rots. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 8,
+    "name": "Rotisserie Ramen Upgrade",
+    "type": "meat",
+    "emoji": "🍜",
+    "category": "Dinner",
+    "steps": 4,
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 5,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "quick",
+      "comfort",
+      "protein",
+      "cozy"
+    ],
+    "adhdNote": "A warm bowl with cooked chicken and egg, using a short ingredient list.",
+    "ingredients": [
+      "1 packet instant ramen (discard half the salt packet)",
+      "Pulled rotisserie chicken (½ cup)",
+      "1 soft-boiled egg or a crack-in raw egg",
+      "1 tbsp soy sauce",
+      "Sesame oil and chili flakes"
+    ],
+    "instructions": [
+      "Cook ramen according to the packet in a pot; use half the flavour sachet if preferred.",
+      "Add the egg and cook until both white and yolk are firm, or use a pasteurized egg.",
+      "Add cooked chicken, soy sauce and sesame oil. Heat leftovers to 74°C / 165°F.",
+      "Serve in a bowl; add chili flakes if you like."
+    ],
+    "tip": "Keep a rotisserie chicken in the fridge at all times. It upgrades 6 different lazy meals. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 9,
+    "name": "2-Ingredient Salmon Patties",
+    "type": "meat",
+    "emoji": "🫓",
+    "category": "Lunch",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 8,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "canned-goods",
+      "protein",
+      "omega-3",
+      "batch"
+    ],
+    "adhdNote": "Canned salmon is one of the most nutritionally dense foods available. This requires no fresh fish, no defrosting, no planning ahead. A pantry recipe.",
+    "ingredients": [
+      "2 cans pink salmon (drained)",
+      "2 eggs",
+      "Salt, pepper, garlic powder",
+      "Oil for frying",
+      "Tartar sauce or hot sauce to serve"
+    ],
+    "instructions": [
+      "Mix drained salmon and eggs together in a bowl with seasoning",
+      "Form into 4 rough patties — they don't have to be perfect",
+      "Fry in an oiled pan, turning until golden and the egg mixture reaches 71°C / 160°F throughout."
+    ],
+    "tip": "Make all 4 even if you're only hungry for 2. Cold salmon patties on crackers tomorrow = another solved meal. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 2
+  },
+  {
+    "id": 10,
+    "name": "Hot Dog Fried Rice",
+    "type": "meat",
+    "emoji": "🌭",
+    "category": "Dinner",
+    "steps": 4,
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 8,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "one-pan",
+      "quick",
+      "comfort",
+      "kid-approved"
+    ],
+    "adhdNote": "Fried rice is the ultimate fridge-cleanout meal. Hot dogs slice into coins with scissors — no chopping board. This is deliberate. Scissors cut food. Use them more.",
+    "ingredients": [
+      "2 cups leftover rice (or 1 microwave pouch)",
+      "3 hot dogs",
+      "2 eggs",
+      "3 tbsp soy sauce",
+      "1 tbsp oil",
+      "Frozen peas (handful)"
+    ],
+    "instructions": [
+      "Heat oil in a wide pan on high. Snip hot dogs into coins directly into the pan using scissors.",
+      "Fry hot dogs 2 min, push to the side. Crack eggs in, scramble quickly.",
+      "Add rice and frozen peas, pour soy sauce over everything",
+      "Stir-fry until eggs are firm, vegetables meet their package cooking directions, and the rice and hot dogs reach 74°C / 165°F. Use only promptly refrigerated leftover rice."
+    ],
+    "tip": "Day-old cold rice makes better fried rice. Leftover takeaway rice is perfect for this. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 2
+  },
+  {
+    "id": 11,
+    "name": "Skillet Taco Mash",
+    "type": "meat",
+    "emoji": "🌮",
+    "category": "Dinner",
+    "steps": 4,
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 12,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": false,
+    "tags": [
+      "one-pan",
+      "batch",
+      "high-protein",
+      "customisable"
+    ],
+    "adhdNote": "All the taco ingredients cooked together in one pan — no assembly required. Assembly is where ADHD brains lose momentum. This removes that step entirely.",
+    "ingredients": [
+      "500g ground beef or turkey",
+      "1 packet taco seasoning",
+      "1 can black beans (drained)",
+      "1 can corn (drained)",
+      "Shredded cheese, sour cream, salsa to top"
+    ],
+    "instructions": [
+      "Cook meat in a pan, breaking it apart; check ground beef reaches 71°C / 160°F or ground turkey reaches 74°C / 165°F before tasting. Drain fat carefully.",
+      "Add taco seasoning + 3 tbsp water, stir",
+      "Add beans and corn, stir together and heat through 3 min",
+      "Top with cheese and whatever condiments you have"
+    ],
+    "tip": "Scoop into tortilla chips like nachos if you can't face cooking rice or wrapping a burrito. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 4
+  },
+  {
+    "id": 12,
+    "name": "Dump Bag Greek Chicken",
+    "type": "meat",
+    "emoji": "🫙",
+    "category": "Dinner",
+    "steps": 3,
+    "dishes": 0,
+    "prepMin": 5,
+    "cookMin": 420,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "slow-cooker",
+      "set-and-forget",
+      "batch",
+      "meal-prep"
+    ],
+    "adhdNote": "Everything goes in a bag the night before. In the morning you dump the bag in the slow cooker. That's it. Night-before prep on a good brain day eliminates morning decisions on a bad one.",
+    "ingredients": [
+      "4 chicken thighs",
+      "Juice of 1 lemon",
+      "3 tbsp olive oil",
+      "2 tsp oregano",
+      "1 tsp garlic powder",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Use fully thawed chicken. Combine ingredients in a food-safe bag and refrigerate overnight; keep raw chicken refrigerated.",
+      "Empty the bag into the slow cooker in the morning. Wash hands and surfaces after handling raw poultry.",
+      "Follow the cooker manufacturer’s directions. Cook until the thickest part reaches at least 74°C / 165°F on a food thermometer. Serve with pitta and hummus or rice."
+    ],
+    "tip": "Make 3 bags at once and freeze 2. You now have 2 future meals that require zero morning thought. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 4
+  },
+  {
+    "id": 13,
+    "name": "Air Fryer Chicken Tender Bar",
+    "type": "meat",
+    "emoji": "🍗",
+    "category": "Dinner",
+    "steps": 2,
+    "dishes": 0,
+    "prepMin": 2,
+    "cookMin": 14,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "air-fryer",
+      "zero-cleanup",
+      "comfort",
+      "kid-approved"
+    ],
+    "adhdNote": "A 'bar' means 3 small dipping sauces lined up. The choice of what to dip into is engaging for ADHD brains. Tiny decisions that feel fun, not overwhelming.",
+    "ingredients": [
+      "Frozen chicken tenders or nuggets",
+      "Hot sauce",
+      "Honey mustard",
+      "Ranch or mayo"
+    ],
+    "instructions": [
+      "Cook frozen chicken tenders according to the package and appliance directions; products may be raw or pre-cooked. Check the thickest part reaches 74°C / 165°F with a food thermometer.",
+      "Serve with your choice of sauces. Wash hands and surfaces after handling raw poultry."
+    ],
+    "tip": "The 'event' framing matters. Give your brain a reason to enjoy the meal rather than just tolerating eating. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 14,
+    "name": "Canned Chicken Pasta",
+    "type": "meat",
+    "emoji": "🍝",
+    "category": "Dinner",
+    "steps": 4,
+    "dishes": 2,
+    "prepMin": 5,
+    "cookMin": 12,
+    "badBrainScore": 1,
+    "glutenFree": false,
+    "lactoseFree": false,
+    "tags": [
+      "pantry-meal",
+      "filling",
+      "batch",
+      "no-fresh-ingredients"
+    ],
+    "adhdNote": "Every ingredient is shelf-stable. You don't need to have planned for this. When the fridge is empty and ordering in feels like too many decisions, this exists.",
+    "ingredients": [
+      "200g pasta (any shape)",
+      "1 can cooked chicken breast",
+      "1 jar pasta sauce",
+      "Garlic powder",
+      "Dried chilli flakes",
+      "Parmesan from a bag"
+    ],
+    "instructions": [
+      "Boil pasta in salted water per packet",
+      "While pasta cooks: heat jarred sauce in a separate small pan, add drained canned chicken, garlic powder, chilli",
+      "Drain pasta, pour sauce over",
+      "Top with parmesan"
+    ],
+    "tip": "No colander? Tilt the lid slightly while holding it and pour water out slowly. Works fine. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 3
+  },
+  {
+    "id": 15,
+    "name": "Speedy Egg-Fried Bacon Rice",
+    "type": "meat",
+    "emoji": "🥓",
+    "category": "Breakfast",
+    "steps": 4,
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 10,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "one-pan",
+      "comfort",
+      "filling",
+      "savoury-breakfast"
+    ],
+    "adhdNote": "Designed for people who hate breakfast food but need to eat in the morning. Savoury, filling, protein-heavy, and cooks while you're waking up.",
+    "ingredients": [
+      "Scissors-snipped bacon strips (5-6 rashers, cut with scissors — no chopping board)",
+      "1 microwave rice pouch",
+      "2 eggs",
+      "Soy sauce",
+      "Sesame oil"
+    ],
+    "instructions": [
+      "Snip bacon into a cold pan using scissors, turn heat to medium — bacon renders its own fat",
+      "Microwave rice pouch 90 seconds, add to pan when bacon is crispy",
+      "Push rice aside, add eggs and scramble until firm. Mix together and heat the whole dish to 74°C / 165°F.",
+      "Splash of soy sauce and sesame oil, stir, eat"
+    ],
+    "tip": "Scissors directly into the pan means zero chopping board, zero knife. This is the move. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 16,
+    "name": "Instant Miso Soup + Silken Tofu",
+    "type": "vegan",
+    "emoji": "🍵",
+    "category": "Lunch",
+    "steps": 2,
+    "dishes": 1,
+    "prepMin": 2,
+    "cookMin": 2,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "warm",
+      "comfort",
+      "one-bowl"
+    ],
+    "adhdNote": "A short ingredient list and a warm bowl can make a meal easier to start.",
+    "ingredients": [
+      "1 packet instant miso soup",
+      "½ block silken tofu (scoop from packet with a spoon)",
+      "1 green onion (snip over the top)",
+      "Optional: a handful of frozen edamame cooked according to the package"
+    ],
+    "instructions": [
+      "Boil kettle. Pour over miso packet in a large mug or bowl.",
+      "Spoon in silken tofu (it breaks apart — that's fine), snip green onion on top."
+    ],
+    "tip": "Silken tofu comes in shelf-stable Tetra Pak boxes. Keep 3 in your cupboard at all times. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 17,
+    "name": "Peanut Butter Banana Power Wrap",
+    "type": "vegan",
+    "emoji": "🍌",
+    "category": "Breakfast",
+    "steps": 2,
+    "dishes": 0,
+    "prepMin": 2,
+    "cookMin": 0,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "zero-cleanup",
+      "sweet",
+      "portable"
+    ],
+    "adhdNote": "A quick wrap with no cooking. Choose nut butter that is safe for your allergies.",
+    "ingredients": [
+      "1 large flour tortilla",
+      "2 tbsp peanut butter (or almond butter)",
+      "1 banana",
+      "Optional: drizzle of honey and chia seeds"
+    ],
+    "instructions": [
+      "Spread peanut butter across the tortilla.",
+      "Place whole peeled banana at one edge, roll the tortilla around it."
+    ],
+    "tip": "Eat it like a burrito walking out the door. It does not need to be cut. It does not need a plate. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 18,
+    "name": "Salt & Pepper Edamame Bowl",
+    "type": "vegan",
+    "emoji": "🫛",
+    "category": "Snack",
+    "steps": 2,
+    "dishes": 1,
+    "prepMin": 1,
+    "cookMin": 4,
+    "badBrainScore": 3,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "microwave",
+      "protein",
+      "snack",
+      "dopamine-texture"
+    ],
+    "adhdNote": "The act of popping edamame from pods is repetitive and satisfying — a texture and sensory experience that's great for ADHD brains that need something to do with their hands.",
+    "ingredients": [
+      "1 cup frozen edamame in pods",
+      "Flaky sea salt",
+      "Black pepper",
+      "Optional: sesame oil drizzle"
+    ],
+    "instructions": [
+      "Microwave frozen edamame per packet (usually 3–4 min).",
+      "Toss with salt, pepper, and sesame oil if using."
+    ],
+    "tip": "Eat them straight from the bowl with your hands. The manual act of podding them is the point. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 19,
+    "name": "Smashed Chickpea Sandwich",
+    "type": "vegan",
+    "emoji": "🥪",
+    "category": "Lunch",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 0,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "protein",
+      "filling",
+      "no-heat"
+    ],
+    "adhdNote": "You mash directly in the can with a fork. No bowl transfer, no food processor, no extra dishes. The fork-in-the-can approach is deliberate ADHD kitchen design.",
+    "ingredients": [
+      "1 can chickpeas (drained — keep the liquid)",
+      "2 tbsp mayo or vegan mayo",
+      "1 tsp dijon mustard",
+      "Salt, pepper, garlic powder",
+      "2 slices of bread"
+    ],
+    "instructions": [
+      "Drain chickpeas, mash directly in the can with a fork — leave some chunks",
+      "Add mayo, mustard, salt, garlic powder, mix in the can",
+      "Pile onto bread, add lettuce or cucumber if you have it"
+    ],
+    "tip": "This keeps in a sealed container for 3 days. Make extra while you have the can open. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 2
+  },
+  {
+    "id": 20,
+    "name": "Lazy Lentil Dump Soup",
+    "type": "vegan",
+    "emoji": "🍲",
+    "category": "Dinner",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 300,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "slow-cooker",
+      "set-and-forget",
+      "batch",
+      "high-protein"
+    ],
+    "adhdNote": "Red lentils soften as they cook. Follow the lentil and appliance instructions and cook until completely tender.",
+    "ingredients": [
+      "1.5 cups red lentils (rinsed once)",
+      "1 can crushed tomatoes",
+      "1 litre vegetable stock",
+      "1 can coconut milk",
+      "2 tsp cumin",
+      "1 tsp turmeric",
+      "1 tsp garlic powder",
+      "Juice of 1 lemon"
+    ],
+    "instructions": [
+      "Put everything except lemon juice into slow cooker",
+      "Stir once. Set LOW 5–6 hours or HIGH 3 hours.",
+      "Stir in lemon juice at end. Serve with crusty bread."
+    ],
+    "tip": "This makes 6 portions and tastes better the next day. Portion into containers the same night so future-you doesn't have to make a single decision. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 6
+  },
+  {
+    "id": 21,
+    "name": "Everything Avocado Toast",
+    "type": "vegan",
+    "emoji": "🥑",
+    "category": "Breakfast",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 4,
+    "cookMin": 0,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "dopamine-flavour",
+      "quick",
+      "visual"
+    ],
+    "adhdNote": "The 'everything bagel' seasoning is doing the heavy lifting here — it has salt, onion, garlic, sesame, and poppy seeds, which means you only need to add one thing to make it taste complete.",
+    "ingredients": [
+      "1 ripe avocado",
+      "2 slices sourdough or seeded bread",
+      "Everything bagel seasoning",
+      "Chilli flakes",
+      "Lemon juice (from a bottle)"
+    ],
+    "instructions": [
+      "Toast bread",
+      "Halve avocado, scoop onto toast, mash roughly with a fork on the bread",
+      "Squeeze lemon juice, sprinkle everything seasoning generously, add chilli"
+    ],
+    "tip": "Ripe avocados in the fridge last 2 more days. Buy 2 at the same time when they're ripe. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 22,
+    "name": "Cold Peanut Noodles",
+    "type": "vegan",
+    "emoji": "🥜",
+    "category": "Lunch",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 8,
+    "cookMin": 8,
+    "badBrainScore": 1,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "batch",
+      "no-heat-to-eat",
+      "filling",
+      "dopamine-flavour"
+    ],
+    "adhdNote": "Eat immediately or refrigerate promptly in shallow containers. Use within 3–4 days; freeze portions if keeping longer.",
+    "ingredients": [
+      "200g soba noodles or spaghetti",
+      "3 tbsp peanut butter",
+      "2 tbsp soy sauce",
+      "1 tbsp rice vinegar or any vinegar",
+      "1 tsp sesame oil",
+      "1 tsp chilli sauce",
+      "Splash of warm water to thin"
+    ],
+    "instructions": [
+      "Cook noodles per packet, drain and rinse under cold water immediately",
+      "Whisk peanut butter, soy, vinegar, sesame oil, chilli, and water in the same pot you cooked the noodles in",
+      "Toss noodles in sauce, refrigerate or eat immediately"
+    ],
+    "tip": "Add frozen edamame (microwaved) or shredded carrot if you want a vegetable in there. Both take 10 seconds. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 3
+  },
+  {
+    "id": 23,
+    "name": "Black Bean Quesadilla",
+    "type": "vegan",
+    "emoji": "🫘",
+    "category": "Lunch",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 5,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": false,
+    "tags": [
+      "quick",
+      "filling",
+      "protein",
+      "customisable"
+    ],
+    "adhdNote": "A quesadilla is forgiving. Undercooked? Fine. Slightly burnt? Fine. Fallen apart? It's a taco now. You cannot fail this meal.",
+    "ingredients": [
+      "2 large tortillas",
+      "½ can black beans (drained)",
+      "Handful of shredded vegan or regular cheese",
+      "Tsp cumin",
+      "Salsa to serve"
+    ],
+    "instructions": [
+      "Lay one tortilla flat in a pan over medium heat",
+      "Scatter beans and cheese on half the tortilla, sprinkle cumin, fold the other half over",
+      "Cook 2–3 min per side until golden, serve with salsa"
+    ],
+    "tip": "You can do this in the microwave in 90 seconds. It won't be crispy but it will be food and that's the goal. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 24,
+    "name": "The Hummus Board",
+    "type": "vegan",
+    "emoji": "🥙",
+    "category": "Snack / Lunch",
+    "steps": 1,
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 0,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "assembly",
+      "social-friendly",
+      "no-heat"
+    ],
+    "adhdNote": "Spreading hummus on a plate and arranging dippers around it is the art project version of feeding yourself. It's visually satisfying, engages your hands, and counts as a full meal.",
+    "ingredients": [
+      "1 tub store-bought hummus",
+      "Pitta bread or crackers",
+      "Cherry tomatoes",
+      "Cucumber slices",
+      "Olives",
+      "Carrot sticks"
+    ],
+    "instructions": [
+      "Spoon hummus onto a plate. Arrange your dippers around it. Eat by dipping."
+    ],
+    "tip": "The more visually interesting the board, the more dopamine you get from making it. Add paprika on the hummus, a drizzle of olive oil. One minute of flair makes it feel like a meal. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 25,
+    "name": "Microwave Baked Potato Bar",
+    "type": "vegan",
+    "emoji": "🥔",
+    "category": "Dinner",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 2,
+    "cookMin": 10,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "microwave",
+      "filling",
+      "customisable",
+      "one-dish"
+    ],
+    "adhdNote": "A baked potato in the microwave is one of the most underrated ADHD meals. 10 minutes, zero supervision, and it becomes a completely different meal depending on what you put on it.",
+    "ingredients": [
+      "1 large baking potato",
+      "Vegan butter or olive oil",
+      "Toppings: baked beans, vegan cheese, hummus, salsa, or just salt and pepper"
+    ],
+    "instructions": [
+      "Pierce potato all over with a fork (skip this and it may explode — do this step)",
+      "Microwave on high 5 min, flip, microwave another 4–5 min until soft when squeezed",
+      "Split open, load with whatever toppings are in your fridge"
+    ],
+    "tip": "Baked beans from a tin poured over a microwaved potato is a full meal. It is complete nutrition. No shame. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 26,
+    "name": "Chia Overnight Oats",
+    "type": "vegan",
+    "emoji": "🫙",
+    "category": "Breakfast",
+    "steps": 2,
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 0,
+    "badBrainScore": 1,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "prep-ahead",
+      "batch",
+      "no-heat",
+      "sweet"
+    ],
+    "adhdNote": "Zero morning effort required — this is made the night before on a better brain day. Chia seeds mean it thickens itself. Nothing to cook. Grab it from the fridge and eat.",
+    "ingredients": [
+      "½ cup rolled oats",
+      "1 tbsp chia seeds",
+      "1 cup oat milk or any plant milk",
+      "1 tbsp maple syrup or honey",
+      "½ tsp vanilla extract",
+      "Berries or banana to top"
+    ],
+    "instructions": [
+      "Mix oats, chia, milk, syrup, and vanilla in a jar or container — stir well",
+      "Refrigerate overnight. Top with fruit in the morning. Eat cold."
+    ],
+    "tip": "Make 3 jars on Sunday. You've solved Monday, Tuesday, and Wednesday mornings in 10 minutes. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 27,
+    "name": "Frozen Veg Fried Rice",
+    "type": "vegan",
+    "emoji": "🍚",
+    "category": "Dinner",
+    "steps": 4,
+    "dishes": 1,
+    "prepMin": 2,
+    "cookMin": 10,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "one-pan",
+      "freezer-meal",
+      "batch",
+      "filling"
+    ],
+    "adhdNote": "This is the full-vegan version of the classic ADHD fried rice formula. All vegetables come from the freezer — no chopping, no prep, no going bad in the fridge.",
+    "ingredients": [
+      "1 microwave rice pouch (cooked and cooled, or leftover rice)",
+      "2 cups frozen mixed vegetables",
+      "2 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "1 tsp garlic powder",
+      "Chilli flakes to taste"
+    ],
+    "instructions": [
+      "Heat oil in a wide pan or wok on high heat",
+      "Add frozen veg straight from the bag — stir-fry 3 min until defrosted and slightly charred",
+      "Add safely refrigerated rice or a freshly cooked pouch. Stir-fry until the entire dish reaches 74°C / 165°F; cook frozen vegetables according to their package.",
+      "Add soy sauce, sesame oil, garlic, chilli — toss and serve"
+    ],
+    "tip": "High heat is the secret. Don't be scared of it. That's what makes fried rice taste like takeaway and not sad mush. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 2
+  },
+  {
+    "id": 28,
+    "name": "Dump Can Coconut Curry",
+    "type": "vegan",
+    "emoji": "🍛",
+    "category": "Dinner",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 20,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "one-pot",
+      "batch",
+      "comfort",
+      "warming"
+    ],
+    "adhdNote": "Everything from cans and a jar. No fresh vegetables to chop (unless you want to). This is pantry-only cooking on purpose. You can make this when the fridge is empty.",
+    "ingredients": [
+      "1 can chickpeas (drained)",
+      "1 can coconut milk",
+      "1 can chopped tomatoes",
+      "2 tbsp curry paste (red or tikka)",
+      "1 tsp garlic powder",
+      "1 tsp cumin"
+    ],
+    "instructions": [
+      "Open all cans. Pour coconut milk, tomatoes, and curry paste into a saucepan over medium heat.",
+      "Add chickpeas, garlic powder, cumin — stir and bring to a simmer",
+      "Simmer uncovered 15–20 min, stirring occasionally. Serve over microwave rice."
+    ],
+    "tip": "This freezes perfectly. Pour into freezer bags flat and freeze — you now have future emergency meals ready. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 3
+  },
+  {
+    "id": 29,
+    "name": "Apple & Peanut Butter Protein Plate",
+    "type": "vegan",
+    "emoji": "🍎",
+    "category": "Snack / Breakfast",
+    "steps": 1,
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 0,
+    "badBrainScore": 3,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "zero-effort",
+      "sweet",
+      "protein"
+    ],
+    "adhdNote": "A simple snack with fruit and nut butter. Check nut and seed allergy labels.",
+    "ingredients": [
+      "1 apple (sliced, or just bite it whole if slicing feels like too much)",
+      "3 tbsp peanut butter or almond butter",
+      "Optional: chia seeds, hemp seeds, or granola sprinkled on the peanut butter"
+    ],
+    "instructions": [
+      "Slice apple or eat whole. Dip in peanut butter. Eat."
+    ],
+    "tip": "Squeeze a little lemon juice on sliced apples if you're making this in advance — they won't go brown. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  },
+  {
+    "id": 30,
+    "name": "Elevated Tomato Soup & Toast Dippers",
+    "type": "vegan",
+    "emoji": "🍅",
+    "category": "Dinner",
+    "steps": 3,
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 8,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "can-only",
+      "comfort",
+      "warming",
+      "one-pot"
+    ],
+    "adhdNote": "Olive oil, balsamic and chilli can add flavor to canned soup with little preparation.",
+    "ingredients": [
+      "1 can condensed or regular tomato soup",
+      "Splash of oat milk or any cream/milk",
+      "1 tsp olive oil",
+      "Pinch of chilli flakes",
+      "Dash of balsamic vinegar",
+      "2 slices bread for dipping"
+    ],
+    "instructions": [
+      "Heat soup per tin instructions, add milk for creaminess",
+      "Stir in olive oil, balsamic, and chilli — taste and adjust",
+      "Toast bread, cut into soldiers for dipping. Eat from the pot if you want."
+    ],
+    "tip": "Eating toast soldiers dipped into soup is a sensory experience. It makes a meal feel like an event, which matters for ADHD brains. Refrigerate perishable leftovers within 2 hours (1 hour above 32°C / 90°F); use within 3–4 days and reheat to 74°C / 165°F. Check ingredient labels for allergens.",
+    "servings": 1
+  }
+]

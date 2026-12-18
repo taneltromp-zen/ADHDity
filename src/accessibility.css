@@ -1,0 +1,283 @@
+/* Shared accessibility corrections; recovered owner styles remain intact. */
+html {
+  /* Sticky header is ~88–100px; keep focused/skip targets from being obscured (WCAG 2.4.11). */
+  scroll-padding-top: 112px;
+}
+.ar-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+:where(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--ui-focus, #2a6a8f) !important;
+  outline-offset: 4px !important;
+  box-shadow: 0 0 0 7px #fff !important;
+}
+/* Keep sticky header from covering focused controls (WCAG 2.4.11). */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  scroll-margin-top: 112px;
+}
+:where(
+  button,
+  input:not([type="checkbox"]):not([type="radio"]),
+  select,
+  summary
+) {
+  min-height: 44px;
+}
+/* WCAG 2.2 2.5.8 Target Size (Minimum): 24×24 CSS px */
+:where(input[type="checkbox"], input[type="radio"]) {
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+}
+:where(input, select, textarea) {
+  border-color: #626d5d;
+}
+:where(input, textarea)::placeholder {
+  color: #555c50;
+  opacity: 1;
+}
+:where(nav a) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+:where(p a, li a) {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+:where(p a:visited, li a:visited, .page-content a:visited, .sitemap-list a:visited) {
+  color: #5a3d6e;
+}
+.breadcrumbs {
+  margin: 0 0 20px;
+  font:
+    15px/1.5 "DM Sans",
+    sans-serif;
+}
+.breadcrumbs__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--ui-muted, #5c5652);
+}
+.breadcrumbs__item:not(:last-child)::after {
+  content: "/";
+  margin-left: 10px;
+  color: var(--ui-control-line, #8a847c);
+}
+.breadcrumbs a {
+  color: var(--ui-accent-ink, #8a3528);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.breadcrumbs [aria-current="page"] {
+  color: var(--ui-ink, #1c1917);
+  font-weight: 650;
+}
+.sitemap-list {
+  margin: 0 0 28px;
+  padding-left: 1.2em;
+  columns: 2 220px;
+  column-gap: 32px;
+}
+.sitemap-list li {
+  break-inside: avoid;
+  margin: 0 0 8px;
+}
+.sitemap-list a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+button,
+a,
+summary {
+  touch-action: manipulation;
+}
+:where([tabindex="-1"]) {
+  scroll-margin-top: 24px;
+}
+.skip-link {
+  position: fixed;
+  left: 12px;
+  top: -120px;
+  z-index: 100000;
+  padding: 12px 18px;
+  background: #fff;
+  color: #143b24;
+  border: 2px solid #143b24;
+  border-radius: 8px;
+  font:
+    700 16px/1.5 system-ui,
+    sans-serif;
+}
+.skip-link:focus {
+  top: 12px;
+}
+.sitehead nav[aria-label] {
+  color: #4a4d42;
+  flex-wrap: wrap;
+}
+.ar-support__sub {
+  color: #4e5148;
+}
+.ar-supportbtn {
+  background: #174aab;
+}
+.adhdity-recipe,
+.adhdity-seo {
+  --soft: var(--ui-muted, #51615c) !important;
+}
+.adp,
+.adhdity-tool {
+  --text-mid: #4c5045;
+  --accent-mid: #2e583b;
+}
+.original-home .adp .adp-tab[aria-selected="true"] {
+  background: #305b3d;
+  color: #fff;
+}
+.original-home .adp .adp-note,
+.original-home .adp .adp-free-count,
+.original-home .adp .adp-h3 {
+  color: #4c5045;
+}
+.original-home .adp .adp-linkbtn {
+  color: #694514;
+}
+.adp-pw__buy {
+  background: #285637 !important;
+  color: #fff !important;
+  min-height: 44px;
+}
+.premium-page button {
+  background: #285637;
+  color: #fff;
+}
+.accessibility-tools {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+  background: #f5f6f0;
+  color: #243828;
+  font:
+    14px/1.6 system-ui,
+    sans-serif;
+}
+.accessibility-tools button {
+  background: #fff;
+  color: #243828;
+  border: 1px solid #596b53;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font: inherit;
+}
+.accessibility-tools button[aria-pressed="true"] {
+  background: #244c32;
+  color: #fff;
+}
+html[data-less-motion="true"] *,
+html[data-less-motion="true"] *::before,
+html[data-less-motion="true"] *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+html[data-less-motion="true"] img[src$=".gif"] {
+  visibility: hidden !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *:not(.mascot-bird):not(.mascot-bird *),
+  *:not(.mascot-bird):not(.mascot-bird *)::before,
+  *:not(.mascot-bird):not(.mascot-bird *)::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  img[src$=".gif"] {
+    visibility: hidden !important;
+  }
+}
+@media (forced-colors: active) {
+  button,
+  input,
+  select,
+  summary,
+  .adhdity-step {
+    border: 1px solid ButtonText !important;
+  }
+  [aria-pressed="true"] {
+    outline: 2px solid Highlight;
+    outline-offset: -4px;
+  }
+}
+@media (max-width: 480px) {
+  .sitehead {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .sitehead nav[aria-label] {
+    gap: 8px 18px;
+  }
+  .cook-mode {
+    max-height: calc(100dvh - 32px);
+    overflow: auto;
+  }
+}
+
+.legacy-page .ar-support__sub {
+  color: #454a40 !important;
+}
+.legacy-page .ar-supportbtn {
+  background: #174aab !important;
+}
+.page-content a[href^="mailto:"] {
+  color: #254c6b;
+}
+.legacy-page:not(.adhdity-recipe):not(.adhdity-seo)
+  .page-content
+  a:not(.ar-supportbtn) {
+  color: #254c6b;
+}
+.adhdity-recipe .adhdity-recipe__eyebrow {
+  color: var(--ui-accent-ink, #8a3528);
+}
+.original-home .adp,
+.adhdity-tool {
+  --accent: #305b3d;
+  --text-soft: #4c5045;
+}
+dialog.adp-pw {
+  --pw-mid: #43483d;
+  --pw-accent: #2e583b;
+  --pw-accent-mid: #254c32;
+  --pw-warm: #694514;
+  --pw-rose: #8e2b29;
+}
+.dialog.adp-pw .adp-pw__help a,
+dialog.adp-pw .adp-pw__help a {
+  color: #174c79;
+}
+/* The support mail link is also a filled button. */
+.legacy-page .page-content a.ar-supportbtn {
+  color: #fff !important;
+}

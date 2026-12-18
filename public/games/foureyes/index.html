@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Four Eyes Egg Slinger</title>
+<link rel="stylesheet" href="/games/foureyes/game.css">
+<link rel="canonical" href="https://adhdity.com/games/foureyes/"><meta name="description" content="Play the original Four Eyes Egg Slinger game on ADHDity."><meta name="robots" content="noindex, nofollow"><link rel="icon" href="/favicon.ico?v=transparent-2" sizes="16x16 32x32 48x48"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=transparent-2"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=transparent-2"></head>
+<body>
+<a class="skip-link" href="#gameCanvas">Skip to game</a>
+<main id="main">
+<h1 id="title">🥚 FOUR EYES EGG SLINGER 🦴</h1>
+<div id="canvasWrap">
+  <div id="gameHud">
+    <div id="gameHudLeft">
+      <div class="game-hud-box">🗺️ Level <span data-hud="lvl">1</span></div>
+      <div class="game-hud-box">🥚 <span data-hud="eggs">5</span></div>
+      <div class="game-hud-box">👹 <span data-hud="cave">0</span></div>
+      <div id="gameTimerBox" data-hud-timer>⏱ 30</div>
+    </div>
+    <div id="gameControls">
+      <button class="game-top-btn" id="fsBtnIn" aria-label="Toggle fullscreen">⛶</button>
+      <button class="game-top-btn" id="soundBtnIn" aria-label="Toggle sound">🔊</button>
+      <button class="game-top-btn exit" id="exitBtnIn">Exit</button>
+    </div>
+  </div>
+  <p id="gameInstructions" class="visually-hidden">Drag the egg backwards and release to launch it. Keyboard: focus the game, use arrow keys to aim, then Space or Enter to launch. Use the buttons to toggle sound, enter fullscreen, or exit.</p><canvas id="gameCanvas" width="1100" height="500" tabindex="0" role="application" aria-label="Four Eyes Egg Slinger game" aria-describedby="gameInstructions">This game requires a browser with canvas support.</canvas>
+  <div id="overlay">
+    <h2 id="ovTitle">🎉 Level Clear!</h2>
+    <p id="ovText">All meows and garden gnomes smashed!</p>
+    <button id="restartBtn">▶ Play Again!</button>
+  </div>
+  <div id="endingOverlay">
+    <div id="endingCard">
+      <h2>🏆 YOU DID IT! 🏆</h2>
+      <p>All 20 levels conquered!</p>
+      <canvas aria-label="Victory animation" role="img" id="endingCanvas" width="400" height="220"></canvas>
+      <button id="endingBtn">🔄 Start Again</button>
+    </div>
+  </div>
+  <div id="recipeOverlay">
+    <div id="recipeCard">
+      <div id="recipeEmoji">🥚</div>
+      <h2 id="recipeTitle">Energy Bowl</h2>
+      <p id="recipeSubtitle">Quick ADHD-friendly fuel ⚡</p>
+      <ul id="recipeIngredients"></ul>
+      <ol id="recipeSteps"></ol>
+      <button id="recipeDismiss">Back to game</button>
+    </div>
+  </div>
+</div>
+<section id="gameAccessibility" aria-label="Game accessibility controls">
+  <button id="pauseGame" type="button" aria-pressed="false">Pause game</button>
+  <label><input type="checkbox" id="practiceMode"> Untimed practice</label>
+  <details><summary>Keyboard and aiming controls</summary>
+    <p>Use arrow keys while the game has focus to aim; Space or Enter launches. P pauses. You can also use the controls below without dragging. Tab moves out of the game.</p>
+    <p id="boardDescription">The launcher is on the right. Shots travel left towards targets and obstacles.</p>
+    <label for="aimAngle">Upward angle <output id="angleValue" for="aimAngle">35 degrees</output></label>
+    <input id="aimAngle" type="range" min="10" max="80" value="35">
+    <label for="aimStrength">Launch strength <output id="strengthValue" for="aimStrength">70%</output></label>
+    <input id="aimStrength" type="range" min="20" max="100" value="70">
+    <button id="launchControl" type="button">Launch egg</button>
+  </details>
+  <p id="gameStatus" class="visually-hidden" role="status" aria-live="polite"></p>
+  <a href="/">Return to meal finder</a>
+</section>
+</main>
+<script src="/games/foureyes/game.js" defer></script>
+<script src="/games/foureyes/accessibility.js" defer></script>
+</body>
+</html>

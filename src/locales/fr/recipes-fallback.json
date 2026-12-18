@@ -1,0 +1,1050 @@
+[
+  {
+    "id": 1,
+    "name": "Le poulet qui pardonne",
+    "type": "meat",
+    "emoji": "🍗",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 240,
+    "badBrainScore": 3,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "slow-cooker",
+      "set-and-forget",
+      "batch",
+      "protein"
+    ],
+    "adhdNote": "Set a reminder and use a food thermometer. Slow cooking still needs safe temperatures; chicken can overcook.",
+    "ingredients": [
+      "4 bone-in chicken thighs",
+      "1 can diced tomatoes",
+      "1 packet onion soup mix",
+      "½ tsp garlic powder"
+    ],
+    "instructions": [
+      "Thaw chicken thighs fully in the refrigerator before adding to the slow cooker. Never put frozen raw chicken in a slow cooker.",
+      "Add diced tomatoes, soup mix and garlic powder. Follow your slow cooker manufacturer’s directions and keep the lid on.",
+      "Cook until a food thermometer reads at least 74°C / 165°F in the thickest part, away from bone. Time alone is not a safety check. Serve with microwave rice."
+    ],
+    "tip": "Achetez les sachets de riz au micro-ondes. Votre seul travail lorsque cela est fait est d’en ouvrir un et d’appuyer sur un bouton. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 4
+  },
+  {
+    "id": 2,
+    "name": "Toast de sardines à 3 ingrédients",
+    "type": "meat",
+    "emoji": "🐟",
+    "category": "Lunch",
+    "steps": [],
+    "dishes": 0,
+    "prepMin": 2,
+    "cookMin": 0,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "zero-cleanup",
+      "omega-3",
+      "dopamine-boost"
+    ],
+    "adhdNote": "A quick protein option with no cooking required. Food is not a treatment for ADHD.",
+    "ingredients": [
+      "1 tin sardines in olive oil (lemon or hot sauce variety)",
+      "2 slices sourdough bread",
+      "Hot sauce or mustard"
+    ],
+    "instructions": [
+      "Toast bread (or don't, stale bread works fine).",
+      "Drain tin slightly, fork sardines directly onto toast, add hot sauce."
+    ],
+    "tip": "La marque King Oscar dans l'huile d'olive citronnée n'a rien à voir avec le stéréotype effrayant de la sardine. Essayez-le une fois. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 3,
+    "name": "Assiette roulée à la dinde et au fromage à la crème",
+    "type": "meat",
+    "emoji": "🌀",
+    "category": "Lunch",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 4,
+    "cookMin": 0,
+    "badBrainScore": 3,
+    "glutenFree": true,
+    "lactoseFree": false,
+    "tags": [
+      "no-cook",
+      "no-heat",
+      "protein",
+      "assembly"
+    ],
+    "adhdNote": "No heat. No waiting. No timers. Designed for the days when turning on the stove feels like climbing Everest. Assembly is the whole job.",
+    "ingredients": [
+      "6 slices deli turkey",
+      "2 tbsp cream cheese (any flavor)",
+      "Handful of baby carrots or cucumber slices",
+      "Optional: everything bagel seasoning"
+    ],
+    "instructions": [
+      "Smear cream cheese on each turkey slice, roll it up",
+      "Pile on a plate with carrots. Sprinkle seasoning if you feel fancy."
+    ],
+    "tip": "Pré-portez du fromage à la crème dans un ramequin les bons jours afin de pouvoir le déguster les mauvais jours. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 4,
+    "name": "Bol de riz du chaos au bœuf haché",
+    "type": "meat",
+    "emoji": "🥩",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 12,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "one-pan",
+      "batch",
+      "high-protein",
+      "filling"
+    ],
+    "adhdNote": "One pan. Big batch. Makes 4 meals. The 'chaos' means you don't need to measure anything, just taste as you go. ADHD-friendly cooking is permission cooking.",
+    "ingredients": [
+      "500g ground beef",
+      "2 microwave rice pouches",
+      "3 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "1 tsp garlic powder",
+      "Green onions or sesame seeds to top"
+    ],
+    "instructions": [
+      "Cook ground beef in a pan, stirring and breaking it apart. Check it reaches 71°C / 160°F with a food thermometer before tasting.",
+      "Drain excess fat if a lot, leave a little for flavor",
+      "Add soy sauce, sesame oil, garlic powder, stir and taste, add more soy if needed",
+      "Microwave rice pouches, pour beef mixture on top, garnish"
+    ],
+    "tip": "Préparez le lot complet dimanche. Celui-ci se réfrigère pendant 4 jours et se réchauffe en 90 secondes. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 4
+  },
+  {
+    "id": 5,
+    "name": "Omelette en tasse pour micro-ondes",
+    "type": "meat",
+    "emoji": "🥚",
+    "category": "Breakfast",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 2,
+    "badBrainScore": 3,
+    "glutenFree": true,
+    "lactoseFree": false,
+    "tags": [
+      "microwave",
+      "protein",
+      "one-mug",
+      "zero-cleanup"
+    ],
+    "adhdNote": "A real omelette requires flipping, timing, and attention. This does not. You make this in the mug you drink coffee from. You eat from the mug. One item to wash.",
+    "ingredients": [
+      "2 eggs",
+      "2 tbsp milk",
+      "2 tbsp shredded cheese",
+      "2 tbsp diced ham or turkey (pre-diced from deli)",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Crack eggs into a large mug, add milk, salt, pepper, whisk with a fork.",
+      "Add ham and cheese, stir.",
+      "Microwave in a microwave-safe mug in short bursts, stirring between bursts, until the egg mixture reaches 71°C / 160°F throughout. Let stand briefly; use oven mitts."
+    ],
+    "tip": "Un peu pas assez cuit, c'est bien, la chaleur résiduelle le termine. Ne continuez pas à passer au micro-ondes, sinon cela deviendra caoutchouteux. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 6,
+    "name": "Saumon passif + légumes surgelés",
+    "type": "meat",
+    "emoji": "🐠",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 18,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "sheet-pan",
+      "omega-3",
+      "passive-cook",
+      "minimal-cleanup"
+    ],
+    "adhdNote": "Passive cooking is the ADHD superpower, the oven does the work while you do literally anything else. Set a timer (important: use a phone alarm) and walk away.",
+    "ingredients": [
+      "2 salmon fillets (fresh or thawed)",
+      "1 bag frozen broccoli or mixed veg",
+      "2 tbsp olive oil",
+      "Salt, pepper, garlic powder",
+      "Lemon juice from a bottle"
+    ],
+    "instructions": [
+      "Preheat oven to 200°C / 400°F, line a baking tray with foil (no cleaning)",
+      "Dump frozen veg on tray, add salmon on top, drizzle everything with oil, season",
+      "Bake until the thickest part of the salmon reaches 63°C / 145°F on a food thermometer and vegetables are cooked according to their package. Use oven mitts; add lemon before serving."
+    ],
+    "tip": "Doublure en aluminium = pas de lavage du plateau. C'est tout le truc. Utilisez du papier d’aluminium à chaque fois. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 2
+  },
+  {
+    "id": 7,
+    "name": "N'importe quoi Brouiller",
+    "type": "meat",
+    "emoji": "🍳",
+    "category": "Breakfast",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 2,
+    "cookMin": 5,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": false,
+    "tags": [
+      "fridge-cleanout",
+      "flexible",
+      "protein",
+      "quick"
+    ],
+    "adhdNote": "Use safe leftovers and vegetables you already have. Discard spoiled food or food with uncertain storage history.",
+    "ingredients": [
+      "3 eggs",
+      "Any leftover meat (chopped deli meat, last night's chicken, cooked bacon)",
+      "Fresh, unspoiled vegetables (spinach, pepper, mushroom)",
+      "Cheese",
+      "Butter or oil"
+    ],
+    "instructions": [
+      "Melt butter in a pan on medium. Add unspoiled vegetables and fully cooked leftover meat. Heat leftovers to 74°C / 165°F.",
+      "Add eggs and stir until firm; egg dishes should reach 71°C / 160°F.",
+      "Top with cheese, eat from the pan if the thought of another dish is too much"
+    ],
+    "tip": "Pré-lavez vos épinards lorsque vous les achetez. Les épinards déjà propres sont utilisés. Les épinards sales pourrissent. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 8,
+    "name": "Mise à niveau de la rôtisserie Ramen",
+    "type": "meat",
+    "emoji": "🍜",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 5,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "quick",
+      "comfort",
+      "protein",
+      "cozy"
+    ],
+    "adhdNote": "A warm bowl with cooked chicken and egg, using a short ingredient list.",
+    "ingredients": [
+      "1 packet instant ramen (discard half the salt packet)",
+      "Pulled rotisserie chicken (½ cup)",
+      "1 soft-boiled egg or a crack-in raw egg",
+      "1 tbsp soy sauce",
+      "Sesame oil and chili flakes"
+    ],
+    "instructions": [
+      "Cook ramen according to the packet in a pot; use half the flavour sachet if preferred.",
+      "Add the egg and cook until both white and yolk are firm, or use a pasteurized egg.",
+      "Add cooked chicken, soy sauce and sesame oil. Heat leftovers to 74°C / 165°F.",
+      "Serve in a bowl; add chili flakes if you like."
+    ],
+    "tip": "Conservez toujours un poulet rôti au réfrigérateur. Il améliore 6 repas paresseux différents. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 9,
+    "name": "Galettes de saumon à 2 ingrédients",
+    "type": "meat",
+    "emoji": "🫓",
+    "category": "Lunch",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 8,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "canned-goods",
+      "protein",
+      "omega-3",
+      "batch"
+    ],
+    "adhdNote": "Canned salmon is one of the most nutritionally dense foods available. This requires no fresh fish, no defrosting, no planning ahead. A pantry recipe.",
+    "ingredients": [
+      "2 cans pink salmon (drained)",
+      "2 eggs",
+      "Salt, pepper, garlic powder",
+      "Oil for frying",
+      "Tartar sauce or hot sauce to serve"
+    ],
+    "instructions": [
+      "Mix drained salmon and eggs together in a bowl with seasoning",
+      "Form into 4 rough patties — they don't have to be perfect",
+      "Fry in an oiled pan, turning until golden and the egg mixture reaches 71°C / 160°F throughout."
+    ],
+    "tip": "Préparez les 4 même si vous n'en avez faim que pour 2. Galettes de saumon froides sur crackers demain = un autre repas résolu. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 2
+  },
+  {
+    "id": 10,
+    "name": "Riz frit au hot-dog",
+    "type": "meat",
+    "emoji": "🌭",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 8,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "one-pan",
+      "quick",
+      "comfort",
+      "kid-approved"
+    ],
+    "adhdNote": "Fried rice is the ultimate fridge-cleanout meal. Hot dogs slice into coins with scissors — no chopping board. This is deliberate. Scissors cut food. Use them more.",
+    "ingredients": [
+      "2 cups leftover rice (or 1 microwave pouch)",
+      "3 hot dogs",
+      "2 eggs",
+      "3 tbsp soy sauce",
+      "1 tbsp oil",
+      "Frozen peas (handful)"
+    ],
+    "instructions": [
+      "Heat oil in a wide pan on high. Snip hot dogs into coins directly into the pan using scissors.",
+      "Fry hot dogs 2 min, push to the side. Crack eggs in, scramble quickly.",
+      "Add rice and frozen peas, pour soy sauce over everything",
+      "Stir-fry until eggs are firm, vegetables meet their package cooking directions, and the rice and hot dogs reach 74°C / 165°F. Use only promptly refrigerated leftover rice."
+    ],
+    "tip": "Le riz froid d'un jour donne un meilleur riz frit. Les restes de riz à emporter sont parfaits pour cela. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 2
+  },
+  {
+    "id": 11,
+    "name": "Purée de tacos à la poêle",
+    "type": "meat",
+    "emoji": "🌮",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 12,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": false,
+    "tags": [
+      "one-pan",
+      "batch",
+      "high-protein",
+      "customisable"
+    ],
+    "adhdNote": "All the taco ingredients cooked together in one pan — no assembly required. Assembly is where ADHD brains lose momentum. This removes that step entirely.",
+    "ingredients": [
+      "500g ground beef or turkey",
+      "1 packet taco seasoning",
+      "1 can black beans (drained)",
+      "1 can corn (drained)",
+      "Shredded cheese, sour cream, salsa to top"
+    ],
+    "instructions": [
+      "Cook meat in a pan, breaking it apart; check ground beef reaches 71°C / 160°F or ground turkey reaches 74°C / 165°F before tasting. Drain fat carefully.",
+      "Add taco seasoning + 3 tbsp water, stir",
+      "Add beans and corn, stir together and heat through 3 min",
+      "Top with cheese and whatever condiments you have"
+    ],
+    "tip": "Ajoutez-y des chips tortilla comme des nachos si vous ne pouvez pas faire cuire du riz ou emballer un burrito. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 4
+  },
+  {
+    "id": 12,
+    "name": "Dump Bag Poulet Grec",
+    "type": "meat",
+    "emoji": "🫙",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 0,
+    "prepMin": 5,
+    "cookMin": 420,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "slow-cooker",
+      "set-and-forget",
+      "batch",
+      "meal-prep"
+    ],
+    "adhdNote": "Everything goes in a bag the night before. In the morning you dump the bag in the slow cooker. That's it. Night-before prep on a good brain day eliminates morning decisions on a bad one.",
+    "ingredients": [
+      "4 chicken thighs",
+      "Juice of 1 lemon",
+      "3 tbsp olive oil",
+      "2 tsp oregano",
+      "1 tsp garlic powder",
+      "Salt and pepper"
+    ],
+    "instructions": [
+      "Use fully thawed chicken. Combine ingredients in a food-safe bag and refrigerate overnight; keep raw chicken refrigerated.",
+      "Empty the bag into the slow cooker in the morning. Wash hands and surfaces after handling raw poultry.",
+      "Follow the cooker manufacturer’s directions. Cook until the thickest part reaches at least 74°C / 165°F on a food thermometer. Serve with pitta and hummus or rice."
+    ],
+    "tip": "Préparez 3 sacs à la fois et congelez-en 2. Vous avez maintenant 2 futurs repas qui ne nécessitent aucune réflexion matinale. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 4
+  },
+  {
+    "id": 13,
+    "name": "Barre tendre de poulet à la friteuse à air",
+    "type": "meat",
+    "emoji": "🍗",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 0,
+    "prepMin": 2,
+    "cookMin": 14,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "air-fryer",
+      "zero-cleanup",
+      "comfort",
+      "kid-approved"
+    ],
+    "adhdNote": "A 'bar' means 3 small dipping sauces lined up. The choice of what to dip into is engaging for ADHD brains. Tiny decisions that feel fun, not overwhelming.",
+    "ingredients": [
+      "Frozen chicken tenders or nuggets",
+      "Hot sauce",
+      "Honey mustard",
+      "Ranch or mayo"
+    ],
+    "instructions": [
+      "Cook frozen chicken tenders according to the package and appliance directions; products may be raw or pre-cooked. Check the thickest part reaches 74°C / 165°F with a food thermometer.",
+      "Serve with your choice of sauces. Wash hands and surfaces after handling raw poultry."
+    ],
+    "tip": "Le cadrage de « l’événement » est important. Donnez à votre cerveau une raison d’apprécier le repas plutôt que de simplement tolérer de manger. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 14,
+    "name": "Pâtes au poulet en conserve",
+    "type": "meat",
+    "emoji": "🍝",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 2,
+    "prepMin": 5,
+    "cookMin": 12,
+    "badBrainScore": 1,
+    "glutenFree": false,
+    "lactoseFree": false,
+    "tags": [
+      "pantry-meal",
+      "filling",
+      "batch",
+      "no-fresh-ingredients"
+    ],
+    "adhdNote": "Every ingredient is shelf-stable. You don't need to have planned for this. When the fridge is empty and ordering in feels like too many decisions, this exists.",
+    "ingredients": [
+      "200g pasta (any shape)",
+      "1 can cooked chicken breast",
+      "1 jar pasta sauce",
+      "Garlic powder",
+      "Dried chilli flakes",
+      "Parmesan from a bag"
+    ],
+    "instructions": [
+      "Boil pasta in salted water per packet",
+      "While pasta cooks: heat jarred sauce in a separate small pan, add drained canned chicken, garlic powder, chilli",
+      "Drain pasta, pour sauce over",
+      "Top with parmesan"
+    ],
+    "tip": "Pas de passoire ? Inclinez légèrement le couvercle tout en le tenant et versez l'eau lentement. Fonctionne bien. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 3
+  },
+  {
+    "id": 15,
+    "name": "Riz rapide au bacon frit aux œufs",
+    "type": "meat",
+    "emoji": "🥓",
+    "category": "Breakfast",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 10,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "one-pan",
+      "comfort",
+      "filling",
+      "savoury-breakfast"
+    ],
+    "adhdNote": "Designed for people who hate breakfast food but need to eat in the morning. Savoury, filling, protein-heavy, and cooks while you're waking up.",
+    "ingredients": [
+      "Scissors-snipped bacon strips (5-6 rashers, cut with scissors — no chopping board)",
+      "1 microwave rice pouch",
+      "2 eggs",
+      "Soy sauce",
+      "Sesame oil"
+    ],
+    "instructions": [
+      "Snip bacon into a cold pan using scissors, turn heat to medium — bacon renders its own fat",
+      "Microwave rice pouch 90 seconds, add to pan when bacon is crispy",
+      "Push rice aside, add eggs and scramble until firm. Mix together and heat the whole dish to 74°C / 165°F.",
+      "Splash of soy sauce and sesame oil, stir, eat"
+    ],
+    "tip": "Les ciseaux directement dans la poêle signifient zéro planche à découper, zéro couteau. C'est le mouvement. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 16,
+    "name": "Soupe Miso Instantanée + Tofu Soyeux",
+    "type": "vegan",
+    "emoji": "🍵",
+    "category": "Lunch",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 2,
+    "cookMin": 2,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "warm",
+      "comfort",
+      "one-bowl"
+    ],
+    "adhdNote": "A short ingredient list and a warm bowl can make a meal easier to start.",
+    "ingredients": [
+      "1 packet instant miso soup",
+      "½ block silken tofu (scoop from packet with a spoon)",
+      "1 green onion (snip over the top)",
+      "Optional: a handful of frozen edamame cooked according to the package"
+    ],
+    "instructions": [
+      "Boil kettle. Pour over miso packet in a large mug or bowl.",
+      "Spoon in silken tofu (it breaks apart — that's fine), snip green onion on top."
+    ],
+    "tip": "Le tofu soyeux est présenté dans des boîtes Tetra Pak de longue conservation. Gardez-en 3 dans votre placard à tout moment. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 17,
+    "name": "Wrap énergétique à la banane et au beurre de cacahuète",
+    "type": "vegan",
+    "emoji": "🍌",
+    "category": "Breakfast",
+    "steps": [],
+    "dishes": 0,
+    "prepMin": 2,
+    "cookMin": 0,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "zero-cleanup",
+      "sweet",
+      "portable"
+    ],
+    "adhdNote": "A quick wrap with no cooking. Choose nut butter that is safe for your allergies.",
+    "ingredients": [
+      "1 large flour tortilla",
+      "2 tbsp peanut butter (or almond butter)",
+      "1 banana",
+      "Optional: drizzle of honey and chia seeds"
+    ],
+    "instructions": [
+      "Spread peanut butter across the tortilla.",
+      "Place whole peeled banana at one edge, roll the tortilla around it."
+    ],
+    "tip": "Mangez-le comme un burrito en sortant. Il n'est pas nécessaire de le couper. Il n’y a pas besoin d’assiette. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 18,
+    "name": "Bol Edamame Sel et Poivre",
+    "type": "vegan",
+    "emoji": "🫛",
+    "category": "Snack",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 1,
+    "cookMin": 4,
+    "badBrainScore": 3,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "microwave",
+      "protein",
+      "snack",
+      "dopamine-texture"
+    ],
+    "adhdNote": "The act of popping edamame from pods is repetitive and satisfying — a texture and sensory experience that's great for ADHD brains that need something to do with their hands.",
+    "ingredients": [
+      "1 cup frozen edamame in pods",
+      "Flaky sea salt",
+      "Black pepper",
+      "Optional: sesame oil drizzle"
+    ],
+    "instructions": [
+      "Microwave frozen edamame per packet (usually 3–4 min).",
+      "Toss with salt, pepper, and sesame oil if using."
+    ],
+    "tip": "Mangez-les directement du bol avec vos mains. L’acte manuel de les cosser est le point important. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 19,
+    "name": "Sandwich aux pois chiches écrasés",
+    "type": "vegan",
+    "emoji": "🥪",
+    "category": "Lunch",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 0,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "protein",
+      "filling",
+      "no-heat"
+    ],
+    "adhdNote": "You mash directly in the can with a fork. No bowl transfer, no food processor, no extra dishes. The fork-in-the-can approach is deliberate ADHD kitchen design.",
+    "ingredients": [
+      "1 can chickpeas (drained — keep the liquid)",
+      "2 tbsp mayo or vegan mayo",
+      "1 tsp dijon mustard",
+      "Salt, pepper, garlic powder",
+      "2 slices of bread"
+    ],
+    "instructions": [
+      "Drain chickpeas, mash directly in the can with a fork — leave some chunks",
+      "Add mayo, mustard, salt, garlic powder, mix in the can",
+      "Pile onto bread, add lettuce or cucumber if you have it"
+    ],
+    "tip": "Celui-ci se conserve 3 jours dans un contenant hermétique. Faites-en un supplément pendant que la boîte est ouverte. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 2
+  },
+  {
+    "id": 20,
+    "name": "Soupe paresseuse aux lentilles",
+    "type": "vegan",
+    "emoji": "🍲",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 300,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "slow-cooker",
+      "set-and-forget",
+      "batch",
+      "high-protein"
+    ],
+    "adhdNote": "Red lentils soften as they cook. Follow the lentil and appliance instructions and cook until completely tender.",
+    "ingredients": [
+      "1.5 cups red lentils (rinsed once)",
+      "1 can crushed tomatoes",
+      "1 litre vegetable stock",
+      "1 can coconut milk",
+      "2 tsp cumin",
+      "1 tsp turmeric",
+      "1 tsp garlic powder",
+      "Juice of 1 lemon"
+    ],
+    "instructions": [
+      "Put everything except lemon juice into slow cooker",
+      "Stir once. Set LOW 5–6 hours or HIGH 3 hours.",
+      "Stir in lemon juice at end. Serve with crusty bread."
+    ],
+    "tip": "Cela fait 6 portions et est meilleur le lendemain. Répartir dans des contenants le soir même pour que vous n'ayez pas à prendre une seule décision à l'avenir. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 6
+  },
+  {
+    "id": 21,
+    "name": "Toast à l'avocat tout",
+    "type": "vegan",
+    "emoji": "🥑",
+    "category": "Breakfast",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 4,
+    "cookMin": 0,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "dopamine-flavour",
+      "quick",
+      "visual"
+    ],
+    "adhdNote": "The 'everything bagel' seasoning is doing the heavy lifting here — it has salt, onion, garlic, sesame, and poppy seeds, which means you only need to add one thing to make it taste complete.",
+    "ingredients": [
+      "1 ripe avocado",
+      "2 slices sourdough or seeded bread",
+      "Everything bagel seasoning",
+      "Chilli flakes",
+      "Lemon juice (from a bottle)"
+    ],
+    "instructions": [
+      "Toast bread",
+      "Halve avocado, scoop onto toast, mash roughly with a fork on the bread",
+      "Squeeze lemon juice, sprinkle everything seasoning generously, add chilli"
+    ],
+    "tip": "Les avocats mûrs au réfrigérateur durent encore 2 jours. Achetez-en 2 en même temps lorsqu'ils sont mûrs. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 22,
+    "name": "Nouilles froides aux arachides",
+    "type": "vegan",
+    "emoji": "🥜",
+    "category": "Lunch",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 8,
+    "cookMin": 8,
+    "badBrainScore": 1,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "batch",
+      "no-heat-to-eat",
+      "filling",
+      "dopamine-flavour"
+    ],
+    "adhdNote": "Eat immediately or refrigerate promptly in shallow containers. Use within 3–4 days; freeze portions if keeping longer.",
+    "ingredients": [
+      "200g soba noodles or spaghetti",
+      "3 tbsp peanut butter",
+      "2 tbsp soy sauce",
+      "1 tbsp rice vinegar or any vinegar",
+      "1 tsp sesame oil",
+      "1 tsp chilli sauce",
+      "Splash of warm water to thin"
+    ],
+    "instructions": [
+      "Cook noodles per packet, drain and rinse under cold water immediately",
+      "Whisk peanut butter, soy, vinegar, sesame oil, chilli, and water in the same pot you cooked the noodles in",
+      "Toss noodles in sauce, refrigerate or eat immediately"
+    ],
+    "tip": "Ajoutez des edamames surgelés (au micro-ondes) ou des carottes râpées si vous voulez y ajouter un légume. Les deux prennent 10 secondes. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 3
+  },
+  {
+    "id": 23,
+    "name": "Quesadilla aux haricots noirs",
+    "type": "vegan",
+    "emoji": "🫘",
+    "category": "Lunch",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 5,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": false,
+    "tags": [
+      "quick",
+      "filling",
+      "protein",
+      "customisable"
+    ],
+    "adhdNote": "A quesadilla is forgiving. Undercooked? Fine. Slightly burnt? Fine. Fallen apart? It's a taco now. You cannot fail this meal.",
+    "ingredients": [
+      "2 large tortillas",
+      "½ can black beans (drained)",
+      "Handful of shredded vegan or regular cheese",
+      "Tsp cumin",
+      "Salsa to serve"
+    ],
+    "instructions": [
+      "Lay one tortilla flat in a pan over medium heat",
+      "Scatter beans and cheese on half the tortilla, sprinkle cumin, fold the other half over",
+      "Cook 2–3 min per side until golden, serve with salsa"
+    ],
+    "tip": "Vous pouvez le faire au micro-ondes en 90 secondes. Ce ne sera pas croustillant mais ce sera de la nourriture et c'est le but. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 24,
+    "name": "Le Conseil du Houmous",
+    "type": "vegan",
+    "emoji": "🥙",
+    "category": "Snack / Lunch",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 0,
+    "badBrainScore": 3,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "assembly",
+      "social-friendly",
+      "no-heat"
+    ],
+    "adhdNote": "Spreading hummus on a plate and arranging dippers around it is the art project version of feeding yourself. It's visually satisfying, engages your hands, and counts as a full meal.",
+    "ingredients": [
+      "1 tub store-bought hummus",
+      "Pitta bread or crackers",
+      "Cherry tomatoes",
+      "Cucumber slices",
+      "Olives",
+      "Carrot sticks"
+    ],
+    "instructions": [
+      "Spoon hummus onto a plate. Arrange your dippers around it. Eat by dipping."
+    ],
+    "tip": "Plus la planche est visuellement intéressante, plus vous obtenez de dopamine en la réalisant. Ajoutez du paprika sur le houmous, un filet d'huile d'olive. Une minute de flair donne l'impression d'être un repas. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 25,
+    "name": "Barre de pommes de terre cuites au micro-ondes",
+    "type": "vegan",
+    "emoji": "🥔",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 2,
+    "cookMin": 10,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "microwave",
+      "filling",
+      "customisable",
+      "one-dish"
+    ],
+    "adhdNote": "A baked potato in the microwave is one of the most underrated ADHD meals. 10 minutes, zero supervision, and it becomes a completely different meal depending on what you put on it.",
+    "ingredients": [
+      "1 large baking potato",
+      "Vegan butter or olive oil",
+      "Toppings: baked beans, vegan cheese, hummus, salsa, or just salt and pepper"
+    ],
+    "instructions": [
+      "Pierce potato all over with a fork (skip this and it may explode — do this step)",
+      "Microwave on high 5 min, flip, microwave another 4–5 min until soft when squeezed",
+      "Split open, load with whatever toppings are in your fridge"
+    ],
+    "tip": "Les fèves au lard versées dans une boîte de conserve sur une pomme de terre cuite au micro-ondes constituent un repas complet. C'est une nutrition complète. Aucune honte. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 26,
+    "name": "Gruau de nuit au chia",
+    "type": "vegan",
+    "emoji": "🫙",
+    "category": "Breakfast",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 0,
+    "badBrainScore": 1,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "prep-ahead",
+      "batch",
+      "no-heat",
+      "sweet"
+    ],
+    "adhdNote": "Zero morning effort required — this is made the night before on a better brain day. Chia seeds mean it thickens itself. Nothing to cook. Grab it from the fridge and eat.",
+    "ingredients": [
+      "½ cup rolled oats",
+      "1 tbsp chia seeds",
+      "1 cup oat milk or any plant milk",
+      "1 tbsp maple syrup or honey",
+      "½ tsp vanilla extract",
+      "Berries or banana to top"
+    ],
+    "instructions": [
+      "Mix oats, chia, milk, syrup, and vanilla in a jar or container — stir well",
+      "Refrigerate overnight. Top with fruit in the morning. Eat cold."
+    ],
+    "tip": "Préparez 3 pots dimanche. Vous avez résolu les problèmes du lundi, mardi et mercredi matin en 10 minutes. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 27,
+    "name": "Riz frit aux légumes surgelés",
+    "type": "vegan",
+    "emoji": "🍚",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 2,
+    "cookMin": 10,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "one-pan",
+      "freezer-meal",
+      "batch",
+      "filling"
+    ],
+    "adhdNote": "This is the full-vegan version of the classic ADHD fried rice formula. All vegetables come from the freezer — no chopping, no prep, no going bad in the fridge.",
+    "ingredients": [
+      "1 microwave rice pouch (cooked and cooled, or leftover rice)",
+      "2 cups frozen mixed vegetables",
+      "2 tbsp soy sauce",
+      "1 tbsp sesame oil",
+      "1 tsp garlic powder",
+      "Chilli flakes to taste"
+    ],
+    "instructions": [
+      "Heat oil in a wide pan or wok on high heat",
+      "Add frozen veg straight from the bag — stir-fry 3 min until defrosted and slightly charred",
+      "Add safely refrigerated rice or a freshly cooked pouch. Stir-fry until the entire dish reaches 74°C / 165°F; cook frozen vegetables according to their package.",
+      "Add soy sauce, sesame oil, garlic, chilli — toss and serve"
+    ],
+    "tip": "La chaleur élevée est le secret. N'en ayez pas peur. C'est ce qui donne au riz frit un goût de plats à emporter et non de bouillie triste. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 2
+  },
+  {
+    "id": 28,
+    "name": "Curry à la noix de coco et à la noix de coco",
+    "type": "vegan",
+    "emoji": "🍛",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 5,
+    "cookMin": 20,
+    "badBrainScore": 2,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "one-pot",
+      "batch",
+      "comfort",
+      "warming"
+    ],
+    "adhdNote": "Everything from cans and a jar. No fresh vegetables to chop (unless you want to). This is pantry-only cooking on purpose. You can make this when the fridge is empty.",
+    "ingredients": [
+      "1 can chickpeas (drained)",
+      "1 can coconut milk",
+      "1 can chopped tomatoes",
+      "2 tbsp curry paste (red or tikka)",
+      "1 tsp garlic powder",
+      "1 tsp cumin"
+    ],
+    "instructions": [
+      "Open all cans. Pour coconut milk, tomatoes, and curry paste into a saucepan over medium heat.",
+      "Add chickpeas, garlic powder, cumin — stir and bring to a simmer",
+      "Simmer uncovered 15–20 min, stirring occasionally. Serve over microwave rice."
+    ],
+    "tip": "Cela se congèle parfaitement. Versez à plat dans des sacs de congélation et congelez – vous avez maintenant de futurs repas d’urgence prêts. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 3
+  },
+  {
+    "id": 29,
+    "name": "Assiette protéinée aux pommes et au beurre de cacahuète",
+    "type": "vegan",
+    "emoji": "🍎",
+    "category": "Snack / Breakfast",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 0,
+    "badBrainScore": 3,
+    "glutenFree": true,
+    "lactoseFree": true,
+    "tags": [
+      "no-cook",
+      "zero-effort",
+      "sweet",
+      "protein"
+    ],
+    "adhdNote": "A simple snack with fruit and nut butter. Check nut and seed allergy labels.",
+    "ingredients": [
+      "1 apple (sliced, or just bite it whole if slicing feels like too much)",
+      "3 tbsp peanut butter or almond butter",
+      "Optional: chia seeds, hemp seeds, or granola sprinkled on the peanut butter"
+    ],
+    "instructions": [
+      "Slice apple or eat whole. Dip in peanut butter. Eat."
+    ],
+    "tip": "Pressez un peu de jus de citron sur les tranches de pommes si vous les préparez à l'avance : elles ne bruniront pas. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  },
+  {
+    "id": 30,
+    "name": "Soupe aux tomates et trempettes de pain grillé élevées",
+    "type": "vegan",
+    "emoji": "🍅",
+    "category": "Dinner",
+    "steps": [],
+    "dishes": 1,
+    "prepMin": 3,
+    "cookMin": 8,
+    "badBrainScore": 2,
+    "glutenFree": false,
+    "lactoseFree": true,
+    "tags": [
+      "can-only",
+      "comfort",
+      "warming",
+      "one-pot"
+    ],
+    "adhdNote": "Olive oil, balsamic and chilli can add flavor to canned soup with little preparation.",
+    "ingredients": [
+      "1 can condensed or regular tomato soup",
+      "Splash of oat milk or any cream/milk",
+      "1 tsp olive oil",
+      "Pinch of chilli flakes",
+      "Dash of balsamic vinegar",
+      "2 slices bread for dipping"
+    ],
+    "instructions": [
+      "Heat soup per tin instructions, add milk for creaminess",
+      "Stir in olive oil, balsamic, and chilli — taste and adjust",
+      "Toast bread, cut into soldiers for dipping. Eat from the pot if you want."
+    ],
+    "tip": "Manger des toasts soldats trempés dans de la soupe est une expérience sensorielle. Cela donne l’impression qu’un repas est un événement, ce qui est important pour le cerveau du TDAH. Réfrigérer les restes périssables dans les 2 heures (1 heure au-dessus de 32°C / 90°F) ; utiliser dans les 3 à 4 jours et réchauffer à 74°C / 165°F. Vérifiez les étiquettes des ingrédients pour les allergènes.",
+    "servings": 1
+  }
+]

@@ -1,0 +1,5 @@
+.vercel
+.env*
+src/wordpress-tool/meal-parts/
+src/locales/*/meal-parts/
+node_modules

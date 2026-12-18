@@ -1,0 +1,335 @@
+@scope (:root:not(.wordpress-home)) {
+  /* React integration for the supplied WordPress styles. Original CSS stays byte-identical. */
+  body {
+    background: #fafaf7;
+    color: #1d1b16;
+  }
+  .sitehead {
+    color: #1d1b16;
+  }
+  .brand,
+  .brand span {
+    color: #31523b;
+  }
+  .sitehead nav {
+    color: #5c5950;
+  }
+  .migrated-home {
+    max-width: 1120px;
+    padding-top: 16px;
+  }
+  .adhdity-tool .tool-logo {
+    display: block;
+    width: 190px;
+    height: auto;
+    max-height: 140px;
+    object-fit: contain;
+    margin: 0 auto 22px;
+  }
+  .adhdity-tool .header h1 {
+    margin: 0 0 10px;
+  }
+  .adhdity-tool .header p {
+    margin: 0;
+  }
+  .adhdity-tool .ing-btn .label {
+    margin: 0;
+    float: none;
+  }
+  .adhdity-tool .ing-btn .check {
+    color: white;
+    margin: 0;
+    font-size: 14px;
+  }
+  .adhdity-tool .result-card .pill,
+  .adhdity-tool .result-card .metrics span {
+    background: var(--pill-bg);
+    color: var(--text-mid);
+  }
+  .adhdity-tool .result-card h3 {
+    font-family: var(--font-display);
+  }
+  .adhdity-tool .rescue {
+    background: var(--warm-bg);
+    border: 1px solid var(--tip-border);
+  }
+  .adhdity-tool .soft-btn {
+    background: var(--accent-light);
+    color: var(--accent-mid);
+    border-color: var(--accent);
+  }
+  .migrated-home .adhdity-recipes {
+    max-width: 1000px;
+    margin: 55px auto 0;
+  }
+  .adhdity-recipes .ar-hero {
+    border: 0;
+    border-radius: 0;
+  }
+  .adhdity-recipes .ar-title em {
+    color: #49634c;
+  }
+  .adhdity-recipes .ar-kicker {
+    color: #62615c;
+  }
+  .adhdity-recipes .ar-statebtn {
+    flex-direction: row;
+  }
+  .ar-state-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: flex-start;
+  }
+  .adhdity-recipes .ar-statebtn[aria-pressed="true"] {
+    background: #245dbe;
+    border-color: #245dbe;
+  }
+  .adhdity-recipes .ar-statebtn[aria-pressed="true"] small {
+    color: white;
+  }
+  .adhdity-recipes .primary {
+    background: var(--btn-dark);
+    box-shadow: var(--btn-dark-shadow);
+  }
+  .adhdity-recipes .ar-wrap {
+    padding: 24px 16px 40px;
+  }
+  .adhdity-recipes .results-header {
+    margin-top: 25px;
+  }
+  .adhdity-recipes .ar-card {
+    padding: 24px;
+  }
+  .adhdity-recipes .grocery {
+    margin: 0 16px 30px;
+  }
+  .content-shell {
+    max-width: none;
+    padding: 0 0 40px;
+  }
+  .legacy-page.adhdity-recipe,
+  .adhdity-footer {
+    width: 100%;
+    left: auto;
+    right: auto;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .legacy-page.adhdity-recipe {
+    background: var(--bg);
+  }
+  .legacy-page.adhdity-recipe .page-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .adhdity-recipe .page-content section {
+    margin: 0 0 18px;
+  }
+  .adhdity-recipe .adhdity-recipe__shell {
+    padding-top: 30px;
+  }
+  .adhdity-recipe .page-content p {
+    color: var(--soft);
+  }
+  .adhdity-recipe .page-content a {
+    color: var(--amber);
+  }
+  .adhdity-recipe .page-content a.adhdity-btn--primary {
+    color: #0c0d10;
+  }
+  .adhdity-recipe .page-content summary {
+    list-style: none;
+  }
+  .adhdity-recipe .page-content summary::-webkit-details-marker {
+    display: none;
+  }
+  .adhdity-recipe .page-content details[open] summary::after {
+    content: "−";
+    color: var(--amber);
+  }
+  .adhdity-recipe .recipe-tools {
+    color: var(--ink);
+    margin: 0 auto;
+    padding: 22px 40px;
+    max-width: 1000px;
+  }
+  .adhdity-recipe .recipe-tools .primary {
+    background: var(--amber);
+    color: #0c0d10;
+    box-shadow: none;
+  }
+  .adhdity-recipe .recipe-tools a {
+    color: var(--amber);
+  }
+  .adhdity-recipe .recipe-tools .quiet {
+    color: var(--soft);
+  }
+  .adhdity-recipe .cook-mode {
+    background: var(--panel);
+    color: var(--ink);
+    border: 1px solid var(--line);
+  }
+  .adhdity-recipe .cook-mode button {
+    background: var(--panel-2);
+    color: var(--ink);
+    border-color: var(--line);
+  }
+  .adhdity-recipe .cook-mode .primary {
+    background: var(--amber);
+    color: #0c0d10;
+    box-shadow: none;
+  }
+  .adhdity-seo .page-content {
+    max-width: 1120px;
+    padding: 0;
+    margin: 0 auto;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    color: var(--ink);
+  }
+  .adhdity-seo .page-content a {
+    color: var(--c-amber);
+  }
+  .adhdity-seo .page-content p {
+    color: var(--soft);
+  }
+  .original-about .page-content,
+  .original-method .page-content,
+  .ar-support .page-content {
+    max-width: 1000px;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .original-about .page-content p {
+    max-width: 700px;
+    margin: 18px auto;
+    line-height: 1.8;
+  }
+  .original-about .page-content img {
+    max-width: 190px;
+  }
+  .ar-support .page-content img {
+    max-height: 210px;
+  }
+  .ar-supportbtn--primary {
+    background: #2563eb;
+    border-color: #2563eb;
+  }
+  .ar-support .ar-supportbtn--primary {
+    color: white;
+    text-decoration: none;
+  }
+  .adhdity-footer {
+    padding: 35px 20px 30px;
+    margin-top: 0;
+    color: #bbb;
+  }
+  .adhdity-footer nav {
+    max-width: 1100px;
+  }
+  .adhdity-footer .adhdity-footer__link {
+    color: #bbb;
+  }
+  .adhdity-footer button {
+    background: #242424;
+    color: #eee;
+    border-color: #555;
+  }
+  .adhdity-footer > p {
+    max-width: 900px;
+    margin: 24px auto;
+    font-size: 12px;
+  }
+  button:focus-visible,
+  a:focus-visible,
+  summary:focus-visible,
+  input:focus-visible {
+    outline: 3px solid #4a7c59;
+    outline-offset: 3px;
+  }
+  .adhdity-recipe :focus-visible,
+  .adhdity-seo :focus-visible {
+    outline-color: #ffb86b;
+  }
+  @media (max-width: 600px) {
+    .migrated-home {
+      padding: 0 12px 35px;
+    }
+    .adhdity-tool .app {
+      padding: 8px 0;
+    }
+    .adhdity-tool .header {
+      margin-bottom: 28px;
+    }
+    .adhdity-tool .tool-logo {
+      width: 160px;
+      max-height: 110px;
+    }
+    .adhdity-recipes .ar-statebar {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    .adhdity-recipes .ar-statebtn {
+      justify-content: flex-start;
+      min-width: 0 !important;
+      width: 100%;
+    }
+    .adhdity-recipe .adhdity-recipe__shell {
+      padding: 18px 12px 30px;
+    }
+    .adhdity-recipe .recipe-tools {
+      padding: 20px;
+    }
+    .adhdity-recipe .adhdity-recipe__title {
+      font-size: 32px;
+    }
+    .adhdity-footer {
+      padding-left: 12px;
+      padding-right: 12px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+      scroll-behavior: auto !important;
+    }
+  }
+  /* Keep recovered Listen controls reachable without covering the React navigation. */
+  .reader-controls {
+    display: flex;
+    justify-content: flex-end;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 12px 20px;
+  }
+  .reader-controls .adhdity-listen-btn {
+    position: relative;
+    top: auto;
+    right: auto;
+  }
+  .adhdity-gnome-container {
+    pointer-events: none;
+  }
+  .adhdity-tool .reader-controls {
+    padding-right: 0;
+  }
+  .adhdity-tool .adhdity-listen-btn.is-active {
+    background: #4a7c59;
+    color: white;
+  }
+  .legacy-page.adhdity-seo .reader-controls {
+    padding-top: 0;
+  }
+}

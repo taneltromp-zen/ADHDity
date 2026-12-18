@@ -1,0 +1,35 @@
+:root {
+  /* Kitchen-rescue board: warm stone + coral from the brand mark. No green. */
+  --ui-canvas: #efeeec;
+  --ui-surface: #fbfbfa;
+  --ui-subtle: #e7e4df;
+  --ui-ink: #1c1917;
+  --ui-muted: #5c5652;
+  --ui-line: #d5d1cb;
+  --ui-control-line: #8a847c;
+  /* Coral accent from the mark — actions and selection. */
+  --ui-accent: #f3e2dc;
+  --ui-accent-hover: #ead4cc;
+  --ui-accent-ink: #8a3528;
+  --ui-accent-line: #b84332;
+  --ui-accent-solid: #b84332;
+  --ui-accent-solid-ink: #fff8f6;
+  --ui-peach: #f5e6df;
+  --ui-coral: #b84332;
+  --ui-coral-ink: #8a3528;
+  --ui-focus: #1f6f8f;
+  --ui-error: #8b303d;
+  /* Atkinson for readable body; DM Sans for decisive display. */
+  --ui-font: "Atkinson Hyperlegible", "DM Sans", system-ui, sans-serif;
+  --ui-font-display: "DM Sans", "Atkinson Hyperlegible", system-ui, sans-serif;
+  --ui-text: 18px;
+  --ui-small: 15px;
+  --ui-radius: 12px;
+  --ui-radius-sm: 8px;
+  --ui-radius-lg: 16px;
+  --ui-gap: 24px;
+  --ui-rail: 1160px;
+  --ui-reading: 860px;
+  --ui-shadow: none;
+  --ui-shadow-soft: none;
+}
