@@ -91,3 +91,8 @@
 .modern-ui .app-header { position: relative; z-index: 100 !important; }
 .modern-ui .lang-switch, .modern-ui .lang-switch [role="listbox"], .modern-ui .app-mobile-menu { z-index: 60; }
 .modern-ui .original-home .home-mascot { position: relative; z-index: 1 !important; }
+.modern-ui .original-home .nothing-btn {
+  display: flex !important; align-items: center !important; gap: 14px !important;
+  padding: 14px 18px !important; text-align: left; width: 100%;
+}
+.modern-ui .original-home .nothing-btn .nothing-emoji { flex: none; margin: 0 !important; font-size: 22px; line-height: 1; }
