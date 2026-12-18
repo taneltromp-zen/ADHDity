@@ -11642,6 +11642,310 @@
       "cleanup": "1 bol allant au micro-ondes + 1 plaque à pâtisserie",
       "time": "40 minutes",
       "sourceName": "Yogurt-Crust Potato Roast"
+    },
+    {
+      "name": "Tortilla tiède roulée",
+      "vibe": "Douce, chaude et rassasiante. Presque zéro effort.",
+      "ingredients": [
+        "tortillas"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Posez 1 tortilla sur une assiette.",
+        "Micro-ondes 15–20 s jusqu’à ce qu’elle soit souple et tiède.",
+        "Roulez-la avec un peu de beurre ou de sel et mangez."
+      ],
+      "tip": "Couvrez-la d’un essuie-tout humide pour qu’elle reste souple.",
+      "cleanup": "1 assiette",
+      "time": "2 minutes"
+    },
+    {
+      "name": "Nouilles instantanées en 5 minutes",
+      "vibe": "Chaud, salé, réconfortant. Le classique sans réfléchir.",
+      "ingredients": [
+        "noodles"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Portez environ 500 ml d’eau à ébullition dans une casserole.",
+        "Ajoutez les nouilles et cuisez 3 min en remuant une fois.",
+        "Ajoutez le sachet d’assaisonnement et mangez dans le bol."
+      ],
+      "tip": "Mettez la moitié du sachet si c’est trop salé.",
+      "cleanup": "1 casserole",
+      "time": "5 minutes"
+    },
+    {
+      "name": "Quesadilla au fromage",
+      "vibe": "Croustillante dehors, fondante dedans. Prête en 4 minutes.",
+      "ingredients": [
+        "tortillas",
+        "cheese"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Parsemez du fromage râpé ou émietté sur une moitié de 1 tortilla, pliez-la.",
+        "Faites cuire dans une poêle sèche à feu MOYEN 2 min par face jusqu’à ce qu’elle dore.",
+        "Coupez en deux et mangez chaud."
+      ],
+      "tip": "Pas de poêle ? 40 s au micro-ondes. Moins croustillant, tout aussi bon.",
+      "cleanup": "1 poêle",
+      "time": "4 minutes"
+    },
+    {
+      "name": "Quesadilla haricots et fromage",
+      "vibe": "Plus rassasiante que le fromage seul. Toujours une poêle.",
+      "ingredients": [
+        "tortillas",
+        "beans"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Écrasez 3–4 cuillères de haricots égouttés à la fourchette.",
+        "Étalez sur une moitié de 1 tortilla, ajoutez le fromage, pliez.",
+        "Cuisez à feu MOYEN 2–3 min par face jusqu’à ce que le fromage fonde."
+      ],
+      "tip": "Les haricots restants se gardent 3 jours au frigo dans une boîte fermée.",
+      "cleanup": "1 poêle",
+      "time": "6 minutes"
+    },
+    {
+      "name": "Wrap au poulet",
+      "vibe": "Peu d’effort, de vraies protéines.",
+      "ingredients": [
+        "tortillas",
+        "chicken"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Réchauffez 1 tortilla 15 s au micro-ondes.",
+        "Ajoutez une poignée de poulet cuit, réchauffé jusqu’à être bien fumant.",
+        "Salez ou ajoutez une sauce, roulez serré et mangez."
+      ],
+      "tip": "Réchauffez le poulet cuit jusqu’à ce qu’il soit fumant à cœur.",
+      "cleanup": "1 assiette",
+      "time": "4 minutes"
+    },
+    {
+      "name": "Burrito petit-déjeuner aux œufs",
+      "vibe": "Chaud, rassasiant, bon à toute heure.",
+      "ingredients": [
+        "tortillas",
+        "eggs"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Brouillez 2 œufs à feu MOYEN jusqu’à ce qu’ils soient bien pris, environ 2 min.",
+        "Réchauffez 1 tortilla 15 s au micro-ondes.",
+        "Ajoutez les œufs, salez, roulez et mangez."
+      ],
+      "tip": "Ajoutez du fromage sur les œufs chauds si vous en avez.",
+      "cleanup": "1 poêle",
+      "time": "5 minutes"
+    },
+    {
+      "name": "Wrap au thon",
+      "vibe": "Sans cuisson. Ouvrir, mélanger, rouler.",
+      "ingredients": [
+        "tortillas",
+        "tuna"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Égouttez 1 boîte de thon et mélangez avec un peu de sel et de poivre.",
+        "Étalez sur 1 tortilla.",
+        "Roulez serré et mangez."
+      ],
+      "tip": "Une cuillère de yaourt dans le thon le rend crémeux.",
+      "cleanup": "1 bol",
+      "time": "3 minutes"
+    },
+    {
+      "name": "Roulé au beurre de cacahuète",
+      "vibe": "Un peu sucré, rassasiant, sans cuisson.",
+      "ingredients": [
+        "tortillas",
+        "peanutbutter"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Étalez 2 cuillères de beurre de cacahuète sur 1 tortilla.",
+        "Roulez-la serré.",
+        "Coupez en morceaux ou mangez entier."
+      ],
+      "tip": "Ajoutez des rondelles de banane si vous en avez.",
+      "cleanup": "1 assiette",
+      "time": "2 minutes"
+    },
+    {
+      "name": "Tacos rapides au bœuf",
+      "vibe": "Un vrai dîner, une poêle, 12 minutes.",
+      "ingredients": [
+        "tortillas",
+        "beef"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Faites dorer 250 g de bœuf haché à feu MOYEN-VIF en l’émiettant, jusqu’à ce qu’il ne soit plus rosé, 6–8 min.",
+        "Ajoutez ½ boîte de tomates et du sel, laissez mijoter 3 min.",
+        "Garnissez des tortillas chaudes et mangez."
+      ],
+      "tip": "Cuisez le bœuf haché jusqu’à ce qu’il ne soit plus rosé et que le jus soit clair.",
+      "cleanup": "1 poêle",
+      "time": "12 minutes"
+    },
+    {
+      "name": "Quesadilla aux légumes",
+      "vibe": "Des légumes cachés, et ça reste un plaisir.",
+      "ingredients": [
+        "tortillas",
+        "frozenveg"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Réchauffez une poignée de légumes surgelés 2 min au micro-ondes.",
+        "Mettez-les avec le fromage sur une moitié de 1 tortilla, pliez.",
+        "Cuisez à feu MOYEN 2 min par face jusqu’à ce qu’elle dore."
+      ],
+      "tip": "Séchez les légumes pour que la tortilla reste croustillante.",
+      "cleanup": "1 poêle",
+      "time": "6 minutes"
+    },
+    {
+      "name": "Ramen à l’œuf",
+      "vibe": "Des nouilles instantanées, améliorées avec un œuf.",
+      "ingredients": [
+        "noodles",
+        "eggs"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Portez environ 500 ml d’eau à ébullition et ajoutez les nouilles.",
+        "Après 1 min, cassez 1 œuf et cuisez encore 3 min jusqu’à ce qu’il soit bien pris.",
+        "Ajoutez l’assaisonnement et mangez."
+      ],
+      "tip": "Cuisez l’œuf jusqu’à ce que le blanc et le jaune soient fermes.",
+      "cleanup": "1 casserole",
+      "time": "6 minutes"
+    },
+    {
+      "name": "Bol de nouilles aux légumes",
+      "vibe": "Des nouilles et un peu de vert, même effort.",
+      "ingredients": [
+        "noodles",
+        "frozenveg"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Portez environ 500 ml d’eau à ébullition.",
+        "Ajoutez les nouilles et une poignée de légumes surgelés, cuisez 4 min.",
+        "Ajoutez l’assaisonnement et mangez."
+      ],
+      "tip": "N’importe quel mélange surgelé convient : petits pois, maïs, brocoli.",
+      "cleanup": "1 casserole",
+      "time": "6 minutes"
+    },
+    {
+      "name": "Soupe ramen au poulet",
+      "vibe": "Ça fait du bien, et ça prend 6 minutes.",
+      "ingredients": [
+        "noodles",
+        "chicken"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Portez environ 500 ml d’eau à ébullition et ajoutez les nouilles.",
+        "Ajoutez une poignée de poulet cuit, cuisez 3–4 min jusqu’à ce que tout soit fumant.",
+        "Ajoutez l’assaisonnement et mangez."
+      ],
+      "tip": "Réchauffez le poulet cuit jusqu’à ce qu’il soit fumant à cœur.",
+      "cleanup": "1 casserole",
+      "time": "6 minutes"
+    },
+    {
+      "name": "Ramen au beurre de cacahuète",
+      "vibe": "Crémeuses, goût noisette, bien meilleures qu’on ne croit.",
+      "ingredients": [
+        "noodles",
+        "peanutbutter"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Cuisez les nouilles 3 min, égouttez en gardant 2–3 cuillères d’eau.",
+        "Ajoutez 1 grosse cuillère de beurre de cacahuète et la moitié du sachet.",
+        "Mélangez jusqu’à ce que ce soit brillant et mangez."
+      ],
+      "tip": "Ajoutez un peu d’ail ou de piment si vous en avez.",
+      "cleanup": "1 casserole",
+      "time": "6 minutes"
+    },
+    {
+      "name": "Nouilles crémeuses au fromage",
+      "vibe": "L’esprit mac and cheese avec un paquet de ramen.",
+      "ingredients": [
+        "noodles",
+        "cheese"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Cuisez les nouilles 3 min, puis égouttez.",
+        "Ajoutez un trait de lait et une poignée de fromage, remuez à feu DOUX jusqu’à ce qu’il fonde.",
+        "Ajoutez une pincée d’assaisonnement et mangez."
+      ],
+      "tip": "Mettez peu d’assaisonnement : le fromage est déjà salé.",
+      "cleanup": "1 casserole",
+      "time": "6 minutes"
+    },
+    {
+      "name": "Nouilles sautées au bœuf",
+      "vibe": "Ambiance plat à emporter, une poêle.",
+      "ingredients": [
+        "noodles",
+        "beef"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Faites dorer 200 g de bœuf haché avec ½ oignon haché à feu MOYEN-VIF jusqu’à ce qu’il ne soit plus rosé, 6–8 min.",
+        "Pendant ce temps, cuisez les nouilles 3 min et égouttez.",
+        "Ajoutez les nouilles, l’assaisonnement et un peu d’eau dans la poêle, remuez 1 min."
+      ],
+      "tip": "Cuisez le bœuf haché jusqu’à ce qu’il ne soit plus rosé et que le jus soit clair.",
+      "cleanup": "1 poêle",
+      "time": "12 minutes"
+    },
+    {
+      "name": "Carbonara de ramen",
+      "vibe": "Lardons, œuf, nouilles. Ridiculement bon.",
+      "ingredients": [
+        "noodles",
+        "bacon"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Faites dorer 2–3 tranches de bacon hachées jusqu’à ce qu’elles croustillent, 4–5 min.",
+        "Cuisez les nouilles 3 min, égouttez, ajoutez-les à la poêle.",
+        "Poussez les nouilles, brouillez 1 œuf dans la poêle jusqu’à ce qu’il soit bien pris, puis mélangez."
+      ],
+      "tip": "Cuisez l’œuf jusqu’à ce qu’il soit bien pris, sans partie coulante.",
+      "cleanup": "1 poêle",
+      "time": "8 minutes"
+    },
+    {
+      "name": "Nouilles au thon",
+      "vibe": "Des protéines du placard en 5 minutes.",
+      "ingredients": [
+        "noodles",
+        "tuna"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Cuisez les nouilles 3 min et égouttez la plupart de l’eau.",
+        "Ajoutez une demi-boîte de thon égoutté.",
+        "Ajoutez la moitié de l’assaisonnement et mangez."
+      ],
+      "tip": "Un filet de citron ou une goutte de sauce soja, c’est parfait.",
+      "cleanup": "1 casserole",
+      "time": "5 minutes"
     }
   ],
   "ADHdityNewIngredients": [

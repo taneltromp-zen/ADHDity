@@ -62,6 +62,8 @@ export async function initPortions() {
     bacon: "🥓",
     tomatoes: "🥫",
     peanutbutter: "🥜",
+    tortillas: "🫓",
+    noodles: "🍜",
   };
   function labelFor(ing) {
     return (
@@ -213,6 +215,10 @@ export async function initPortions() {
       case "beans":
         if (/chili/.test(name)) return ["1 can", "2 cans"];
         return solo ? ["1 can", "2–3 cans"] : ["½ can", "2 cans"];
+      case "tortillas":
+        return ["1–2 tortillas", "5–6 tortillas"];
+      case "noodles":
+        return ["1 pack", "3 packs"];
       case "frozenveg":
         return solo
           ? ["2 big handfuls", "½ bag"]

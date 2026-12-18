@@ -11642,6 +11642,310 @@
       "cleanup": "1 mikrowellengeeignete Schüssel + 1 Backblech",
       "time": "40 Min",
       "sourceName": "Yogurt-Crust Potato Roast"
+    },
+    {
+      "name": "Warme Tortilla-Rolle",
+      "vibe": "Weich, warm und sättigend. Fast null Aufwand.",
+      "ingredients": [
+        "tortillas"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "1 Tortilla auf einen Teller legen.",
+        "15–20 Sek. in der Mikrowelle weich und warm machen.",
+        "Mit etwas Butter oder Salz einrollen und essen."
+      ],
+      "tip": "Mit einem feuchten Küchentuch abdecken, dann bleibt sie weich.",
+      "cleanup": "1 Teller",
+      "time": "2 Min"
+    },
+    {
+      "name": "5-Minuten-Instantnudeln",
+      "vibe": "Heiß, salzig, tröstlich. Der Klassiker ohne Nachdenken.",
+      "ingredients": [
+        "noodles"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "Etwa 500 ml Wasser in einem Topf aufkochen.",
+        "Nudeln hineingeben und 3 Min. kochen, einmal umrühren.",
+        "Würzpäckchen einrühren und aus der Schüssel essen."
+      ],
+      "tip": "Nimm nur das halbe Würzpäckchen, wenn es zu salzig ist.",
+      "cleanup": "1 Topf",
+      "time": "5 Min"
+    },
+    {
+      "name": "Käse-Quesadilla",
+      "vibe": "Außen knusprig, innen geschmolzen. In 4 Minuten fertig.",
+      "ingredients": [
+        "tortillas",
+        "cheese"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "Geriebenen oder gezupften Käse auf eine Hälfte von 1 Tortilla streuen, zuklappen.",
+        "In einer trockenen Pfanne auf MITTLERER Stufe 2 Min. pro Seite goldbraun braten.",
+        "Halbieren und heiß essen."
+      ],
+      "tip": "Keine Pfanne? 40 Sek. Mikrowelle. Dann weich statt knusprig, aber genauso gut.",
+      "cleanup": "1 Pfanne",
+      "time": "4 Min"
+    },
+    {
+      "name": "Bohnen-Käse-Quesadilla",
+      "vibe": "Sättigender als nur Käse. Trotzdem eine Pfanne.",
+      "ingredients": [
+        "tortillas",
+        "beans"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "3–4 Löffel abgetropfte Bohnen mit einer Gabel zerdrücken.",
+        "Auf eine Hälfte von 1 Tortilla streichen, Käse darauf, zuklappen.",
+        "Auf MITTLERER Stufe 2–3 Min. pro Seite braten, bis der Käse schmilzt."
+      ],
+      "tip": "Übrige Bohnen halten 3 Tage im Kühlschrank in einer geschlossenen Dose.",
+      "cleanup": "1 Pfanne",
+      "time": "6 Min"
+    },
+    {
+      "name": "Hähnchen-Wrap",
+      "vibe": "Wenig Aufwand, echtes Protein.",
+      "ingredients": [
+        "tortillas",
+        "chicken"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "1 Tortilla 15 Sek. in der Mikrowelle erwärmen.",
+        "Eine Handvoll gekochtes Hähnchen dazu, vorher dampfend heiß erhitzt.",
+        "Salz oder eine Soße dazu, fest einrollen und essen."
+      ],
+      "tip": "Gekochtes Hähnchen immer durch und durch dampfend heiß erhitzen.",
+      "cleanup": "1 Teller",
+      "time": "4 Min"
+    },
+    {
+      "name": "Frühstücks-Burrito mit Ei",
+      "vibe": "Warm, sättigend, passt zu jeder Tageszeit.",
+      "ingredients": [
+        "tortillas",
+        "eggs"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "2 Eier in einer Pfanne auf MITTLERER Stufe rühren, bis sie ganz gestockt sind, ca. 2 Min.",
+        "1 Tortilla 15 Sek. in der Mikrowelle erwärmen.",
+        "Eier hineingeben, salzen, einrollen und essen."
+      ],
+      "tip": "Falls vorhanden, Käse auf die heißen Eier geben.",
+      "cleanup": "1 Pfanne",
+      "time": "5 Min"
+    },
+    {
+      "name": "Thunfisch-Wrap",
+      "vibe": "Ohne Kochen. Öffnen, mischen, rollen.",
+      "ingredients": [
+        "tortillas",
+        "tuna"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "1 Dose Thunfisch abtropfen und mit etwas Salz und Pfeffer mischen.",
+        "Auf 1 Tortilla verteilen.",
+        "Fest einrollen und essen."
+      ],
+      "tip": "Ein Löffel Joghurt im Thunfisch macht ihn cremig.",
+      "cleanup": "1 Schüssel",
+      "time": "3 Min"
+    },
+    {
+      "name": "Erdnussbutter-Rolle",
+      "vibe": "Leicht süß, sättigend, ohne Kochen.",
+      "ingredients": [
+        "tortillas",
+        "peanutbutter"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "2 Löffel Erdnussbutter auf 1 Tortilla streichen.",
+        "Fest einrollen.",
+        "In Stücke schneiden oder ganz essen."
+      ],
+      "tip": "Falls vorhanden, Bananenscheiben mit einrollen.",
+      "cleanup": "1 Teller",
+      "time": "2 Min"
+    },
+    {
+      "name": "Schnelle Rindfleisch-Tacos",
+      "vibe": "Echtes Abendessen, eine Pfanne, 12 Minuten.",
+      "ingredients": [
+        "tortillas",
+        "beef"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "250 g Hackfleisch auf MITTLERER bis HOHER Stufe anbraten und zerkleinern, bis nichts mehr rosa ist, 6–8 Min.",
+        "½ Dose Tomaten und Salz dazu, 3 Min. köcheln.",
+        "In warme Tortillas füllen und essen."
+      ],
+      "tip": "Hackfleisch durchgaren, bis nichts mehr rosa ist und der Saft klar ist.",
+      "cleanup": "1 Pfanne",
+      "time": "12 Min"
+    },
+    {
+      "name": "Gemüse-Quesadilla",
+      "vibe": "Verstecktes Gemüse, fühlt sich trotzdem wie ein Genuss an.",
+      "ingredients": [
+        "tortillas",
+        "frozenveg"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "Eine Handvoll Tiefkühlgemüse 2 Min. in der Mikrowelle heiß machen.",
+        "Mit Käse auf eine Hälfte von 1 Tortilla geben, zuklappen.",
+        "Auf MITTLERER Stufe 2 Min. pro Seite goldbraun braten."
+      ],
+      "tip": "Gemüse trocken tupfen, dann bleibt die Tortilla knusprig.",
+      "cleanup": "1 Pfanne",
+      "time": "6 Min"
+    },
+    {
+      "name": "Ramen mit Ei",
+      "vibe": "Instantnudeln, mit einem Ei aufgewertet.",
+      "ingredients": [
+        "noodles",
+        "eggs"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "Etwa 500 ml Wasser aufkochen und die Nudeln hineingeben.",
+        "Nach 1 Min. 1 Ei hineinschlagen und weitere 3 Min. kochen, bis es ganz gestockt ist.",
+        "Würzpäckchen einrühren und essen."
+      ],
+      "tip": "Das Ei kochen, bis Eiweiß und Eigelb fest sind.",
+      "cleanup": "1 Topf",
+      "time": "6 Min"
+    },
+    {
+      "name": "Gemüse-Nudel-Schüssel",
+      "vibe": "Nudeln plus etwas Grünes, gleicher Aufwand.",
+      "ingredients": [
+        "noodles",
+        "frozenveg"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "Etwa 500 ml Wasser aufkochen.",
+        "Nudeln und eine Handvoll Tiefkühlgemüse hinein, 4 Min. kochen.",
+        "Würzpäckchen einrühren und essen."
+      ],
+      "tip": "Jede TK-Mischung passt: Erbsen, Mais, Brokkoli.",
+      "cleanup": "1 Topf",
+      "time": "6 Min"
+    },
+    {
+      "name": "Hühner-Ramen-Suppe",
+      "vibe": "Fühlt sich nach Fürsorge an, dauert 6 Minuten.",
+      "ingredients": [
+        "noodles",
+        "chicken"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "Etwa 500 ml Wasser aufkochen und die Nudeln hineingeben.",
+        "Eine Handvoll gekochtes Hähnchen dazu, 3–4 Min. kochen, bis alles dampfend heiß ist.",
+        "Würzpäckchen einrühren und essen."
+      ],
+      "tip": "Gekochtes Hähnchen immer durch und durch dampfend heiß erhitzen.",
+      "cleanup": "1 Topf",
+      "time": "6 Min"
+    },
+    {
+      "name": "Erdnuss-Ramen",
+      "vibe": "Cremig, nussig, viel besser als es klingt.",
+      "ingredients": [
+        "noodles",
+        "peanutbutter"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "Nudeln 3 Min. kochen, abgießen, dabei 2–3 Löffel Kochwasser aufheben.",
+        "1 großen Löffel Erdnussbutter und das halbe Würzpäckchen einrühren.",
+        "Glänzend verrühren und essen."
+      ],
+      "tip": "Etwas Knoblauch oder Chili dazu, falls vorhanden.",
+      "cleanup": "1 Topf",
+      "time": "6 Min"
+    },
+    {
+      "name": "Cremige Käsenudeln",
+      "vibe": "Mac-and-Cheese-Gefühl aus einer Ramen-Packung.",
+      "ingredients": [
+        "noodles",
+        "cheese"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "Nudeln 3 Min. kochen, dann abgießen.",
+        "Einen Schuss Milch und eine Handvoll Käse dazu, auf NIEDRIGER Stufe rühren, bis er schmilzt.",
+        "Eine Prise vom Würzpäckchen dazu und essen."
+      ],
+      "tip": "Das meiste Würzpulver weglassen: Käse ist schon salzig.",
+      "cleanup": "1 Topf",
+      "time": "6 Min"
+    },
+    {
+      "name": "Rindfleisch-Nudel-Pfanne",
+      "vibe": "Wie vom Imbiss, eine Pfanne.",
+      "ingredients": [
+        "noodles",
+        "beef"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "200 g Hackfleisch mit ½ gehackten Zwiebel auf MITTLERER bis HOHER Stufe braten, bis nichts mehr rosa ist, 6–8 Min.",
+        "Währenddessen die Nudeln 3 Min. kochen und abgießen.",
+        "Nudeln mit Würzpäckchen und einem Schuss Wasser in die Pfanne geben, 1 Min. rühren."
+      ],
+      "tip": "Hackfleisch durchgaren, bis nichts mehr rosa ist und der Saft klar ist.",
+      "cleanup": "1 Pfanne",
+      "time": "12 Min"
+    },
+    {
+      "name": "Ramen-Carbonara",
+      "vibe": "Speck, Ei, Nudeln. Lächerlich gut.",
+      "ingredients": [
+        "noodles",
+        "bacon"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "2–3 Streifen gehackten Speck in einer Pfanne knusprig braten, 4–5 Min.",
+        "Nudeln 3 Min. kochen, abgießen, in die Pfanne geben.",
+        "Nudeln zur Seite schieben, 1 Ei in der Pfanne rühren, bis es ganz gestockt ist, dann alles mischen."
+      ],
+      "tip": "Das Ei vollständig stocken lassen, nichts Flüssiges.",
+      "cleanup": "1 Pfanne",
+      "time": "8 Min"
+    },
+    {
+      "name": "Thunfisch-Nudeln",
+      "vibe": "Vorratsprotein in 5 Minuten.",
+      "ingredients": [
+        "noodles",
+        "tuna"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "Nudeln 3 Min. kochen und das meiste Wasser abgießen.",
+        "Eine halbe Dose abgetropften Thunfisch einrühren.",
+        "Das halbe Würzpäckchen dazu und essen."
+      ],
+      "tip": "Ein Spritzer Zitrone oder ein Tropfen Sojasoße passt super.",
+      "cleanup": "1 Topf",
+      "time": "5 Min"
     }
   ],
   "ADHdityNewIngredients": [

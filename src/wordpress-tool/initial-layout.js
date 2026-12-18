@@ -27,6 +27,8 @@ export const INGREDIENTS = [
     emoji: "🫙",
     icon: "/wp-content/emoji/peanut-butter-jar.svg",
   },
+  { id: "tortillas", name: "Tortillas", emoji: "🫓" },
+  { id: "noodles", name: "Instant Noodles", emoji: "🍜" },
 ];
 export function ingredientButtonHTML(ing, label = ing.name) {
   // Prefer a tiny local SVG when the native emoji is misleading (yogurt / peanut butter).

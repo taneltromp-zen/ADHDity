@@ -11642,6 +11642,310 @@
       "cleanup": "1 recipiente apto para microondas + 1 bandeja para hornear",
       "time": "40 minutos",
       "sourceName": "Yogurt-Crust Potato Roast"
+    },
+    {
+      "name": "Rollito de tortilla caliente",
+      "vibe": "Suave, caliente y saciante. Casi cero esfuerzo.",
+      "ingredients": [
+        "tortillas"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Pon 1 tortilla en un plato.",
+        "Microondas 15–20 s hasta que esté blanda y caliente.",
+        "Enróllala con un poco de mantequilla o sal y come."
+      ],
+      "tip": "Tápala con papel de cocina húmedo para que siga blanda.",
+      "cleanup": "1 plato",
+      "time": "2 minutos"
+    },
+    {
+      "name": "Fideos instantáneos en 5 minutos",
+      "vibe": "Caliente, salado y reconfortante. El clásico sin pensar.",
+      "ingredients": [
+        "noodles"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Hierve unos 500 ml de agua en una olla.",
+        "Añade los fideos y cocina 3 min, removiendo una vez.",
+        "Mezcla el sobre de sabor y come del bol."
+      ],
+      "tip": "Usa medio sobre si queda demasiado salado.",
+      "cleanup": "1 olla",
+      "time": "5 minutos"
+    },
+    {
+      "name": "Quesadilla de queso",
+      "vibe": "Crujiente por fuera, fundida por dentro. Lista en 4 minutos.",
+      "ingredients": [
+        "tortillas",
+        "cheese"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Echa queso rallado o troceado en media tortilla y dóblala.",
+        "Cocina en una sartén sin aceite a fuego MEDIO 2 min por lado hasta dorar.",
+        "Córtala por la mitad y come caliente."
+      ],
+      "tip": "¿Sin sartén? 40 s en el microondas. Queda blanda, no crujiente, pero igual de rica.",
+      "cleanup": "1 sartén",
+      "time": "4 minutos"
+    },
+    {
+      "name": "Quesadilla de alubias y queso",
+      "vibe": "Más saciante que solo queso. Sigue siendo una sartén.",
+      "ingredients": [
+        "tortillas",
+        "beans"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Aplasta 3–4 cucharadas de alubias escurridas con un tenedor.",
+        "Unta media tortilla, añade queso y dóblala.",
+        "Cocina a fuego MEDIO 2–3 min por lado hasta que se funda el queso."
+      ],
+      "tip": "Las alubias sobrantes duran 3 días en la nevera en un recipiente cerrado.",
+      "cleanup": "1 sartén",
+      "time": "6 minutos"
+    },
+    {
+      "name": "Wrap de pollo",
+      "vibe": "Poco esfuerzo, proteína de verdad.",
+      "ingredients": [
+        "tortillas",
+        "chicken"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Calienta 1 tortilla 15 s en el microondas.",
+        "Añade un puñado de pollo cocido, recalentado hasta que humee.",
+        "Pon sal o una salsa, enróllalo bien y come."
+      ],
+      "tip": "Recalienta el pollo cocido hasta que humee por completo.",
+      "cleanup": "1 plato",
+      "time": "4 minutos"
+    },
+    {
+      "name": "Burrito de desayuno con huevo",
+      "vibe": "Caliente, saciante, vale a cualquier hora.",
+      "ingredients": [
+        "tortillas",
+        "eggs"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Revuelve 2 huevos a fuego MEDIO hasta que estén bien cuajados, unos 2 min.",
+        "Calienta 1 tortilla 15 s en el microondas.",
+        "Pon los huevos, añade sal, enrolla y come."
+      ],
+      "tip": "Si tienes queso, échalo sobre los huevos calientes.",
+      "cleanup": "1 sartén",
+      "time": "5 minutos"
+    },
+    {
+      "name": "Wrap de atún",
+      "vibe": "Sin cocinar. Abrir, mezclar, enrollar.",
+      "ingredients": [
+        "tortillas",
+        "tuna"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Escurre 1 lata de atún y mézclala con un poco de sal y pimienta.",
+        "Extiéndelo sobre 1 tortilla.",
+        "Enróllala bien y come."
+      ],
+      "tip": "Una cucharada de yogur en el atún lo deja cremoso.",
+      "cleanup": "1 bol",
+      "time": "3 minutos"
+    },
+    {
+      "name": "Rollito de crema de cacahuete",
+      "vibe": "Algo dulce, saciante, sin cocinar.",
+      "ingredients": [
+        "tortillas",
+        "peanutbutter"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Unta 2 cucharadas de crema de cacahuete en 1 tortilla.",
+        "Enróllala bien.",
+        "Córtala en trozos o cómela entera."
+      ],
+      "tip": "Si tienes plátano, añade rodajas dentro.",
+      "cleanup": "1 plato",
+      "time": "2 minutos"
+    },
+    {
+      "name": "Tacos rápidos de carne",
+      "vibe": "Cena de verdad, una sartén, 12 minutos.",
+      "ingredients": [
+        "tortillas",
+        "beef"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Dora 250 g de carne picada a fuego MEDIO-ALTO, desmenuzándola, hasta que no quede rosa, 6–8 min.",
+        "Añade ½ lata de tomate y sal, cocina 3 min.",
+        "Rellena tortillas calientes y come."
+      ],
+      "tip": "Cocina la carne picada hasta que no quede nada rosa y el jugo salga claro.",
+      "cleanup": "1 sartén",
+      "time": "12 minutos"
+    },
+    {
+      "name": "Quesadilla de verduras",
+      "vibe": "Verduras escondidas, y sigue siendo un capricho.",
+      "ingredients": [
+        "tortillas",
+        "frozenveg"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Calienta un puñado de verduras congeladas 2 min en el microondas.",
+        "Ponlas con el queso en media tortilla y dóblala.",
+        "Cocina a fuego MEDIO 2 min por lado hasta dorar."
+      ],
+      "tip": "Seca las verduras para que la tortilla quede crujiente.",
+      "cleanup": "1 sartén",
+      "time": "6 minutos"
+    },
+    {
+      "name": "Ramen con huevo",
+      "vibe": "Fideos instantáneos, mejorados con un huevo.",
+      "ingredients": [
+        "noodles",
+        "eggs"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Hierve unos 500 ml de agua y añade los fideos.",
+        "Tras 1 min, casca 1 huevo y cocina 3 min más hasta que esté bien cuajado.",
+        "Mezcla el sobre de sabor y come."
+      ],
+      "tip": "Cocina el huevo hasta que la clara y la yema estén firmes.",
+      "cleanup": "1 olla",
+      "time": "6 minutos"
+    },
+    {
+      "name": "Bol de fideos con verduras",
+      "vibe": "Fideos y algo verde, mismo esfuerzo.",
+      "ingredients": [
+        "noodles",
+        "frozenveg"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Hierve unos 500 ml de agua.",
+        "Añade los fideos y un puñado de verduras congeladas, cocina 4 min.",
+        "Mezcla el sobre de sabor y come."
+      ],
+      "tip": "Vale cualquier mezcla congelada: guisantes, maíz, brócoli.",
+      "cleanup": "1 olla",
+      "time": "6 minutos"
+    },
+    {
+      "name": "Sopa ramen de pollo",
+      "vibe": "Sienta como un abrazo, tarda 6 minutos.",
+      "ingredients": [
+        "noodles",
+        "chicken"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Hierve unos 500 ml de agua y añade los fideos.",
+        "Añade un puñado de pollo cocido y cocina 3–4 min hasta que humee.",
+        "Mezcla el sobre de sabor y come."
+      ],
+      "tip": "Recalienta el pollo cocido hasta que humee por completo.",
+      "cleanup": "1 olla",
+      "time": "6 minutos"
+    },
+    {
+      "name": "Ramen con cacahuete",
+      "vibe": "Cremosos, con sabor a fruto seco, mucho mejor de lo que suena.",
+      "ingredients": [
+        "noodles",
+        "peanutbutter"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Cuece los fideos 3 min y escúrrelos guardando 2–3 cucharadas del agua.",
+        "Añade 1 cucharada grande de crema de cacahuete y medio sobre de sabor.",
+        "Mezcla hasta que brille y come."
+      ],
+      "tip": "Añade un poco de ajo o chile si tienes.",
+      "cleanup": "1 olla",
+      "time": "6 minutos"
+    },
+    {
+      "name": "Fideos cremosos con queso",
+      "vibe": "Sensación de mac and cheese con un paquete de ramen.",
+      "ingredients": [
+        "noodles",
+        "cheese"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Cuece los fideos 3 min y escúrrelos.",
+        "Añade un chorrito de leche y un puñado de queso, remueve a fuego BAJO hasta que se funda.",
+        "Añade una pizca del sobre de sabor y come."
+      ],
+      "tip": "Usa poco sobre: el queso ya es salado.",
+      "cleanup": "1 olla",
+      "time": "6 minutos"
+    },
+    {
+      "name": "Fideos salteados con carne",
+      "vibe": "Como de comida para llevar, una sartén.",
+      "ingredients": [
+        "noodles",
+        "beef"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Dora 200 g de carne picada con ½ cebolla picada a fuego MEDIO-ALTO hasta que no quede rosa, 6–8 min.",
+        "Mientras, cuece los fideos 3 min y escúrrelos.",
+        "Echa los fideos a la sartén con el sobre de sabor y un chorrito de agua, remueve 1 min."
+      ],
+      "tip": "Cocina la carne picada hasta que no quede nada rosa y el jugo salga claro.",
+      "cleanup": "1 sartén",
+      "time": "12 minutos"
+    },
+    {
+      "name": "Carbonara de ramen",
+      "vibe": "Beicon, huevo y fideos. Ridículamente bueno.",
+      "ingredients": [
+        "noodles",
+        "bacon"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Fríe 2–3 tiras de beicon picado hasta que estén crujientes, 4–5 min.",
+        "Cuece los fideos 3 min, escúrrelos y échalos a la sartén.",
+        "Aparta los fideos, revuelve 1 huevo en la sartén hasta que esté bien cuajado y mezcla todo."
+      ],
+      "tip": "Cocina el huevo hasta que esté bien cuajado, sin partes líquidas.",
+      "cleanup": "1 sartén",
+      "time": "8 minutos"
+    },
+    {
+      "name": "Fideos con atún",
+      "vibe": "Proteína de despensa en 5 minutos.",
+      "ingredients": [
+        "noodles",
+        "tuna"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Cuece los fideos 3 min y escurre casi toda el agua.",
+        "Mezcla media lata de atún escurrido.",
+        "Añade medio sobre de sabor y come."
+      ],
+      "tip": "Un chorrito de limón o una gota de salsa de soja le va genial.",
+      "cleanup": "1 olla",
+      "time": "5 minutos"
     }
   ],
   "ADHdityNewIngredients": [

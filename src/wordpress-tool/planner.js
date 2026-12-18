@@ -51,6 +51,8 @@ export function initPlanner() {
     "bacon",
     "tomatoes",
     "peanutbutter",
+    "tortillas",
+    "noodles",
   ].map(function (id) {
     return {
       id: id,

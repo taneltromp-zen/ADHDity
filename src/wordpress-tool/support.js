@@ -96,6 +96,8 @@ const EXTRA_FOODS = [
   ["garlic", /\bgarlic\b/i, "Garlic"],
   ["bacon", /\bbacon\b/i, "Bacon"],
   ["peanutbutter", /\bpeanut butter\b/i, "Peanut butter"],
+  ["tortillas", /\btortillas?\b/i, "Tortillas"],
+  ["noodles", /\b(?:instant )?noodles?\b|\bramen\b/i, "Noodles"],
   ["oil", /\boil\b/i, "Oil"],
   ["butter", /(?<!peanut )\bbutter\b/i, "Butter"],
   ["salt", /\bsalt\b/i, "Salt"],

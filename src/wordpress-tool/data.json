@@ -11001,6 +11001,310 @@
       "tip": "The coating may look uneven or slightly split; it is roasted yogurt rather than a smooth sauce.",
       "cleanup": "1 microwave-safe bowl + 1 baking tray",
       "time": "40 min"
+    },
+    {
+      "name": "Warm Tortilla Roll",
+      "vibe": "Soft, warm and filling. Basically zero effort.",
+      "ingredients": [
+        "tortillas"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Put 1 tortilla on a plate.",
+        "Microwave 15–20 sec until soft and warm.",
+        "Roll it up with a little butter or salt and eat."
+      ],
+      "tip": "Cover it with a damp paper towel so it stays soft.",
+      "cleanup": "1 plate",
+      "time": "2 min"
+    },
+    {
+      "name": "5-Minute Instant Noodles",
+      "vibe": "Hot, salty, comforting. The classic no-brain meal.",
+      "ingredients": [
+        "noodles"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Boil about 2 cups (500 ml) water in a pot.",
+        "Add the noodles and cook 3 min, stirring once.",
+        "Stir in the flavour packet and eat from the bowl."
+      ],
+      "tip": "Use half the flavour packet if it tastes too salty.",
+      "cleanup": "1 pot",
+      "time": "5 min"
+    },
+    {
+      "name": "Cheese Quesadilla",
+      "vibe": "Crispy outside, melty inside. Ready in 4 minutes.",
+      "ingredients": [
+        "tortillas",
+        "cheese"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Sprinkle grated or torn cheese over half of 1 tortilla, fold it.",
+        "Cook in a dry pan on MEDIUM 2 min per side until golden.",
+        "Cut in half and eat while hot."
+      ],
+      "tip": "No pan? Microwave 40 sec. It will be soft, not crispy, but just as good.",
+      "cleanup": "1 pan",
+      "time": "4 min"
+    },
+    {
+      "name": "Bean & Cheese Quesadilla",
+      "vibe": "More filling than plain cheese. Still one pan.",
+      "ingredients": [
+        "tortillas",
+        "beans"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Mash 3–4 spoons of drained beans with a fork.",
+        "Spread on half of 1 tortilla, add cheese, fold.",
+        "Cook on MEDIUM 2–3 min per side until the cheese melts."
+      ],
+      "tip": "Leftover beans keep 3 days in the fridge in a closed container.",
+      "cleanup": "1 pan",
+      "time": "6 min"
+    },
+    {
+      "name": "Chicken Wrap",
+      "vibe": "Cold-dinner energy, real-meal protein.",
+      "ingredients": [
+        "tortillas",
+        "chicken"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Warm 1 tortilla 15 sec in the microwave.",
+        "Add a handful of cooked chicken, heated until steaming hot.",
+        "Add salt or any sauce you have, roll tight and eat."
+      ],
+      "tip": "Reheat cooked chicken until it is steaming hot all the way through.",
+      "cleanup": "1 plate",
+      "time": "4 min"
+    },
+    {
+      "name": "Egg Breakfast Burrito",
+      "vibe": "Warm, filling, works any time of day.",
+      "ingredients": [
+        "tortillas",
+        "eggs"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Scramble 2 eggs in a pan on MEDIUM until fully set, about 2 min.",
+        "Warm 1 tortilla 15 sec in the microwave.",
+        "Spoon the eggs in, add salt, roll and eat."
+      ],
+      "tip": "Add cheese on top of the hot eggs if you have it.",
+      "cleanup": "1 pan",
+      "time": "5 min"
+    },
+    {
+      "name": "Tuna Wrap",
+      "vibe": "No cooking. Just open, mix, roll.",
+      "ingredients": [
+        "tortillas",
+        "tuna"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Drain 1 can of tuna and mix it with a little salt and pepper.",
+        "Spread it on 1 tortilla.",
+        "Roll tight and eat."
+      ],
+      "tip": "A spoon of yogurt mixed into the tuna makes it creamy.",
+      "cleanup": "1 bowl",
+      "time": "3 min"
+    },
+    {
+      "name": "Peanut Butter Roll-Up",
+      "vibe": "Sweet-ish, filling, zero cooking.",
+      "ingredients": [
+        "tortillas",
+        "peanutbutter"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Spread 2 spoons of peanut butter on 1 tortilla.",
+        "Roll it up tight.",
+        "Cut into pieces or eat it whole."
+      ],
+      "tip": "Add banana slices inside if you have one.",
+      "cleanup": "1 plate",
+      "time": "2 min"
+    },
+    {
+      "name": "Quick Beef Tacos",
+      "vibe": "Real dinner, one pan, 12 minutes.",
+      "ingredients": [
+        "tortillas",
+        "beef"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Brown 250 g ground beef in a pan on MEDIUM-HIGH, breaking it up, until no pink remains, 6–8 min.",
+        "Add ½ can of tomatoes and salt, simmer 3 min.",
+        "Spoon into warm tortillas and eat."
+      ],
+      "tip": "Cook ground beef until no pink remains and the juices run clear.",
+      "cleanup": "1 pan",
+      "time": "12 min"
+    },
+    {
+      "name": "Veggie Quesadilla",
+      "vibe": "Hidden vegetables, still feels like a treat.",
+      "ingredients": [
+        "tortillas",
+        "frozenveg"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Microwave a handful of frozen veggies 2 min until hot.",
+        "Put them and cheese on half of 1 tortilla, fold.",
+        "Cook on MEDIUM 2 min per side until golden."
+      ],
+      "tip": "Pat the veggies dry so the tortilla stays crispy.",
+      "cleanup": "1 pan",
+      "time": "6 min"
+    },
+    {
+      "name": "Egg Ramen",
+      "vibe": "Instant noodles, upgraded with one egg.",
+      "ingredients": [
+        "noodles",
+        "eggs"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Boil about 2 cups (500 ml) water and add the noodles.",
+        "After 1 min, crack in 1 egg and cook 3 more min until the egg is fully set.",
+        "Stir in the flavour packet and eat."
+      ],
+      "tip": "Cook the egg until the white and yolk are firm.",
+      "cleanup": "1 pot",
+      "time": "6 min"
+    },
+    {
+      "name": "Veggie Noodle Bowl",
+      "vibe": "Noodles plus something green, same effort.",
+      "ingredients": [
+        "noodles",
+        "frozenveg"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Boil about 2 cups (500 ml) water.",
+        "Add the noodles and a handful of frozen veggies, cook 4 min.",
+        "Stir in the flavour packet and eat."
+      ],
+      "tip": "Any frozen mix works: peas, corn, broccoli.",
+      "cleanup": "1 pot",
+      "time": "6 min"
+    },
+    {
+      "name": "Chicken Ramen Soup",
+      "vibe": "Feels like care, takes 6 minutes.",
+      "ingredients": [
+        "noodles",
+        "chicken"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Boil about 2 cups (500 ml) water and add the noodles.",
+        "Add a handful of cooked chicken and cook 3–4 min until steaming hot.",
+        "Stir in the flavour packet and eat."
+      ],
+      "tip": "Reheat cooked chicken until it is steaming hot all the way through.",
+      "cleanup": "1 pot",
+      "time": "6 min"
+    },
+    {
+      "name": "Peanut Ramen",
+      "vibe": "Creamy, nutty, way better than it sounds.",
+      "ingredients": [
+        "noodles",
+        "peanutbutter"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Cook the noodles 3 min, then drain, keeping 2–3 spoons of the water.",
+        "Stir in 1 big spoon of peanut butter and half the flavour packet.",
+        "Mix until glossy and eat."
+      ],
+      "tip": "Add a little garlic or chili if you have it.",
+      "cleanup": "1 pot",
+      "time": "6 min"
+    },
+    {
+      "name": "Creamy Cheese Noodles",
+      "vibe": "Mac-and-cheese energy from a ramen packet.",
+      "ingredients": [
+        "noodles",
+        "cheese"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Cook the noodles 3 min, then drain.",
+        "Add a splash of milk and a handful of cheese, stir on LOW until melted.",
+        "Add a pinch of the flavour packet and eat."
+      ],
+      "tip": "Skip most of the flavour packet: cheese is already salty.",
+      "cleanup": "1 pot",
+      "time": "6 min"
+    },
+    {
+      "name": "Beef Noodle Stir-Fry",
+      "vibe": "Takeaway vibes, one pan.",
+      "ingredients": [
+        "noodles",
+        "beef"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Brown 200 g ground beef with ½ chopped onion on MEDIUM-HIGH until no pink remains, 6–8 min.",
+        "Meanwhile cook the noodles 3 min and drain.",
+        "Toss noodles into the pan with the flavour packet and a splash of water, stir 1 min."
+      ],
+      "tip": "Cook ground beef until no pink remains and the juices run clear.",
+      "cleanup": "1 pan",
+      "time": "12 min"
+    },
+    {
+      "name": "Ramen Carbonara",
+      "vibe": "Bacon, egg, noodles. Ridiculously good.",
+      "ingredients": [
+        "noodles",
+        "bacon"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Fry 2–3 strips of chopped bacon in a pan until crispy, 4–5 min.",
+        "Cook the noodles 3 min, drain, add to the pan.",
+        "Push noodles aside, scramble 1 egg in the pan until fully set, then mix everything."
+      ],
+      "tip": "Cook the egg until fully set, no runny parts.",
+      "cleanup": "1 pan",
+      "time": "8 min"
+    },
+    {
+      "name": "Tuna Noodles",
+      "vibe": "Pantry protein in 5 minutes.",
+      "ingredients": [
+        "noodles",
+        "tuna"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Cook the noodles 3 min and drain most of the water.",
+        "Stir in half a can of drained tuna.",
+        "Add half the flavour packet and eat."
+      ],
+      "tip": "A squeeze of lemon or a drop of soy sauce works great here.",
+      "cleanup": "1 pot",
+      "time": "5 min"
     }
   ],
   "ADHdityNewIngredients": [
