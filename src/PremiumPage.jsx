@@ -80,6 +80,13 @@ export default function PremiumPage({ page, locale = "en" }) {
                   .split(/(\$5\/month|5 \$\/(?:Monat|mois|mes))/)
                   .map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part))}
           </p>
+          {!recovery && (
+            <p className="premium-founding">
+              {t("premium.foundingNote")
+                .split(/(\$5\/month|5 \$\/(?:Monat|mois|mes))/)
+                .map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part))}
+            </p>
+          )}
           <ul className="premium-features">
             <li>
               <Heart size={20} aria-hidden="true" />

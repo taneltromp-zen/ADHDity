@@ -469,7 +469,8 @@
     "errors": {
       "activationFailed": "Activation échouée. Veuillez réessayer.",
       "signOutFailed": "Impossible de se déconnecter. Réessayez."
-    }
+    },
+    "foundingNote": "Prix fondateur : 5 $/mois seulement pour les 1 000 premiers membres."
   },
   "paywall": {
     "closeAria": "Fermer",

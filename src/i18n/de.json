@@ -469,7 +469,8 @@
     "errors": {
       "activationFailed": "Aktivierung fehlgeschlagen. Bitte erneut versuchen.",
       "signOutFailed": "Abmelden fehlgeschlagen. Erneut versuchen."
-    }
+    },
+    "foundingNote": "Gründerpreis: 5 $/Monat gilt nur für die ersten 1.000 Mitglieder."
   },
   "paywall": {
     "closeAria": "Schließen",

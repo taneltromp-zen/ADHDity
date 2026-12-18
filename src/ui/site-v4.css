@@ -98,3 +98,7 @@
 html[data-less-motion="true"] .modern-ui .adhdity-footer__link[href$="/games/foureyes/"]::after { animation: none; }
 /* Accessibility statement is already in the footer legal links */
 .modern-ui .accessibility-tools__actions > a[href$="/accessibility/"] { display: none !important; }
+.modern-ui .premium-founding {
+  display: inline-block; margin: 10px 0 4px; padding: 8px 14px; border: 2px solid var(--ink);
+  border-radius: 12px; background: var(--sun); color: var(--ink); font-weight: 600; box-shadow: 0 3px 0 var(--ink);
+}

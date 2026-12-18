@@ -469,7 +469,8 @@
     "errors": {
       "activationFailed": "Activation failed. Please try again.",
       "signOutFailed": "Could not sign out. Try again."
-    }
+    },
+    "foundingNote": "Founding price: $5/month is only for the first 1,000 members."
   },
   "paywall": {
     "closeAria": "Close",

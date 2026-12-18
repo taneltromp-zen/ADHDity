@@ -469,7 +469,8 @@
     "errors": {
       "activationFailed": "Activación fallida. Inténtalo de nuevo.",
       "signOutFailed": "No se pudo cerrar sesión. Inténtalo de nuevo."
-    }
+    },
+    "foundingNote": "Precio fundador: 5 $/mes solo para los primeros 1.000 miembros."
   },
   "paywall": {
     "closeAria": "Cerrar",
