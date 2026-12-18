@@ -170,10 +170,16 @@ export function structuredData(page) {
       inLanguage: "en",
       author: { "@id": ORIGIN + "/#organization" },
       mainEntityOfPage: { "@id": url + "#webpage" },
+      image: [ORIGIN + "/apple-touch-icon.png?v=transparent-2"],
+      recipeCategory: "Main course",
+      recipeCuisine: "Home cooking",
+      keywords: "easy ADHD meal, low-energy meal, " + name,
       recipeIngredient: page.ingredients.map((x) => x.single),
       recipeInstructions: page.steps.map((text, i) => ({
         "@type": "HowToStep",
         position: i + 1,
+        name: "Step " + (i + 1),
+        url: url + "#step-" + (i + 1),
         text,
       })),
     });
