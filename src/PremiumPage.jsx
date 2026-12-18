@@ -74,7 +74,11 @@ export default function PremiumPage({ page, locale = "en" }) {
       ) : (
         <>
           <p>
-            {recovery ? t("premium.recoveryBody") : t("premium.joinBody")}
+            {recovery
+              ? t("premium.recoveryBody")
+              : t("premium.joinBody")
+                  .split(/(\$5\/month|5 \$\/(?:Monat|mois|mes))/)
+                  .map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part))}
           </p>
           <ul className="premium-features">
             <li>
