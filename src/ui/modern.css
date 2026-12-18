@@ -2916,3 +2916,30 @@ html.modern-ui:has(.modern-home) body {
 .modern-ui .adhdity-recipe details.adhdity-panel > summary.adhdity-accordion {
   margin: 0;
 }
+
+/* How it works: number and text on one line at every width */
+.modern-ui .modern-home .home-how-list li {
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 12px;
+  padding: 10px 20px 10px 12px;
+}
+.modern-ui .modern-home .home-how-list li strong {
+  font-size: 17px;
+  line-height: 1.25;
+  text-align: left;
+}
+@media (min-width: 720px) {
+  .modern-ui .modern-home .home-how-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .modern-ui .modern-home .home-how-list li {
+    flex: 0 0 auto;
+    width: auto;
+    white-space: nowrap;
+  }
+}
