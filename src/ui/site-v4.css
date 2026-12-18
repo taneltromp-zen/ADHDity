@@ -102,3 +102,13 @@ html[data-less-motion="true"] .modern-ui .adhdity-footer__link[href$="/games/fou
   display: inline-block; margin: 10px 0 4px; padding: 8px 14px; border: 2px solid var(--ink);
   border-radius: 12px; background: var(--sun); color: var(--ink); font-weight: 600; box-shadow: 0 3px 0 var(--ink);
 }
+/* Planner: AA contrast for muted text */
+.modern-ui .adp .adp-note, .modern-ui .adp .adp-note strong, .modern-ui .adp .adp-h3,
+.modern-ui .adp .adp-free-count, .modern-ui .adp .adp-sub { color: #55586a !important; transition: none !important; opacity: 1 !important; }
+.modern-ui .adp .adp-linkbtn { color: #7a4f1d !important; }
+/* Planner cards: slide only, no fade (re-running fade left text at low contrast) */
+@keyframes adpCardIn { from { transform: translateY(8px); } to { transform: none; } }
+.modern-ui .adp, .modern-ui .adp .adp-card, .modern-ui .adp section { opacity: 1 !important; }
+.modern-ui .adp .adp-panel, .modern-ui .adp [class*="adp-"] { animation-name: adp-slide-in !important; }
+@keyframes adp-slide-in { from { transform: translateY(8px); } to { transform: none; } }
+html[data-less-motion="true"] .modern-ui .adp * { animation: none !important; }
