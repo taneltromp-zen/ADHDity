@@ -66,6 +66,33 @@
 .modern-ui #startCookModeBtn:active, .modern-ui .seo-btn:active, .modern-ui .info-cta:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--ink) !important; }
 
 /* Tags / chips */
-.modern-ui .recipe-directory-tags > *, .modern-ui .method-tag, .modern-ui .adhdity-recipe__eyebrow {
+.modern-ui .method-tag, .modern-ui .adhdity-recipe__eyebrow {
   background: var(--sun) !important; color: var(--ink) !important; border: 1.5px solid var(--ink) !important; border-radius: 999px !important;
 }
+.modern-ui .recipe-directory-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.modern-ui .recipe-directory-tags .recipe-filter {
+  min-height: 40px; padding: 6px 16px; font: inherit; font-weight: 700; cursor: pointer;
+  background: #fff !important; color: var(--ink) !important; border: 2px solid var(--ink) !important;
+  border-radius: 999px !important; box-shadow: 0 3px 0 var(--ink);
+}
+.modern-ui .recipe-directory-tags .recipe-filter.is-on {
+  background: var(--sun) !important; transform: translateY(2px); box-shadow: 0 1px 0 var(--ink);
+}
+.modern-ui .recipe-directory-card[hidden] { display: none !important; }
+
+/* Footer: a gnome pops up next to "Play Four Eyes" now and then */
+.modern-ui .adhdity-footer__link[href$="/games/foureyes/"] { position: relative; overflow: visible; }
+.modern-ui .adhdity-footer__link[href$="/games/foureyes/"]::after {
+  content: ""; position: absolute; left: calc(100% - 64px); bottom: 2px; width: 34px; height: 40px;
+  background: url(/wp-content/themes/twentytwentyfive/img/gnome.gif) center bottom/contain no-repeat;
+  opacity: 0; transform: translateY(10px) scale(.6); transform-origin: bottom center; pointer-events: none;
+  animation: gnome-peek 14s ease-in-out 3s infinite;
+}
+@keyframes gnome-peek {
+  0%, 70%, 100% { opacity: 0; transform: translateY(10px) scale(.6); }
+  74% { opacity: 1; transform: translateY(-4px) scale(1.05); }
+  78%, 88% { opacity: 1; transform: translateY(0) scale(1); }
+  92% { opacity: 0; transform: translateY(10px) scale(.6); }
+}
+@media (prefers-reduced-motion: reduce) { .modern-ui .adhdity-footer__link[href$="/games/foureyes/"]::after { animation: none; } }
+html[data-less-motion="true"] .modern-ui .adhdity-footer__link[href$="/games/foureyes/"]::after { animation: none; }

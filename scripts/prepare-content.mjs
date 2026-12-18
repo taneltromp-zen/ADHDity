@@ -237,9 +237,21 @@ const output = pages.map((p) => {
       recipeLinks
         .addClass("recipe-directory-card")
         .wrapAll('<div class="recipe-directory-grid"></div>');
+      $("#meal-list .recipe-directory-card").each((_, el) => {
+        const card = $(el);
+        card.attr("data-meta", card.text().replace(/\s+/g, " ").trim().toLowerCase());
+      });
       $("#meal-list")
         .children("span")
-        .wrapAll('<div class="recipe-directory-tags"></div>');
+        .each((_, el) => {
+          const label = $(el).text().trim();
+          $(el).replaceWith(
+            `<button type="button" class="recipe-filter" aria-pressed="false" data-filter="${label.toLowerCase()}">${label}</button>`,
+          );
+        });
+      $("#meal-list")
+        .children("button.recipe-filter")
+        .wrapAll('<div class="recipe-directory-tags" role="group" aria-label="Filter recipes"></div>');
       $(".seo-hero").after($("#meal-list"));
     }
   } else if (p.slug === "support") {
