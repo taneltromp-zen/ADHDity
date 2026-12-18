@@ -27,12 +27,11 @@
   font: 700 16px/1 system-ui, sans-serif; color: #6b6780;
   animation: mascot-z 3.2s ease-in-out infinite; pointer-events: none;
 }
-/* Paw trail under hub recipe grid */
+/* Two paw prints under the recipe grid, staggered like steps */
 .modern-ui .adhdity-seo .recipe-directory-grid::after {
-  content: ""; display: block; grid-column: 1 / -1; height: 28px; margin-top: 8px;
-  background: url(/mascots/paw.svg) 0 0/22px 22px repeat-x; opacity: .7;
-  -webkit-mask: linear-gradient(90deg, #000 0 140px, transparent 140px);
-          mask: linear-gradient(90deg, #000 0 140px, transparent 140px);
+  content: ""; display: block; grid-column: 1 / -1; height: 44px; margin-top: 10px;
+  background: url(/mascots/paw.svg) 4px 22px/20px 20px no-repeat, url(/mascots/paw.svg) 34px 0/20px 20px no-repeat;
+  opacity: .8;
 }
 
 /* Recipe CTA: compact solid button instead of the wide pale bar */
