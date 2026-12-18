@@ -244,6 +244,13 @@ const output = pages.map((p) => {
     styleKind = "adhdity-seo";
     const root = $("body").children("section").first();
     root.addClass("seo-wrap");
+    const crumbName = String(p.title || "")
+      .replace(/\s*[|–-]\s*ADHDity\s*$/i, "")
+      .trim();
+    if (crumbName)
+      $("body").prepend(
+        `<nav class="breadcrumbs" aria-label="Breadcrumb"><ol class="breadcrumbs__list"><li class="breadcrumbs__item"><a href="/">Home</a></li><li class="breadcrumbs__item"><span aria-current="page">${crumbName}</span></li></ol></nav>`,
+      );
     root.children("header").addClass("seo-hero");
     root.find("section").addClass("seo-section");
     $("article").addClass("seo-card");

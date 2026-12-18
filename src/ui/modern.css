@@ -2815,3 +2815,54 @@ html.modern-ui:has(.modern-home) body {
   border: 1.5px solid var(--h-line);
   box-shadow: none;
 }
+
+/* Breadcrumbs and the clear-preferences button */
+.modern-ui .breadcrumbs {
+  margin: 0 0 20px;
+  font-size: 15px;
+}
+.modern-ui .breadcrumbs__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.modern-ui .breadcrumbs__item {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.modern-ui .breadcrumbs__item + .breadcrumbs__item::before {
+  content: "/";
+  margin: 0 10px;
+  color: #7a8c91;
+}
+.modern-ui .breadcrumbs__item a {
+  padding: 8px 2px;
+  color: #0b5f66;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.modern-ui .breadcrumbs__item:last-child span {
+  font-weight: 700;
+  color: #10313a;
+}
+.modern-ui #adhdityTool #supportReset {
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 1.5px solid var(--ui-line, #bcdcd8);
+  border-radius: 12px;
+  background: #fff;
+  font-size: 14px;
+  line-height: 1.3;
+  cursor: pointer;
+}
+.modern-ui #adhdityTool .preference-feedback {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
