@@ -2943,3 +2943,37 @@ html.modern-ui:has(.modern-home) body {
     white-space: nowrap;
   }
 }
+
+/* How it works steps: number and icon on one row, icon 40% smaller */
+.modern-ui .method-flow {
+  list-style: none;
+  counter-reset: mstep;
+  padding-left: 0;
+}
+.modern-ui .method-flow li {
+  display: grid;
+  grid-template-columns: max-content max-content 1fr;
+  align-items: center;
+  column-gap: 12px;
+  row-gap: 6px;
+  counter-increment: mstep;
+}
+.modern-ui .method-flow li::before {
+  content: counter(mstep) ".";
+  grid-column: 1;
+  grid-row: 1;
+  font-weight: 700;
+  color: var(--ui-ink);
+}
+.modern-ui .method-flow li > .method-icon {
+  grid-column: 2;
+  grid-row: 1;
+  width: 26px;
+  height: 26px;
+  margin: 0;
+  align-self: center;
+}
+.modern-ui .method-flow li > strong,
+.modern-ui .method-flow li > span {
+  grid-column: 1 / -1;
+}
