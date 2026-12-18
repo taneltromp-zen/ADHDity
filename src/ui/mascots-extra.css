@@ -129,3 +129,78 @@ html.modern-ui .adhdity-recipe__shell > details.adhdity-panel > summary {
 .modern-ui #adhdityTool .display-settings .preference-toggle span { display: flex; flex-direction: column; gap: 2px; }
 .modern-ui #adhdityTool .display-settings .preference-toggle strong { font-size: 16px; }
 .modern-ui #adhdityTool .display-settings .preference-toggle small { font-size: 14px; color: #5d5868; line-height: 1.45; }
+
+/* Illustrated people, one per page, small, beside the hero */
+.modern-ui .adhdity-seo .seo-hero,
+.modern-ui .ar-support .page-content { position: relative; }
+.modern-ui [data-page="5-minute-meals"] .seo-hero::after,
+.modern-ui [data-page="executive-dysfunction-meals"] .seo-hero::after,
+.modern-ui [data-page="3-ingredient-meals"] .seo-hero::after,
+.modern-ui [data-page="adhd-breakfast-ideas"] .seo-hero::after,
+.modern-ui .original-method .method-hero::after,
+.modern-ui .ar-support .page-content::after {
+  content: ""; position: absolute; right: 40px; bottom: 8px;
+  width: 80px; height: 160px; background: center bottom/contain no-repeat;
+  pointer-events: none; animation: mascot-bob 5s ease-in-out infinite;
+}
+.modern-ui [data-page="5-minute-meals"] .seo-hero::after { background-image: url(/mascots/hourglass-bike.png); width: 96px; bottom: 44px; animation-name: mascot-ride; }
+.modern-ui [data-page="executive-dysfunction-meals"] .seo-hero::after { background-image: url(/mascots/raincloud.png); }
+.modern-ui [data-page="3-ingredient-meals"] .seo-hero::after { background-image: url(/mascots/fishbowl.png); }
+.modern-ui [data-page="adhd-breakfast-ideas"] .seo-hero::after { background-image: url(/mascots/handstand.png); animation-name: mascot-wobble; }
+.modern-ui .original-method .method-hero::after { background-image: url(/mascots/fishbowl.png); right: 150px; bottom: 24px; height: 140px; }
+.modern-ui .ar-support .page-content::after { background-image: url(/mascots/handstand.png); right: 130px; top: 0; bottom: auto; height: 120px; animation-name: mascot-wobble; }
+@keyframes mascot-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes mascot-ride { 0%,100% { transform: translateX(0) rotate(0); } 50% { transform: translateX(-8px) rotate(-1.5deg); } }
+@keyframes mascot-wobble { 0%,100% { transform: rotate(0); } 50% { transform: rotate(4deg); } }
+@media (max-width: 900px) {
+  .modern-ui [data-page] .seo-hero::after,
+  .modern-ui .original-method .method-hero::after,
+  .modern-ui .ar-support .page-content::after { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .modern-ui [data-page] .seo-hero::after, .modern-ui .method-hero::after, .modern-ui .ar-support .page-content::after { animation: none; }
+}
+html[data-less-motion="true"] .modern-ui [data-page] .seo-hero::after,
+html[data-less-motion="true"] .modern-ui .method-hero::after,
+html[data-less-motion="true"] .modern-ui .ar-support .page-content::after { animation: none; }
+
+/* Every other page: one small figure top-right */
+.modern-ui main.content-shell > [data-page="about"],
+.modern-ui main.content-shell > [data-page="privacy"],
+.modern-ui main.content-shell > [data-page="terms"],
+.modern-ui main.content-shell > [data-page="storage"],
+.modern-ui main.content-shell > [data-page="accessibility"],
+.modern-ui main.content-shell > .sitemap-page,
+.modern-ui main.content-shell > .rotation-page,
+.modern-ui main.content-shell > .premium-page,
+.modern-ui main.content-shell > .empty { position: relative; }
+.modern-ui main.content-shell > [data-page="about"]::after,
+.modern-ui main.content-shell > [data-page="privacy"]::after,
+.modern-ui main.content-shell > [data-page="terms"]::after,
+.modern-ui main.content-shell > [data-page="storage"]::after,
+.modern-ui main.content-shell > [data-page="accessibility"]::after,
+.modern-ui main.content-shell > .sitemap-page::after,
+.modern-ui main.content-shell > .rotation-page::after,
+.modern-ui main.content-shell > .premium-page::after,
+.modern-ui main.content-shell > .empty::after {
+  content: ""; position: absolute; right: 150px; top: 56px; width: 90px; height: 120px;
+  background: center bottom/contain no-repeat; pointer-events: none;
+  animation: mascot-bob 5s ease-in-out infinite;
+}
+.modern-ui main.content-shell > [data-page="about"]::after { background-image: url(/mascots/fishbowl.png); }
+.modern-ui main.content-shell > [data-page="privacy"]::after,
+.modern-ui main.content-shell > [data-page="terms"]::after,
+.modern-ui main.content-shell > [data-page="storage"]::after { background-image: url(/mascots/cat-sleep.svg); width: 120px; height: 70px; animation: none; }
+.modern-ui main.content-shell > [data-page="accessibility"]::after { background-image: url(/mascots/cat-peek.svg); width: 100px; height: 60px; animation: none; }
+.modern-ui main.content-shell > .sitemap-page::after { background-image: url(/mascots/hourglass-bike.png); animation-name: mascot-ride; }
+.modern-ui main.content-shell > .rotation-page::after { background-image: url(/mascots/steam-bowl.svg); width: 80px; height: 70px; animation: none; }
+.modern-ui main.content-shell > .premium-page::after { background-image: url(/mascots/handstand.png); animation-name: mascot-wobble; }
+.modern-ui main.content-shell > .empty::after { background-image: url(/mascots/raincloud.png); position: static; display: block; margin: 0 auto 16px; }
+@media (max-width: 900px) {
+  .modern-ui main.content-shell > *::after { display: none; }
+}
+html[data-less-motion="true"] .modern-ui main.content-shell > *::after { animation: none; }
+@media (prefers-reduced-motion: reduce) { .modern-ui main.content-shell > *::after { animation: none; } }
+.modern-ui main.content-shell > [data-page="about"]::after { right: 0; top: 200px; }
+.modern-ui main.content-shell > .premium-page::after { right: 20px; top: 12px; width: 60px; height: 84px; }
+.modern-ui [data-page="5-minute-meals"] .seo-hero::after { right: 150px; }

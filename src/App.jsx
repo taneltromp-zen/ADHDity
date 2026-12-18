@@ -153,6 +153,7 @@ function Content({ page, locale }) {
         "legacy-page " +
         (page.steps.length ? "adhdity-recipe" : page.styleKind || "")
       }
+      data-page={String(page.path || "").replace(/^\/(?:fr|de|es)\//, "/").replace(/\//g, "") || "home"}
     >
       {
         <ReadAloud
