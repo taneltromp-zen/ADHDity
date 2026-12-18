@@ -183,3 +183,8 @@ html[data-less-motion="true"] .modern-ui main.content-shell > *::after { animati
 .modern-ui main.content-shell > [data-page="about"]::after { right: 0; top: 200px; }
 .modern-ui main.content-shell > .premium-page::after { right: 20px; top: 12px; width: 60px; height: 84px; }
 .modern-ui [data-page="5-minute-meals"] .seo-hero::after { right: 150px; }
+
+/* In-recipe breadcrumb (Home / Guide / Recipe): space around the slashes */
+.modern-ui .adhdity-recipe__shell > a,
+.modern-ui .adhdity-recipe__shell > strong { display: inline-block; margin: 0 8px; }
+.modern-ui .adhdity-recipe__shell > a:first-child { margin-left: 0; }
