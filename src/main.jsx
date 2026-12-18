@@ -12,6 +12,7 @@ import "./accessibility.css";
 import "./ui/modern.css";
 import "./ui/mascots-extra.css";
 import "./ui/home-v4.css";
+import "./ui/site-v4.css";
 import "./styles.css";
 import "./legacy.css";
 import "./legacy-bridge.css";

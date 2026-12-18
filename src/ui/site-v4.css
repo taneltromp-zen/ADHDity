@@ -1,0 +1,71 @@
+/* Site-wide "ink sticker" style, matching the home page */
+.modern-ui { --ink: #23263b; --tomato: #d9473b; --tomato-d: #b5382e; --sun: #ffe3b8; --paper: #fffdf9; }
+
+/* Headings */
+.modern-ui main.content-shell h1,
+.modern-ui main.content-shell h2 {
+  font-family: 'Nunito', system-ui, sans-serif !important; font-weight: 900 !important;
+  color: var(--ink) !important; letter-spacing: -0.02em;
+}
+.modern-ui main.content-shell h1 { line-height: 1 !important; }
+
+/* Cards */
+.modern-ui .adhdity-seo .seo-section,
+.modern-ui .recipe-directory-card,
+.modern-ui .adhdity-recipe__shell > section.adhdity-panel,
+.modern-ui .adhdity-recipe__shell > details.adhdity-panel,
+.modern-ui .adhdity-recipe-nav__item,
+.modern-ui .original-method .method-hero,
+.modern-ui .original-method .method-flow > li,
+.modern-ui .original-method .method-levels,
+.modern-ui .original-method .method-limits,
+.modern-ui .original-method .method-end,
+.modern-ui .information-page section,
+.modern-ui .rotation-page > section,
+.modern-ui .premium-page,
+.modern-ui .sitemap-page,
+.modern-ui .adhdity-footer__nav {
+  background: var(--paper) !important; border: 2px solid var(--ink) !important;
+  border-radius: 22px !important; box-shadow: 0 5px 0 var(--ink) !important;
+}
+.modern-ui .original-method .method-hero { background: #f6efff !important; }
+.modern-ui .recipe-directory-card { transition: transform .12s ease, box-shadow .12s ease; }
+.modern-ui .recipe-directory-card:hover,
+.modern-ui .adhdity-recipe-nav__item:hover { transform: translateY(-2px); box-shadow: 0 7px 0 var(--ink) !important; }
+.modern-ui .adhdity-recipe__shell > details.adhdity-panel,
+.modern-ui .adhdity-recipe-nav__item { box-shadow: 0 3px 0 var(--ink) !important; border-radius: 16px !important; }
+
+/* Recipe steps as stickers */
+.modern-ui .adhdity-step {
+  background: #fff !important; border: 2px solid var(--ink) !important; border-radius: 14px !important;
+  box-shadow: 0 3px 0 var(--ink) !important;
+}
+.modern-ui .adhdity-step.is-done, .modern-ui .adhdity-step[aria-pressed="true"] {
+  background: var(--sun) !important; transform: translateY(2px); box-shadow: 0 1px 0 var(--ink) !important;
+}
+.modern-ui .adhdity-step__num { background: var(--ink) !important; color: #fff !important; }
+
+/* Primary buttons: tomato with ink outline */
+.modern-ui #startCookModeBtn,
+.modern-ui .recipe-tools .primary,
+.modern-ui .info-cta,
+.modern-ui .seo-btn:first-of-type {
+  background: var(--tomato) !important; color: #fff !important; border: 2px solid var(--ink) !important;
+  border-radius: 14px !important; box-shadow: 0 4px 0 var(--ink) !important; font-weight: 800 !important;
+  text-decoration: none !important;
+}
+.modern-ui #startCookModeBtn:hover, .modern-ui .recipe-tools .primary:hover,
+.modern-ui .info-cta:hover, .modern-ui .seo-btn:first-of-type:hover { background: var(--tomato-d) !important; }
+/* Secondary buttons: white sticker */
+.modern-ui .seo-btn ~ .seo-btn,
+.modern-ui .seo-btn--ghost ~ .seo-btn--ghost,
+.modern-ui .read-aloud button, .modern-ui .page-title-actions button {
+  background: #fff !important; color: var(--ink) !important; border: 2px solid var(--ink) !important;
+  border-radius: 14px !important; box-shadow: 0 3px 0 var(--ink) !important;
+}
+.modern-ui #startCookModeBtn:active, .modern-ui .seo-btn:active, .modern-ui .info-cta:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--ink) !important; }
+
+/* Tags / chips */
+.modern-ui .recipe-directory-tags > *, .modern-ui .method-tag, .modern-ui .adhdity-recipe__eyebrow {
+  background: var(--sun) !important; color: var(--ink) !important; border: 1.5px solid var(--ink) !important; border-radius: 999px !important;
+}
