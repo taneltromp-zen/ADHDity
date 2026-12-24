@@ -252,3 +252,6 @@ html.modern-ui[data-less-motion="true"] .premium-page--thanks { --figure: url(/m
     display: block; top: auto; bottom: calc(100% - 2px); right: 24px; width: 56px; height: 92px; animation: none;
   }
 }
+
+/* Meal pages: space between the breadcrumb and the tag chip */
+.modern-ui .adhdity-recipe .adhdity-recipe__hero { margin-top: 20px; }
