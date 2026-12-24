@@ -33,7 +33,10 @@ export default function PremiumPage({ page, locale = "en" }) {
   }, []);
   const recovery = page.path.includes("password-reset");
   return (
-    <section className="premium-page" aria-busy={checking}>
+    <section
+      className={`premium-page${page.path.includes("thank-you") ? " premium-page--thanks" : ""}`}
+      aria-busy={checking}
+    >
       <header className="premium-intro">
         <p className="ui-eyebrow">{t("premium.eyebrow")}</p>
         <h1>
