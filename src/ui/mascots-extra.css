@@ -192,3 +192,20 @@ html[data-less-motion="true"] .modern-ui main.content-shell > *::after { animati
 .modern-ui #adhdityTool .display-settings { border: 0 !important; background: transparent !important; padding: 0 !important; margin-top: 8px; }
 .modern-ui #adhdityTool .display-settings > summary { display: none !important; }
 .modern-ui #adhdityTool .display-settings > .cooking-options__body { display: block !important; padding: 0 !important; }
+
+/* 25 easy meals: raincloud figure in the recipe box's top-right corner, standing on the last card of the first row */
+.modern-ui [data-page="25-easy-adhd-meals"] .recipe-directory-tags { position: relative; }
+.modern-ui [data-page="25-easy-adhd-meals"] .recipe-directory-tags::after {
+  content: ""; position: absolute; right: 36px; bottom: -26px; width: 63px; height: 168px;
+  background: url(/mascots/raincloud.png) center bottom/contain no-repeat;
+  pointer-events: none; transform-origin: center bottom; animation: mascot-sway 6s ease-in-out infinite;
+}
+@keyframes mascot-sway { 0%, 100% { transform: rotate(-1.2deg); } 50% { transform: rotate(1.2deg); } }
+@media (max-width: 900px) {
+  .modern-ui [data-page="25-easy-adhd-meals"] .recipe-directory-tags::after { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .modern-ui [data-page="25-easy-adhd-meals"] .recipe-directory-tags::after { animation: none; }
+}
+html[data-less-motion="true"] .modern-ui [data-page="25-easy-adhd-meals"] .recipe-directory-tags::after,
+html.modern-ui[data-less-motion="true"] [data-page="25-easy-adhd-meals"] .recipe-directory-tags::after { animation: none; }
