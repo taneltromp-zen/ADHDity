@@ -29,6 +29,7 @@
   border-radius: 22px !important; box-shadow: 0 5px 0 var(--ink) !important;
 }
 .modern-ui .original-method .method-hero { background: #f6efff !important; }
+.modern-ui .original-method .method-limits { padding: 20px 24px; }
 .modern-ui .recipe-directory-card { transition: transform .12s ease, box-shadow .12s ease; }
 .modern-ui .recipe-directory-card:hover,
 .modern-ui .adhdity-recipe-nav__item:hover { transform: translateY(-2px); box-shadow: 0 7px 0 var(--ink) !important; }
@@ -81,7 +82,8 @@
 .modern-ui .recipe-directory-card[hidden] { display: none !important; }
 
 /* Footer: a gnome pops up next to "Play Four Eyes" now and then */
-.modern-ui .adhdity-footer__link[href$="/games/foureyes/"] { position: relative; overflow: visible; }
+.modern-ui .adhdity-footer__link[href$="/games/foureyes/"] { position: relative; overflow: visible; justify-content: flex-start; gap: 8px; }
+.modern-ui .footer-egg { width: 25px; height: 30px; flex: none; margin: -4px 0; }
 .modern-ui .adhdity-footer__link[href$="/games/foureyes/"]::after {
   content: ""; position: absolute; left: calc(100% - 64px); bottom: 2px; width: 34px; height: 40px;
   background: url(/mascots/gnome-small.webp) center bottom/contain no-repeat;

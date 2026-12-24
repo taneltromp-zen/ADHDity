@@ -218,6 +218,13 @@ export function AppFooter({ locale: localeProp }) {
               href={localePath(locale, "/games/foureyes/")}
             >
               {t("nav.playFourEyes")}
+              <img
+                className="footer-egg"
+                src="/mascots/four-eyes-egg.png"
+                alt=""
+                width="25"
+                height="30"
+              />
             </a>
             <a className="adhdity-footer__link" href="mailto:info@adhdity.com">
               {t("nav.contact")}
