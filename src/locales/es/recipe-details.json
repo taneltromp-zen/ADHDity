@@ -3909,5 +3909,312 @@
       ]
     },
     "familyNote": "Montos superiores al cambio para 3 personas. Utilice un recipiente más grande o trabaje en lotes. Verificar que esté cocido; no triplique simplemente el cronómetro."
+  },
+  "Cinnamon Crunch Wrap": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ],
+      "bread": [
+        "1 rebanada",
+        "3 rebanadas"
+      ]
+    }
+  },
+  "Crispy Rice Burrito": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ],
+      "rice": [
+        "½ taza de arroz cocido",
+        "1½ tazas de arroz cocido"
+      ]
+    },
+    "familyNote": "Para 3 personas, haz las tortillas de una en una para que queden crujientes."
+  },
+  "Pasta Quesadilla": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ],
+      "pasta": [
+        "50 g de pasta seca",
+        "150 g de pasta seca"
+      ]
+    },
+    "familyNote": "Para 3 personas, haz las tortillas de una en una para que queden crujientes."
+  },
+  "Cinnamon Tortilla Cereal": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ],
+      "milk": [
+        "150 ml",
+        "450 ml"
+      ]
+    },
+    "familyNote": "Para 3 personas, haz las tortillas de una en una para que queden crujientes."
+  },
+  "Warm Tortilla Chips & Yogurt Dip": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ],
+      "yogurt": [
+        "3 cucharadas grandes",
+        "9 cucharadas grandes"
+      ]
+    },
+    "familyNote": "Para 3 personas, haz las tortillas de una en una para que queden crujientes."
+  },
+  "Crispy Potato Tacos": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "2 tortillas",
+        "6 tortillas"
+      ],
+      "potatoes": [
+        "1 patata mediana",
+        "3 patatas medianas"
+      ]
+    },
+    "familyNote": "Para 3 personas, haz las tortillas de una en una para que queden crujientes."
+  },
+  "Golden Onion Quesadilla": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ],
+      "onion": [
+        "1 cebolla pequeña",
+        "3 cebollas pequeñas"
+      ]
+    },
+    "familyNote": "Para 3 personas, haz las tortillas de una en una para que queden crujientes."
+  },
+  "Garlic Butter Tortilla": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ],
+      "garlic": [
+        "1 diente",
+        "3 dientes"
+      ]
+    },
+    "familyNote": "Para 3 personas, haz las tortillas de una en una para que queden crujientes."
+  },
+  "Bacon Crunch Wrap": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ],
+      "bacon": [
+        "3 tiras",
+        "9 tiras"
+      ]
+    },
+    "familyNote": "Para 3 personas, haz las tortillas de una en una para que queden crujientes."
+  },
+  "Tortilla Pizza": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ],
+      "tomatoes": [
+        "3 cucharadas",
+        "9 cucharadas"
+      ]
+    },
+    "familyNote": "Para 3 personas, haz las tortillas de una en una para que queden crujientes."
+  },
+  "Noodle Toast Sandwich": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "½ paquete",
+        "1½ paquetes"
+      ],
+      "bread": [
+        "2 rebanadas",
+        "6 rebanadas"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
+  },
+  "Noodle Fried Rice": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "½ paquete",
+        "1½ paquetes"
+      ],
+      "rice": [
+        "1 taza de arroz cocido",
+        "3 tazas de arroz cocido"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
+  },
+  "Double Noodle Soup": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "½ paquete",
+        "1½ paquetes"
+      ],
+      "pasta": [
+        "50 g de pasta seca",
+        "150 g de pasta seca"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
+  },
+  "Creamy Milk Ramen": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "1 paquete",
+        "3 paquetes"
+      ],
+      "milk": [
+        "150 ml",
+        "450 ml"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
+  },
+  "Creamy Yogurt Noodles": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "1 paquete",
+        "3 paquetes"
+      ],
+      "yogurt": [
+        "3 cucharadas grandes",
+        "9 cucharadas grandes"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
+  },
+  "Potato Ramen": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "1 paquete",
+        "3 paquetes"
+      ],
+      "potatoes": [
+        "1 patata pequeña",
+        "3 patatas pequeñas"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
+  },
+  "Golden Onion Noodles": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "1 paquete",
+        "3 paquetes"
+      ],
+      "onion": [
+        "1 cebolla pequeña",
+        "3 cebollas pequeñas"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
+  },
+  "Garlic Butter Ramen": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "1 paquete",
+        "3 paquetes"
+      ],
+      "garlic": [
+        "2 dientes",
+        "6 dientes"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
+  },
+  "Bean Noodle Soup": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "1 paquete",
+        "3 paquetes"
+      ],
+      "beans": [
+        "½ lata, escurrida",
+        "1½ latas, escurridas"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
+  },
+  "Tomato Ramen": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "1 paquete",
+        "3 paquetes"
+      ],
+      "tomatoes": [
+        "½ lata",
+        "1½ latas"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
+  },
+  "Crispy Noodle Burrito": {
+    "noHeat": false,
+    "amounts": {
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ],
+      "noodles": [
+        "½ paquete",
+        "1½ paquetes"
+      ]
+    },
+    "familyNote": "Para 3 personas, haz las tortillas de una en una para que queden crujientes."
+  },
+  "Ramen with Tortilla Crunch": {
+    "noHeat": false,
+    "amounts": {
+      "noodles": [
+        "1 paquete",
+        "3 paquetes"
+      ],
+      "tortillas": [
+        "1 tortilla",
+        "3 tortillas"
+      ]
+    },
+    "familyNote": "Para 3 personas, usa una olla más grande o cocina por tandas. Calcula un poco más de tiempo."
   }
 }

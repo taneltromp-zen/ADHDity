@@ -11946,6 +11946,402 @@
       "tip": "Un chorrito de limón o una gota de salsa de soja le va genial.",
       "cleanup": "1 olla",
       "time": "5 minutos"
+    },
+    {
+      "name": "Wrap crujiente de canela",
+      "vibe": "Blando por fuera, dulce y crujiente por dentro.",
+      "ingredients": [
+        "tortillas",
+        "bread"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Trocea 1 rebanada de pan en pedacitos.",
+        "Fríelos en 1 cucharada de mantequilla a fuego MEDIO 3 min y mezcla 1 cucharada de azúcar y una pizca de canela.",
+        "Ponlo sobre 1 tortilla caliente, enrolla y come."
+      ],
+      "tip": "El pan duro queda más crujiente. Deja enfriar el relleno 1 min: el azúcar caliente quema.",
+      "cleanup": "1 sartén",
+      "time": "6 minutos",
+      "sourceName": "Cinnamon Crunch Wrap"
+    },
+    {
+      "name": "Burrito crujiente de arroz",
+      "vibe": "Caliente, saciante y se come con una mano.",
+      "ingredients": [
+        "tortillas",
+        "rice"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Calienta ½ taza de arroz cocido con un chorrito de agua en el microondas 1–2 min hasta que humee.",
+        "Ponlo en 1 tortilla con un puñado de queso y un poco de salsa de soja, y enróllala.",
+        "Cocina con el cierre hacia abajo a fuego MEDIO 1–2 min por lado hasta dorar."
+      ],
+      "tip": "Lo más fácil es el arroz precocido. Guarda las sobras en la nevera antes de 1 hora y cómelas en 1 día.",
+      "cleanup": "1 sartén, 1 bol",
+      "time": "7 minutos",
+      "sourceName": "Crispy Rice Burrito"
+    },
+    {
+      "name": "Quesadilla de pasta",
+      "vibe": "Macarrones con queso que se comen con la mano.",
+      "ingredients": [
+        "tortillas",
+        "pasta"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Cuece un puñado pequeño de pasta según el paquete y escúrrela bien.",
+        "Mézclala con un puñado de queso y una pizca de sal, ponla en media tortilla y dóblala.",
+        "Cocina a fuego MEDIO 2 min por lado hasta que esté dorada y el queso fundido."
+      ],
+      "tip": "La pasta pequeña se queda mejor dentro. También vale pasta ya cocida de la nevera: caliéntala antes hasta que humee.",
+      "cleanup": "1 olla, 1 sartén",
+      "time": "15 minutos",
+      "sourceName": "Pasta Quesadilla"
+    },
+    {
+      "name": "Cereales de tortilla y canela",
+      "vibe": "Cereales crujientes caseros en 6 minutos.",
+      "ingredients": [
+        "tortillas",
+        "milk"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Trocea 1 tortilla en pedacitos.",
+        "Fríelos en 1 cucharada de mantequilla a fuego MEDIO 3–4 min hasta que estén crujientes y mezcla con 1 cucharada de azúcar y una pizca de canela.",
+        "Deja enfriar 1 min en un bol, echa leche fría y come."
+      ],
+      "tip": "Cómelos enseguida: se ablandan rápido. Aquí van mejor las tortillas de trigo.",
+      "cleanup": "1 sartén, 1 bol",
+      "time": "6 minutos",
+      "sourceName": "Cinnamon Tortilla Cereal"
+    },
+    {
+      "name": "Chips de tortilla con salsa de yogur",
+      "vibe": "Crujiente caliente y salsa fría y cremosa.",
+      "ingredients": [
+        "tortillas",
+        "yogurt"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Trocea 1 tortilla en trozos tamaño chip.",
+        "Cocina con un poco de aceite a fuego MEDIO 2 min por lado hasta que estén crujientes.",
+        "Mezcla una pizca de sal y pimienta con 3 cucharadas grandes de yogur natural, moja y come."
+      ],
+      "tip": "Si se enfrían un minuto, quedan aún más crujientes.",
+      "cleanup": "1 sartén, 1 bol",
+      "time": "6 minutos",
+      "sourceName": "Warm Tortilla Chips & Yogurt Dip"
+    },
+    {
+      "name": "Tacos crujientes de patata",
+      "vibe": "Crujientes por fuera, esponjosos por dentro. Baratos y muy saciantes.",
+      "ingredients": [
+        "tortillas",
+        "potatoes"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Pincha 1 patata con un tenedor y cocínala 5–7 min en el microondas hasta que esté blanda por completo.",
+        "Aplástala en un bol con mantequilla y sal, ponla en la mitad de 2 tortillas y dóblalas.",
+        "Cocina con un poco de aceite a fuego MEDIO 2 min por lado hasta que estén crujientes."
+      ],
+      "tip": "Deja la piel, no hace falta pelar. Deja reposar la patata 1 min: el vapor quema.",
+      "cleanup": "1 sartén, 1 bol",
+      "time": "13 minutos",
+      "sourceName": "Crispy Potato Tacos"
+    },
+    {
+      "name": "Quesadilla de cebolla dorada",
+      "vibe": "Cebolla dulce y blanda con queso fundido.",
+      "ingredients": [
+        "tortillas",
+        "onion"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Corta 1 cebolla pequeña en rodajas y cocínala en mantequilla a fuego MEDIO 6–7 min hasta que esté blanda y dorada.",
+        "Ponla con un puñado de queso en media tortilla y dóblala.",
+        "Cocina en la misma sartén 2 min por lado hasta que se funda el queso."
+      ],
+      "tip": "Una pizca de sal al principio ablanda antes la cebolla.",
+      "cleanup": "1 sartén",
+      "time": "12 minutos",
+      "sourceName": "Golden Onion Quesadilla"
+    },
+    {
+      "name": "Tortilla con mantequilla de ajo",
+      "vibe": "Como pan de ajo, pero más rápido.",
+      "ingredients": [
+        "tortillas",
+        "garlic"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Derrite 1 cucharada de mantequilla en una sartén a fuego BAJO con 1 diente de ajo rallado, 1 min.",
+        "Pon 1 tortilla en la mantequilla y cocina a fuego MEDIO 1–2 min por lado hasta dorar.",
+        "Añade sal, rómpela en trozos y come."
+      ],
+      "tip": "Mantén el fuego bajo con el ajo: quemado amarga. El ajo en polvo también vale.",
+      "cleanup": "1 sartén",
+      "time": "5 minutos",
+      "sourceName": "Garlic Butter Tortilla"
+    },
+    {
+      "name": "Wrap crujiente de beicon",
+      "vibe": "Salado, crujiente y listo en 8 minutos.",
+      "ingredients": [
+        "tortillas",
+        "bacon"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Fríe 3 tiras de beicon a fuego MEDIO 5–6 min, dándoles la vuelta, hasta que estén bien hechas y crujientes.",
+        "Saca el beicon y calienta 1 tortilla en la misma sartén, 20 s por lado.",
+        "Añade el beicon y un poco de mayonesa, enrolla y come."
+      ],
+      "tip": "Empieza con la sartén fría: el beicon queda crujiente de forma más uniforme.",
+      "cleanup": "1 sartén",
+      "time": "8 minutos",
+      "sourceName": "Bacon Crunch Wrap"
+    },
+    {
+      "name": "Pizza de tortilla",
+      "vibe": "Sabor a pizza, una sartén y sin masa.",
+      "ingredients": [
+        "tortillas",
+        "tomatoes"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Tuesta 1 tortilla en una sartén sin aceite a fuego MEDIO 1 min y dale la vuelta.",
+        "Extiende 3 cucharadas de tomate en conserva, añade sal y un puñado de queso.",
+        "Tapa y cocina a fuego BAJO 3–4 min hasta que se funda el queso."
+      ],
+      "tip": "Escurre un poco el tomate antes para que la base quede crujiente.",
+      "cleanup": "1 sartén",
+      "time": "7 minutos",
+      "sourceName": "Tortilla Pizza"
+    },
+    {
+      "name": "Sándwich de fideos",
+      "vibe": "Hidratos con hidratos. Sin remordimientos.",
+      "ingredients": [
+        "noodles",
+        "bread"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Cuece ½ paquete de fideos 3 min y escúrrelos bien.",
+        "Mezcla un poco de mantequilla y una pizca del sobre de sabor.",
+        "Ponlos entre 2 rebanadas de pan tostado, aprieta y come."
+      ],
+      "tip": "Los fideos fritos en un panecillo existen de verdad: en Japón se llaman yakisoba pan.",
+      "cleanup": "1 olla",
+      "time": "6 minutos",
+      "sourceName": "Noodle Toast Sandwich"
+    },
+    {
+      "name": "Arroz frito con fideos",
+      "vibe": "Arroz frito con fideos de regalo.",
+      "ingredients": [
+        "noodles",
+        "rice"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Rompe ½ paquete de fideos dentro de la bolsa, cuécelos 3 min y escúrrelos.",
+        "Saltea 1 taza de arroz cocido con un poco de aceite a fuego MEDIO-ALTO 3–4 min hasta que humee.",
+        "Añade los fideos y medio sobre de sabor, remueve 1 min y come."
+      ],
+      "tip": "Guarda el arroz sobrante en la nevera antes de 1 hora, cómelo en 1 día y recaliéntalo solo una vez.",
+      "cleanup": "1 olla, 1 sartén",
+      "time": "10 minutos",
+      "sourceName": "Noodle Fried Rice"
+    },
+    {
+      "name": "Sopa doble de pasta y fideos",
+      "vibe": "Dos texturas, una olla y mucho consuelo.",
+      "ingredients": [
+        "noodles",
+        "pasta"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Hierve 700 ml de agua y añade un puñado pequeño de pasta.",
+        "Cuando a la pasta le queden 3 min según el paquete, añade ½ paquete de fideos.",
+        "Mezcla medio sobre de sabor y cómelo como sopa, sin escurrir."
+      ],
+      "tip": "Pon un temporizador para la pasta y otro para los fideos, y así puedes irte.",
+      "cleanup": "1 olla",
+      "time": "15 minutos",
+      "sourceName": "Double Noodle Soup"
+    },
+    {
+      "name": "Ramen cremoso con leche",
+      "vibe": "El ramen de siempre, pero más suave.",
+      "ingredients": [
+        "noodles",
+        "milk"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Hierve 300 ml de agua y cuece los fideos 3 min. No los escurras.",
+        "Añade 150 ml de leche y medio sobre de sabor.",
+        "Calienta a fuego BAJO 1 min hasta que humee, sin hervir, y come."
+      ],
+      "tip": "Si hierve, la leche puede cortarse. Aun así se puede comer.",
+      "cleanup": "1 olla",
+      "time": "6 minutos",
+      "sourceName": "Creamy Milk Ramen"
+    },
+    {
+      "name": "Fideos cremosos con yogur",
+      "vibe": "Un toque ácido, cremosos y sin cocinar salsa.",
+      "ingredients": [
+        "noodles",
+        "yogurt"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Cuece los fideos 3 min, escúrrelos y aparta la olla del fuego.",
+        "Espera 1 min y mezcla 3 cucharadas grandes de yogur natural y medio sobre de sabor.",
+        "Añade pimienta y come enseguida."
+      ],
+      "tip": "Mantén la olla fuera del fuego o el yogur se corta. Mejor con yogur espeso.",
+      "cleanup": "1 olla",
+      "time": "5 minutos",
+      "sourceName": "Creamy Yogurt Noodles"
+    },
+    {
+      "name": "Ramen con patata",
+      "vibe": "Sopa espesa y reconfortante que llena.",
+      "ingredients": [
+        "noodles",
+        "potatoes"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Corta 1 patata pequeña en rodajas finas y hiérvela en 600 ml de agua 7–8 min hasta que esté blanda.",
+        "Añade los fideos y cocina 3 min más.",
+        "Mezcla medio sobre de sabor y come."
+      ],
+      "tip": "Las rodajas finas se hacen mucho antes que los trozos. No hace falta pelar, solo lavar.",
+      "cleanup": "1 olla",
+      "time": "15 minutos",
+      "sourceName": "Potato Ramen"
+    },
+    {
+      "name": "Fideos con cebolla dorada",
+      "vibe": "Dulces, con mantequilla y un olor increíble.",
+      "ingredients": [
+        "noodles",
+        "onion"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Corta 1 cebolla pequeña en rodajas y cocínala en mantequilla a fuego MEDIO 6–7 min hasta dorar.",
+        "Mientras, cuece los fideos 3 min y escúrrelos.",
+        "Echa los fideos a la cebolla con medio sobre de sabor, remueve 1 min y come."
+      ],
+      "tip": "Si la cebolla se pega, añade una cucharada de agua y sigue removiendo.",
+      "cleanup": "1 olla, 1 sartén",
+      "time": "12 minutos",
+      "sourceName": "Golden Onion Noodles"
+    },
+    {
+      "name": "Ramen con mantequilla de ajo",
+      "vibe": "Sabor a pan de ajo en forma de fideos.",
+      "ingredients": [
+        "noodles",
+        "garlic"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Cuece los fideos 3 min y escúrrelos.",
+        "En la misma olla, derrite 1 cucharada de mantequilla a fuego BAJO con 2 dientes de ajo rallados, 1 min.",
+        "Mezcla los fideos con una pizca del sobre de sabor y come."
+      ],
+      "tip": "Con ajo en polvo o ajo en tarro te ahorras rallar.",
+      "cleanup": "1 olla",
+      "time": "6 minutos",
+      "sourceName": "Garlic Butter Ramen"
+    },
+    {
+      "name": "Sopa de fideos con alubias",
+      "vibe": "Un ramen que sacia más.",
+      "ingredients": [
+        "noodles",
+        "beans"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Hierve 500 ml de agua con ½ lata de alubias escurridas.",
+        "Añade los fideos y cocina 3 min hasta que las alubias también estén calientes.",
+        "Mezcla medio sobre de sabor y come."
+      ],
+      "tip": "Aplasta unas alubias contra la pared de la olla y la sopa quedará más espesa.",
+      "cleanup": "1 olla",
+      "time": "6 minutos",
+      "sourceName": "Bean Noodle Soup"
+    },
+    {
+      "name": "Ramen con tomate",
+      "vibe": "Sopa de tomate y ramen en un solo bol.",
+      "ingredients": [
+        "noodles",
+        "tomatoes"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Lleva a ebullición ½ lata de tomate con 350 ml de agua.",
+        "Añade los fideos y cocina 3–4 min, removiendo una vez.",
+        "Mezcla medio sobre de sabor y come."
+      ],
+      "tip": "Con un puñado de queso por encima se convierte en sopa de pizza.",
+      "cleanup": "1 olla",
+      "time": "8 minutos",
+      "sourceName": "Tomato Ramen"
+    },
+    {
+      "name": "Burrito crujiente de fideos",
+      "vibe": "Fideos sabrosos en un wrap crujiente.",
+      "ingredients": [
+        "tortillas",
+        "noodles"
+      ],
+      "mode": "Energía baja",
+      "steps": [
+        "Cuece ½ paquete de fideos 3 min, escúrrelos bien y mezcla una pizca del sobre de sabor.",
+        "Ponlos en 1 tortilla con un puñado de queso y enróllala bien.",
+        "Cocina con el cierre hacia abajo a fuego MEDIO 1–2 min por lado hasta dorar."
+      ],
+      "tip": "Escurre muy bien los fideos. Si están mojados, el wrap queda blando.",
+      "cleanup": "1 olla, 1 sartén",
+      "time": "8 minutos",
+      "sourceName": "Crispy Noodle Burrito"
+    },
+    {
+      "name": "Ramen con tiras de tortilla",
+      "vibe": "Sopa caliente con un toque crujiente.",
+      "ingredients": [
+        "noodles",
+        "tortillas"
+      ],
+      "mode": "Apagado completo",
+      "steps": [
+        "Corta 1 tortilla en tiras y dóralas con un poco de aceite a fuego MEDIO 3–4 min.",
+        "Mientras, cuece los fideos en 500 ml de agua 3 min y mezcla medio sobre de sabor.",
+        "Sírvelo en un bol, pon las tiras encima y come."
+      ],
+      "tip": "Añade las tiras poco a poco para que sigan crujientes.",
+      "cleanup": "1 olla, 1 sartén",
+      "time": "7 minutos",
+      "sourceName": "Ramen with Tortilla Crunch"
     }
   ],
   "ADHdityNewIngredients": [

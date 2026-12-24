@@ -11946,6 +11946,402 @@
       "tip": "Ein Spritzer Zitrone oder ein Tropfen Sojasoße passt super.",
       "cleanup": "1 Topf",
       "time": "5 Min"
+    },
+    {
+      "name": "Zimt-Crunch-Wrap",
+      "vibe": "Außen weich, innen süß und knusprig.",
+      "ingredients": [
+        "tortillas",
+        "bread"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "1 Scheibe Brot in kleine Stücke zupfen.",
+        "In 1 Löffel Butter auf MITTLERER Stufe 3 Min. braten, dann 1 Löffel Zucker und eine Prise Zimt einrühren.",
+        "Auf 1 warme Tortilla geben, einrollen und essen."
+      ],
+      "tip": "Altes Brot wird am knusprigsten. Die Füllung 1 Min. abkühlen lassen, heißer Zucker verbrennt.",
+      "cleanup": "1 Pfanne",
+      "time": "6 Min",
+      "sourceName": "Cinnamon Crunch Wrap"
+    },
+    {
+      "name": "Knuspriger Reis-Burrito",
+      "vibe": "Heiß, sättigend, mit einer Hand essbar.",
+      "ingredients": [
+        "tortillas",
+        "rice"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "½ Becher gekochten Reis mit einem Schuss Wasser 1–2 Min. in der Mikrowelle dampfend heiß machen.",
+        "Mit einer Handvoll Käse und etwas Sojasoße auf 1 Tortilla geben und einrollen.",
+        "Mit der Naht nach unten auf MITTLERER Stufe 1–2 Min. pro Seite goldbraun braten."
+      ],
+      "tip": "Fertigreis aus dem Beutel ist am einfachsten. Reisreste innerhalb von 1 Stunde kühlen und binnen 1 Tag essen.",
+      "cleanup": "1 Pfanne, 1 Schüssel",
+      "time": "7 Min",
+      "sourceName": "Crispy Rice Burrito"
+    },
+    {
+      "name": "Pasta-Quesadilla",
+      "vibe": "Käsenudeln zum In-die-Hand-Nehmen.",
+      "ingredients": [
+        "tortillas",
+        "pasta"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "Eine kleine Handvoll Pasta nach Packung kochen, dann gut abgießen.",
+        "Mit einer Handvoll Käse und einer Prise Salz mischen, auf eine Hälfte von 1 Tortilla geben, zuklappen.",
+        "Auf MITTLERER Stufe 2 Min. pro Seite braten, bis sie goldbraun und der Käse geschmolzen ist."
+      ],
+      "tip": "Kleine Nudelformen bleiben am besten drin. Gekochte Pasta aus dem Kühlschrank geht auch: vorher dampfend heiß machen.",
+      "cleanup": "1 Topf, 1 Pfanne",
+      "time": "15 Min",
+      "sourceName": "Pasta Quesadilla"
+    },
+    {
+      "name": "Zimt-Tortilla-Müsli",
+      "vibe": "Selbst gemachtes Knuspermüsli in 6 Minuten.",
+      "ingredients": [
+        "tortillas",
+        "milk"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "1 Tortilla in kleine Stücke zupfen.",
+        "In 1 Löffel Butter auf MITTLERER Stufe 3–4 Min. knusprig braten, dann mit 1 Löffel Zucker und einer Prise Zimt mischen.",
+        "In einer Schüssel 1 Min. abkühlen lassen, kalte Milch darübergießen und essen."
+      ],
+      "tip": "Sofort essen, die Stücke werden schnell weich. Weizentortillas passen hier am besten.",
+      "cleanup": "1 Pfanne, 1 Schüssel",
+      "time": "6 Min",
+      "sourceName": "Cinnamon Tortilla Cereal"
+    },
+    {
+      "name": "Warme Tortilla-Chips mit Joghurt-Dip",
+      "vibe": "Heiß und knusprig, dazu ein kalter, cremiger Dip.",
+      "ingredients": [
+        "tortillas",
+        "yogurt"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "1 Tortilla in Chip-große Stücke zupfen.",
+        "Mit etwas Öl auf MITTLERER Stufe 2 Min. pro Seite knusprig braten.",
+        "Eine Prise Salz und Pfeffer in 3 große Löffel Naturjoghurt rühren, dippen und essen."
+      ],
+      "tip": "Nach einer Minute Abkühlen werden die Chips noch knuspriger.",
+      "cleanup": "1 Pfanne, 1 Schüssel",
+      "time": "6 Min",
+      "sourceName": "Warm Tortilla Chips & Yogurt Dip"
+    },
+    {
+      "name": "Knusprige Kartoffel-Tacos",
+      "vibe": "Knusprige Hülle, fluffige Füllung. Günstig und sehr sättigend.",
+      "ingredients": [
+        "tortillas",
+        "potatoes"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "1 Kartoffel mit einer Gabel einstechen und 5–7 Min. in der Mikrowelle garen, bis sie durch und durch weich ist.",
+        "In einer Schüssel mit Butter und Salz zerdrücken, auf je eine Hälfte von 2 Tortillas streichen, zuklappen.",
+        "In etwas Öl auf MITTLERER Stufe 2 Min. pro Seite knusprig braten."
+      ],
+      "tip": "Die Schale kann dranbleiben, kein Schälen nötig. Die Kartoffel 1 Min. ruhen lassen, der Dampf ist heiß.",
+      "cleanup": "1 Pfanne, 1 Schüssel",
+      "time": "13 Min",
+      "sourceName": "Crispy Potato Tacos"
+    },
+    {
+      "name": "Quesadilla mit goldenen Zwiebeln",
+      "vibe": "Süße, weiche Zwiebeln und geschmolzener Käse.",
+      "ingredients": [
+        "tortillas",
+        "onion"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "1 kleine Zwiebel in Scheiben schneiden und in Butter auf MITTLERER Stufe 6–7 Min. weich und goldbraun braten.",
+        "Mit einer Handvoll Käse auf eine Hälfte von 1 Tortilla geben, zuklappen.",
+        "In derselben Pfanne 2 Min. pro Seite braten, bis der Käse schmilzt."
+      ],
+      "tip": "Eine Prise Salz am Anfang macht die Zwiebeln schneller weich.",
+      "cleanup": "1 Pfanne",
+      "time": "12 Min",
+      "sourceName": "Golden Onion Quesadilla"
+    },
+    {
+      "name": "Knoblauchbutter-Tortilla",
+      "vibe": "Wie Knoblauchbrot, nur schneller.",
+      "ingredients": [
+        "tortillas",
+        "garlic"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "1 Löffel Butter mit 1 geriebenen Knoblauchzehe in einer Pfanne auf NIEDRIGER Stufe schmelzen, 1 Min.",
+        "1 Tortilla in die Butter legen und auf MITTLERER Stufe 1–2 Min. pro Seite goldbraun braten.",
+        "Salzen, in Stücke reißen und essen."
+      ],
+      "tip": "Den Knoblauch nur sanft erhitzen: Verbrannt schmeckt er bitter. Knoblauchpulver geht auch.",
+      "cleanup": "1 Pfanne",
+      "time": "5 Min",
+      "sourceName": "Garlic Butter Tortilla"
+    },
+    {
+      "name": "Knuspriger Bacon-Wrap",
+      "vibe": "Salzig, knusprig, in 8 Minuten fertig.",
+      "ingredients": [
+        "tortillas",
+        "bacon"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "3 Streifen Bacon auf MITTLERER Stufe 5–6 Min. unter Wenden durchgaren und knusprig braten.",
+        "Bacon herausnehmen und 1 Tortilla in derselben Pfanne 20 Sek. pro Seite erwärmen.",
+        "Bacon und etwas Mayonnaise daraufgeben, einrollen und essen."
+      ],
+      "tip": "Den Bacon in die kalte Pfanne legen, dann wird er gleichmäßiger knusprig.",
+      "cleanup": "1 Pfanne",
+      "time": "8 Min",
+      "sourceName": "Bacon Crunch Wrap"
+    },
+    {
+      "name": "Tortilla-Pizza",
+      "vibe": "Pizzageschmack, eine Pfanne, kein Teig.",
+      "ingredients": [
+        "tortillas",
+        "tomatoes"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "1 Tortilla in einer trockenen Pfanne auf MITTLERER Stufe 1 Min. knusprig braten, dann wenden.",
+        "3 Löffel Dosentomaten darauf verteilen, Salz und eine Handvoll Käse dazu.",
+        "Zudecken und auf NIEDRIGER Stufe 3–4 Min. garen, bis der Käse schmilzt."
+      ],
+      "tip": "Die Tomaten vorher etwas abtropfen lassen, dann bleibt der Boden knusprig.",
+      "cleanup": "1 Pfanne",
+      "time": "7 Min",
+      "sourceName": "Tortilla Pizza"
+    },
+    {
+      "name": "Nudel-Toast-Sandwich",
+      "vibe": "Kohlenhydrate auf Kohlenhydraten. Keine Reue.",
+      "ingredients": [
+        "noodles",
+        "bread"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "½ Packung Nudeln 3 Min. kochen, dann gut abgießen.",
+        "Etwas Butter und eine Prise vom Würzpäckchen einrühren.",
+        "Zwischen 2 Scheiben getoastetes Brot geben, andrücken und essen."
+      ],
+      "tip": "Gebratene Nudeln im Brötchen gibt es wirklich: In Japan heißt der Snack Yakisoba-Pan.",
+      "cleanup": "1 Topf",
+      "time": "6 Min",
+      "sourceName": "Noodle Toast Sandwich"
+    },
+    {
+      "name": "Gebratener Reis mit Nudeln",
+      "vibe": "Gebratener Reis mit Nudel-Bonus.",
+      "ingredients": [
+        "noodles",
+        "rice"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "½ Packung Nudeln in der Tüte zerdrücken, 3 Min. kochen und abgießen.",
+        "1 Becher gekochten Reis in etwas Öl auf MITTLERER bis HOHER Stufe 3–4 Min. braten, bis er dampfend heiß ist.",
+        "Nudeln und das halbe Würzpäckchen dazu, 1 Min. rühren und essen."
+      ],
+      "tip": "Reisreste innerhalb von 1 Stunde kühlen, binnen 1 Tag essen und nur einmal aufwärmen.",
+      "cleanup": "1 Topf, 1 Pfanne",
+      "time": "10 Min",
+      "sourceName": "Noodle Fried Rice"
+    },
+    {
+      "name": "Doppelte Nudelsuppe",
+      "vibe": "Zwei Sorten Biss, ein Topf, viel Trost.",
+      "ingredients": [
+        "noodles",
+        "pasta"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "700 ml Wasser aufkochen und eine kleine Handvoll Pasta hineingeben.",
+        "Wenn die Pasta laut Packung noch 3 Min. braucht, ½ Packung Instantnudeln dazugeben.",
+        "Das halbe Würzpäckchen einrühren und als Suppe essen, ohne Abgießen."
+      ],
+      "tip": "Einen Timer für die Pasta stellen und einen zweiten für die Nudeln, dann kannst du weggehen.",
+      "cleanup": "1 Topf",
+      "time": "15 Min",
+      "sourceName": "Double Noodle Soup"
+    },
+    {
+      "name": "Cremige Milch-Ramen",
+      "vibe": "Normale Ramen, nur samtiger.",
+      "ingredients": [
+        "noodles",
+        "milk"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "300 ml Wasser aufkochen und die Nudeln 3 Min. kochen. Nicht abgießen.",
+        "150 ml Milch und das halbe Würzpäckchen dazugeben.",
+        "Auf NIEDRIGER Stufe 1 Min. erwärmen, bis es dampft, nicht kochen, und essen."
+      ],
+      "tip": "Beim Kochen kann die Milch gerinnen. Dann kannst du die Suppe trotzdem essen.",
+      "cleanup": "1 Topf",
+      "time": "6 Min",
+      "sourceName": "Creamy Milk Ramen"
+    },
+    {
+      "name": "Cremige Joghurt-Nudeln",
+      "vibe": "Frisch, cremig, ganz ohne Soßekochen.",
+      "ingredients": [
+        "noodles",
+        "yogurt"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "Nudeln 3 Min. kochen, abgießen und den Topf vom Herd nehmen.",
+        "1 Min. warten, dann 3 große Löffel Naturjoghurt und das halbe Würzpäckchen einrühren.",
+        "Pfeffern und sofort essen."
+      ],
+      "tip": "Den Topf vom Herd lassen, sonst flockt der Joghurt aus. Fester Joghurt klappt am besten.",
+      "cleanup": "1 Topf",
+      "time": "5 Min",
+      "sourceName": "Creamy Yogurt Noodles"
+    },
+    {
+      "name": "Kartoffel-Ramen",
+      "vibe": "Dicke, gemütliche Suppe, die satt macht.",
+      "ingredients": [
+        "noodles",
+        "potatoes"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "1 kleine Kartoffel in dünne Scheiben schneiden und in 600 ml Wasser 7–8 Min. weich kochen.",
+        "Nudeln dazugeben und weitere 3 Min. kochen.",
+        "Das halbe Würzpäckchen einrühren und essen."
+      ],
+      "tip": "Dünne Scheiben garen viel schneller als Stücke. Schälen ist nicht nötig, nur waschen.",
+      "cleanup": "1 Topf",
+      "time": "15 Min",
+      "sourceName": "Potato Ramen"
+    },
+    {
+      "name": "Nudeln mit goldenen Zwiebeln",
+      "vibe": "Süßlich, buttrig, duftet großartig.",
+      "ingredients": [
+        "noodles",
+        "onion"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "1 kleine Zwiebel in Scheiben schneiden und in Butter auf MITTLERER Stufe 6–7 Min. goldbraun braten.",
+        "Währenddessen die Nudeln 3 Min. kochen und abgießen.",
+        "Nudeln mit dem halben Würzpäckchen zu den Zwiebeln geben, 1 Min. schwenken und essen."
+      ],
+      "tip": "Wenn die Zwiebeln ansetzen, einen Löffel Wasser dazugeben und weiterrühren.",
+      "cleanup": "1 Topf, 1 Pfanne",
+      "time": "12 Min",
+      "sourceName": "Golden Onion Noodles"
+    },
+    {
+      "name": "Knoblauchbutter-Ramen",
+      "vibe": "Knoblauchbrot-Geschmack in Nudelform.",
+      "ingredients": [
+        "noodles",
+        "garlic"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "Nudeln 3 Min. kochen, dann abgießen.",
+        "Im selben Topf 1 Löffel Butter mit 2 geriebenen Knoblauchzehen auf NIEDRIGER Stufe schmelzen, 1 Min.",
+        "Nudeln mit einer Prise vom Würzpäckchen darin schwenken und essen."
+      ],
+      "tip": "Knoblauchpulver oder Knoblauch aus dem Glas erspart das Reiben.",
+      "cleanup": "1 Topf",
+      "time": "6 Min",
+      "sourceName": "Garlic Butter Ramen"
+    },
+    {
+      "name": "Bohnen-Nudelsuppe",
+      "vibe": "Ramen, die länger satt machen.",
+      "ingredients": [
+        "noodles",
+        "beans"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "500 ml Wasser mit ½ Dose abgetropften Bohnen aufkochen.",
+        "Nudeln dazugeben und 3 Min. kochen, bis auch die Bohnen heiß sind.",
+        "Das halbe Würzpäckchen einrühren und essen."
+      ],
+      "tip": "Ein paar Bohnen am Topfrand zerdrücken, dann wird die Suppe dicker.",
+      "cleanup": "1 Topf",
+      "time": "6 Min",
+      "sourceName": "Bean Noodle Soup"
+    },
+    {
+      "name": "Tomaten-Ramen",
+      "vibe": "Tomatensuppe und Ramen in einer Schüssel.",
+      "ingredients": [
+        "noodles",
+        "tomatoes"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "½ Dose Tomaten mit 350 ml Wasser aufkochen.",
+        "Nudeln dazugeben und 3–4 Min. kochen, einmal umrühren.",
+        "Das halbe Würzpäckchen einrühren und essen."
+      ],
+      "tip": "Mit einer Handvoll Käse obendrauf wird daraus Pizzasuppe.",
+      "cleanup": "1 Topf",
+      "time": "8 Min",
+      "sourceName": "Tomato Ramen"
+    },
+    {
+      "name": "Knuspriger Nudel-Burrito",
+      "vibe": "Würzige Nudeln im knusprigen Wrap.",
+      "ingredients": [
+        "tortillas",
+        "noodles"
+      ],
+      "mode": "Niedrige Energie",
+      "steps": [
+        "½ Packung Nudeln 3 Min. kochen, gut abgießen und eine Prise vom Würzpäckchen einrühren.",
+        "Mit einer Handvoll Käse auf 1 Tortilla geben und fest einrollen.",
+        "Mit der Naht nach unten auf MITTLERER Stufe 1–2 Min. pro Seite goldbraun braten."
+      ],
+      "tip": "Die Nudeln wirklich gut abtropfen lassen, sonst wird der Wrap matschig.",
+      "cleanup": "1 Topf, 1 Pfanne",
+      "time": "8 Min",
+      "sourceName": "Crispy Noodle Burrito"
+    },
+    {
+      "name": "Ramen mit Tortilla-Crunch",
+      "vibe": "Heiße Suppe, knuspriges Topping.",
+      "ingredients": [
+        "noodles",
+        "tortillas"
+      ],
+      "mode": "Vollständige Abschaltung",
+      "steps": [
+        "1 Tortilla in Streifen reißen und in etwas Öl auf MITTLERER Stufe 3–4 Min. knusprig braten.",
+        "Währenddessen die Nudeln in 500 ml Wasser 3 Min. kochen und das halbe Würzpäckchen einrühren.",
+        "In eine Schüssel geben, Streifen darauf verteilen und essen."
+      ],
+      "tip": "Die Streifen nach und nach dazugeben, dann bleiben sie knusprig.",
+      "cleanup": "1 Topf, 1 Pfanne",
+      "time": "7 Min",
+      "sourceName": "Ramen with Tortilla Crunch"
     }
   ],
   "ADHdityNewIngredients": [

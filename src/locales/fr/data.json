@@ -11946,6 +11946,402 @@
       "tip": "Un filet de citron ou une goutte de sauce soja, c’est parfait.",
       "cleanup": "1 casserole",
       "time": "5 minutes"
+    },
+    {
+      "name": "Wrap croustillant à la cannelle",
+      "vibe": "Moelleux dehors, sucré et croustillant dedans.",
+      "ingredients": [
+        "tortillas",
+        "bread"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Déchirez 1 tranche de pain en petits morceaux.",
+        "Faites-les dorer dans 1 cuillère de beurre à feu MOYEN 3 min, puis ajoutez 1 cuillère de sucre et une pincée de cannelle.",
+        "Déposez sur 1 tortilla chaude, roulez et mangez."
+      ],
+      "tip": "Le pain rassis croustille le mieux. Laissez tiédir la garniture 1 min : le sucre chaud brûle.",
+      "cleanup": "1 poêle",
+      "time": "6 minutes",
+      "sourceName": "Cinnamon Crunch Wrap"
+    },
+    {
+      "name": "Burrito de riz croustillant",
+      "vibe": "Chaud, nourrissant, se mange d’une main.",
+      "ingredients": [
+        "tortillas",
+        "rice"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Réchauffez ½ tasse de riz cuit avec un trait d’eau 1–2 min au micro-ondes jusqu’à ce qu’il soit fumant.",
+        "Mettez-le sur 1 tortilla avec une poignée de fromage et un peu de sauce soja, puis roulez.",
+        "Cuisez côté pli en bas à feu MOYEN 1–2 min par face jusqu’à ce que ce soit doré."
+      ],
+      "tip": "Le riz en sachet prêt à réchauffer est le plus simple. Mettez les restes au frigo dans l’heure et mangez-les sous 1 jour.",
+      "cleanup": "1 poêle, 1 bol",
+      "time": "7 minutes",
+      "sourceName": "Crispy Rice Burrito"
+    },
+    {
+      "name": "Quesadilla aux pâtes",
+      "vibe": "Des pâtes au fromage à manger à la main.",
+      "ingredients": [
+        "tortillas",
+        "pasta"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Cuisez une petite poignée de pâtes selon le paquet, puis égouttez bien.",
+        "Mélangez avec une poignée de fromage et une pincée de sel, étalez sur une moitié de 1 tortilla et pliez.",
+        "Cuisez à feu MOYEN 2 min par face jusqu’à ce que ce soit doré et fondu."
+      ],
+      "tip": "Les petites pâtes tiennent mieux dedans. Des pâtes déjà cuites du frigo conviennent aussi : réchauffez-les d’abord jusqu’à ce qu’elles soient fumantes.",
+      "cleanup": "1 casserole, 1 poêle",
+      "time": "15 minutes",
+      "sourceName": "Pasta Quesadilla"
+    },
+    {
+      "name": "Céréales de tortilla à la cannelle",
+      "vibe": "Des céréales croustillantes maison en 6 minutes.",
+      "ingredients": [
+        "tortillas",
+        "milk"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Déchirez 1 tortilla en petits morceaux.",
+        "Faites-les dorer dans 1 cuillère de beurre à feu MOYEN 3–4 min, puis mélangez avec 1 cuillère de sucre et une pincée de cannelle.",
+        "Laissez tiédir 1 min dans un bol, versez du lait froid et mangez."
+      ],
+      "tip": "Mangez tout de suite : les morceaux ramollissent vite. Les tortillas de blé conviennent le mieux.",
+      "cleanup": "1 poêle, 1 bol",
+      "time": "6 minutes",
+      "sourceName": "Cinnamon Tortilla Cereal"
+    },
+    {
+      "name": "Chips de tortilla et sauce au yaourt",
+      "vibe": "Du croustillant chaud, une sauce froide et crémeuse.",
+      "ingredients": [
+        "tortillas",
+        "yogurt"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Déchirez 1 tortilla en morceaux de la taille d’une chips.",
+        "Cuisez avec un peu d’huile à feu MOYEN 2 min par face jusqu’à ce que ça croustille.",
+        "Mélangez une pincée de sel et de poivre à 3 grosses cuillères de yaourt nature, trempez et mangez."
+      ],
+      "tip": "Laissez tiédir une minute : les chips croustillent encore plus.",
+      "cleanup": "1 poêle, 1 bol",
+      "time": "6 minutes",
+      "sourceName": "Warm Tortilla Chips & Yogurt Dip"
+    },
+    {
+      "name": "Tacos croustillants à la pomme de terre",
+      "vibe": "Croustillants dehors, moelleux dedans. Pas chers et très nourrissants.",
+      "ingredients": [
+        "tortillas",
+        "potatoes"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Piquez 1 pomme de terre à la fourchette et cuisez 5–7 min au micro-ondes jusqu’à ce qu’elle soit tendre à cœur.",
+        "Écrasez-la dans un bol avec du beurre et du sel, étalez sur une moitié de 2 tortillas et pliez.",
+        "Cuisez dans un peu d’huile à feu MOYEN 2 min par face jusqu’à ce que ça croustille."
+      ],
+      "tip": "Gardez la peau, inutile d’éplucher. Laissez reposer la pomme de terre 1 min : la vapeur brûle.",
+      "cleanup": "1 poêle, 1 bol",
+      "time": "13 minutes",
+      "sourceName": "Crispy Potato Tacos"
+    },
+    {
+      "name": "Quesadilla à l’oignon doré",
+      "vibe": "Oignon doux et fondant, fromage fondu.",
+      "ingredients": [
+        "tortillas",
+        "onion"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Émincez 1 petit oignon et cuisez-le dans du beurre à feu MOYEN 6–7 min jusqu’à ce qu’il soit fondant et doré.",
+        "Mettez-le avec une poignée de fromage sur une moitié de 1 tortilla et pliez.",
+        "Cuisez dans la même poêle 2 min par face jusqu’à ce que le fromage fonde."
+      ],
+      "tip": "Une pincée de sel au début attendrit l’oignon plus vite.",
+      "cleanup": "1 poêle",
+      "time": "12 minutes",
+      "sourceName": "Golden Onion Quesadilla"
+    },
+    {
+      "name": "Tortilla au beurre d’ail",
+      "vibe": "Comme du pain à l’ail, en plus rapide.",
+      "ingredients": [
+        "tortillas",
+        "garlic"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Faites fondre 1 cuillère de beurre à feu DOUX avec 1 gousse d’ail râpée, 1 min.",
+        "Posez 1 tortilla dans le beurre et cuisez à feu MOYEN 1–2 min par face jusqu’à ce qu’elle dore.",
+        "Salez, déchirez en morceaux et mangez."
+      ],
+      "tip": "Gardez un feu doux pour l’ail : brûlé, il devient amer. L’ail en poudre convient aussi.",
+      "cleanup": "1 poêle",
+      "time": "5 minutes",
+      "sourceName": "Garlic Butter Tortilla"
+    },
+    {
+      "name": "Wrap croustillant au bacon",
+      "vibe": "Salé, croustillant, prêt en 8 minutes.",
+      "ingredients": [
+        "tortillas",
+        "bacon"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Faites cuire 3 tranches de bacon à feu MOYEN 5–6 min en les retournant, jusqu’à ce qu’elles soient bien cuites et croustillantes.",
+        "Retirez le bacon et réchauffez 1 tortilla dans la même poêle, 20 s par face.",
+        "Ajoutez le bacon et un peu de mayonnaise, roulez et mangez."
+      ],
+      "tip": "Mettez le bacon dans la poêle froide : il croustille plus uniformément.",
+      "cleanup": "1 poêle",
+      "time": "8 minutes",
+      "sourceName": "Bacon Crunch Wrap"
+    },
+    {
+      "name": "Pizza tortilla",
+      "vibe": "Le goût de la pizza, une poêle, sans pâte.",
+      "ingredients": [
+        "tortillas",
+        "tomatoes"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Faites dorer 1 tortilla dans une poêle sèche à feu MOYEN 1 min, puis retournez-la.",
+        "Étalez 3 cuillères de tomates en conserve, ajoutez du sel et une poignée de fromage.",
+        "Couvrez et cuisez à feu DOUX 3–4 min jusqu’à ce que le fromage fonde."
+      ],
+      "tip": "Égouttez un peu les tomates avant, pour garder une base croustillante.",
+      "cleanup": "1 poêle",
+      "time": "7 minutes",
+      "sourceName": "Tortilla Pizza"
+    },
+    {
+      "name": "Sandwich toasté aux nouilles",
+      "vibe": "Des féculents sur des féculents. Aucun regret.",
+      "ingredients": [
+        "noodles",
+        "bread"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Cuisez ½ paquet de nouilles 3 min, puis égouttez bien.",
+        "Ajoutez un peu de beurre et une pincée d’assaisonnement.",
+        "Mettez entre 2 tranches de pain grillé, pressez et mangez."
+      ],
+      "tip": "Les nouilles sautées dans un petit pain existent vraiment : au Japon, on appelle ça le yakisoba pan.",
+      "cleanup": "1 casserole",
+      "time": "6 minutes",
+      "sourceName": "Noodle Toast Sandwich"
+    },
+    {
+      "name": "Riz sauté aux nouilles",
+      "vibe": "Du riz sauté avec des nouilles en bonus.",
+      "ingredients": [
+        "noodles",
+        "rice"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Écrasez ½ paquet de nouilles dans le sachet, cuisez 3 min et égouttez.",
+        "Faites sauter 1 tasse de riz cuit dans un peu d’huile à feu MOYEN-VIF 3–4 min jusqu’à ce qu’il soit fumant.",
+        "Ajoutez les nouilles et la moitié de l’assaisonnement, remuez 1 min et mangez."
+      ],
+      "tip": "Mettez le riz restant au frigo dans l’heure, mangez-le sous 1 jour et réchauffez-le une seule fois.",
+      "cleanup": "1 casserole, 1 poêle",
+      "time": "10 minutes",
+      "sourceName": "Noodle Fried Rice"
+    },
+    {
+      "name": "Soupe double pâtes et nouilles",
+      "vibe": "Deux textures, une casserole, beaucoup de réconfort.",
+      "ingredients": [
+        "noodles",
+        "pasta"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Portez 700 ml d’eau à ébullition et ajoutez une petite poignée de pâtes.",
+        "Quand il reste 3 min de cuisson aux pâtes selon le paquet, ajoutez ½ paquet de nouilles.",
+        "Ajoutez la moitié de l’assaisonnement et mangez en soupe, sans égoutter."
+      ],
+      "tip": "Mettez un minuteur pour les pâtes et un autre pour les nouilles, vous pourrez vous éloigner.",
+      "cleanup": "1 casserole",
+      "time": "15 minutes",
+      "sourceName": "Double Noodle Soup"
+    },
+    {
+      "name": "Ramen crémeux au lait",
+      "vibe": "Des ramen classiques, en plus velouté.",
+      "ingredients": [
+        "noodles",
+        "milk"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Portez 300 ml d’eau à ébullition et cuisez les nouilles 3 min. N’égouttez pas.",
+        "Versez 150 ml de lait et la moitié de l’assaisonnement.",
+        "Chauffez à feu DOUX 1 min jusqu’à ce que ça fume, sans bouillir, et mangez."
+      ],
+      "tip": "À ébullition, le lait peut trancher. Cela reste bon à manger.",
+      "cleanup": "1 casserole",
+      "time": "6 minutes",
+      "sourceName": "Creamy Milk Ramen"
+    },
+    {
+      "name": "Nouilles crémeuses au yaourt",
+      "vibe": "Acidulées, crémeuses, sans sauce à cuire.",
+      "ingredients": [
+        "noodles",
+        "yogurt"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Cuisez les nouilles 3 min, égouttez et retirez la casserole du feu.",
+        "Attendez 1 min, puis ajoutez 3 grosses cuillères de yaourt nature et la moitié de l’assaisonnement.",
+        "Poivrez et mangez tout de suite."
+      ],
+      "tip": "Gardez la casserole hors du feu, sinon le yaourt tranche. Un yaourt épais convient le mieux.",
+      "cleanup": "1 casserole",
+      "time": "5 minutes",
+      "sourceName": "Creamy Yogurt Noodles"
+    },
+    {
+      "name": "Ramen à la pomme de terre",
+      "vibe": "Une soupe épaisse et réconfortante qui cale.",
+      "ingredients": [
+        "noodles",
+        "potatoes"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Coupez 1 petite pomme de terre en fines rondelles et faites-la bouillir dans 600 ml d’eau 7–8 min jusqu’à ce qu’elle soit tendre.",
+        "Ajoutez les nouilles et cuisez encore 3 min.",
+        "Ajoutez la moitié de l’assaisonnement et mangez."
+      ],
+      "tip": "Les fines rondelles cuisent bien plus vite que les morceaux. Inutile d’éplucher, lavez simplement.",
+      "cleanup": "1 casserole",
+      "time": "15 minutes",
+      "sourceName": "Potato Ramen"
+    },
+    {
+      "name": "Nouilles à l’oignon doré",
+      "vibe": "Doux, beurré, et ça sent très bon.",
+      "ingredients": [
+        "noodles",
+        "onion"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Émincez 1 petit oignon et cuisez-le dans du beurre à feu MOYEN 6–7 min jusqu’à ce qu’il dore.",
+        "Pendant ce temps, cuisez les nouilles 3 min et égouttez.",
+        "Ajoutez les nouilles à l’oignon avec la moitié de l’assaisonnement, remuez 1 min et mangez."
+      ],
+      "tip": "Si l’oignon accroche, ajoutez une cuillère d’eau et continuez de remuer.",
+      "cleanup": "1 casserole, 1 poêle",
+      "time": "12 minutes",
+      "sourceName": "Golden Onion Noodles"
+    },
+    {
+      "name": "Ramen au beurre d’ail",
+      "vibe": "Le goût du pain à l’ail, version nouilles.",
+      "ingredients": [
+        "noodles",
+        "garlic"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Cuisez les nouilles 3 min, puis égouttez.",
+        "Dans la même casserole, faites fondre 1 cuillère de beurre à feu DOUX avec 2 gousses d’ail râpées, 1 min.",
+        "Ajoutez les nouilles et une pincée d’assaisonnement, mélangez et mangez."
+      ],
+      "tip": "L’ail en poudre ou en bocal évite de râper.",
+      "cleanup": "1 casserole",
+      "time": "6 minutes",
+      "sourceName": "Garlic Butter Ramen"
+    },
+    {
+      "name": "Soupe de nouilles aux haricots",
+      "vibe": "Des ramen qui calent plus longtemps.",
+      "ingredients": [
+        "noodles",
+        "beans"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Portez 500 ml d’eau à ébullition avec ½ boîte de haricots égouttés.",
+        "Ajoutez les nouilles et cuisez 3 min jusqu’à ce que les haricots soient chauds aussi.",
+        "Ajoutez la moitié de l’assaisonnement et mangez."
+      ],
+      "tip": "Écrasez quelques haricots contre la paroi pour une soupe plus épaisse.",
+      "cleanup": "1 casserole",
+      "time": "6 minutes",
+      "sourceName": "Bean Noodle Soup"
+    },
+    {
+      "name": "Ramen à la tomate",
+      "vibe": "Soupe de tomate et ramen dans un seul bol.",
+      "ingredients": [
+        "noodles",
+        "tomatoes"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Portez à ébullition ½ boîte de tomates avec 350 ml d’eau.",
+        "Ajoutez les nouilles et cuisez 3–4 min en remuant une fois.",
+        "Ajoutez la moitié de l’assaisonnement et mangez."
+      ],
+      "tip": "Une poignée de fromage dessus, et c’est une soupe pizza.",
+      "cleanup": "1 casserole",
+      "time": "8 minutes",
+      "sourceName": "Tomato Ramen"
+    },
+    {
+      "name": "Burrito croustillant aux nouilles",
+      "vibe": "Des nouilles bien assaisonnées dans un wrap croustillant.",
+      "ingredients": [
+        "tortillas",
+        "noodles"
+      ],
+      "mode": "Faible consommation d'énergie",
+      "steps": [
+        "Cuisez ½ paquet de nouilles 3 min, égouttez bien et ajoutez une pincée d’assaisonnement.",
+        "Mettez-les sur 1 tortilla avec une poignée de fromage et roulez serré.",
+        "Cuisez côté pli en bas à feu MOYEN 1–2 min par face jusqu’à ce que ce soit doré."
+      ],
+      "tip": "Égouttez vraiment bien les nouilles. Trop humides, elles ramollissent le wrap.",
+      "cleanup": "1 casserole, 1 poêle",
+      "time": "8 minutes",
+      "sourceName": "Crispy Noodle Burrito"
+    },
+    {
+      "name": "Ramen au croquant de tortilla",
+      "vibe": "Une soupe chaude avec du croustillant dessus.",
+      "ingredients": [
+        "noodles",
+        "tortillas"
+      ],
+      "mode": "Arrêt complet",
+      "steps": [
+        "Déchirez 1 tortilla en lanières et faites-les dorer dans un peu d’huile à feu MOYEN 3–4 min.",
+        "Pendant ce temps, cuisez les nouilles dans 500 ml d’eau 3 min et ajoutez la moitié de l’assaisonnement.",
+        "Versez dans un bol, posez les lanières dessus et mangez."
+      ],
+      "tip": "Ajoutez les lanières au fur et à mesure pour qu’elles restent croustillantes.",
+      "cleanup": "1 casserole, 1 poêle",
+      "time": "7 minutes",
+      "sourceName": "Ramen with Tortilla Crunch"
     }
   ],
   "ADHdityNewIngredients": [

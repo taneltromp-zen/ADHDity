@@ -11305,6 +11305,380 @@
       "tip": "A squeeze of lemon or a drop of soy sauce works great here.",
       "cleanup": "1 pot",
       "time": "5 min"
+    },
+    {
+      "name": "Cinnamon Crunch Wrap",
+      "vibe": "Soft outside, sweet and crunchy inside.",
+      "ingredients": [
+        "tortillas",
+        "bread"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Tear 1 slice of bread into small pieces.",
+        "Fry them in 1 spoon of butter on MEDIUM for 3 min, then stir in 1 spoon of sugar and a pinch of cinnamon.",
+        "Spoon onto 1 warm tortilla, roll it up and eat."
+      ],
+      "tip": "Stale bread gets the crunchiest. Let the filling cool for 1 min, because hot sugar burns.",
+      "cleanup": "1 pan",
+      "time": "6 min"
+    },
+    {
+      "name": "Crispy Rice Burrito",
+      "vibe": "Hot, filling, eaten with one hand.",
+      "ingredients": [
+        "tortillas",
+        "rice"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Microwave ½ mug of cooked rice with a splash of water for 1–2 min until steaming hot.",
+        "Put it on 1 tortilla with a handful of cheese and a little soy sauce, then roll it up.",
+        "Cook seam side down on MEDIUM 1–2 min per side until golden."
+      ],
+      "tip": "A ready rice pouch is easiest. Put leftover rice in the fridge within 1 hour and use it within 1 day.",
+      "cleanup": "1 pan, 1 bowl",
+      "time": "7 min"
+    },
+    {
+      "name": "Pasta Quesadilla",
+      "vibe": "Mac and cheese you can hold.",
+      "ingredients": [
+        "tortillas",
+        "pasta"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Boil a small handful of pasta as the packet says, then drain well.",
+        "Mix it with a handful of cheese and a pinch of salt, spread on half of 1 tortilla and fold.",
+        "Cook on MEDIUM 2 min per side until golden and melted."
+      ],
+      "tip": "Small shapes stay inside best. Cooked pasta from the fridge works too: heat it until steaming hot first.",
+      "cleanup": "1 pot, 1 pan",
+      "time": "15 min"
+    },
+    {
+      "name": "Cinnamon Tortilla Cereal",
+      "vibe": "Homemade crunchy cereal in 6 minutes.",
+      "ingredients": [
+        "tortillas",
+        "milk"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Tear 1 tortilla into small pieces.",
+        "Fry in 1 spoon of butter on MEDIUM for 3–4 min until crisp, then toss with 1 spoon of sugar and a pinch of cinnamon.",
+        "Cool for 1 min in a bowl, pour cold milk over and eat."
+      ],
+      "tip": "Eat it right away: the pieces go soft fast. Flour tortillas work best here.",
+      "cleanup": "1 pan, 1 bowl",
+      "time": "6 min"
+    },
+    {
+      "name": "Warm Tortilla Chips & Yogurt Dip",
+      "vibe": "Hot crunch, cold creamy dip.",
+      "ingredients": [
+        "tortillas",
+        "yogurt"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Tear 1 tortilla into chip-size pieces.",
+        "Cook with a little oil on MEDIUM 2 min per side until crisp.",
+        "Stir a pinch of salt and pepper into 3 big spoons of plain yogurt, then dip and eat."
+      ],
+      "tip": "The chips get crunchier as they cool for a minute.",
+      "cleanup": "1 pan, 1 bowl",
+      "time": "6 min"
+    },
+    {
+      "name": "Crispy Potato Tacos",
+      "vibe": "Crunchy shell, fluffy middle. Cheap and very filling.",
+      "ingredients": [
+        "tortillas",
+        "potatoes"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Prick 1 potato with a fork and microwave 5–7 min until soft all the way through.",
+        "Mash it in a bowl with butter and salt, spread on half of 2 tortillas and fold.",
+        "Cook in a little oil on MEDIUM 2 min per side until crisp."
+      ],
+      "tip": "Leave the skin on, no peeling needed. Let the potato stand for 1 min, because the steam is hot.",
+      "cleanup": "1 pan, 1 bowl",
+      "time": "13 min"
+    },
+    {
+      "name": "Golden Onion Quesadilla",
+      "vibe": "Sweet soft onion, melted cheese.",
+      "ingredients": [
+        "tortillas",
+        "onion"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Slice 1 small onion and cook in butter on MEDIUM for 6–7 min until soft and golden.",
+        "Put it with a handful of cheese on half of 1 tortilla and fold.",
+        "Cook in the same pan 2 min per side until the cheese melts."
+      ],
+      "tip": "A pinch of salt at the start softens the onion faster.",
+      "cleanup": "1 pan",
+      "time": "12 min"
+    },
+    {
+      "name": "Garlic Butter Tortilla",
+      "vibe": "Garlic bread, but faster.",
+      "ingredients": [
+        "tortillas",
+        "garlic"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Melt 1 spoon of butter in a pan on LOW with 1 grated garlic clove, 1 min.",
+        "Lay 1 tortilla in the butter and cook on MEDIUM 1–2 min per side until golden.",
+        "Add salt, tear into pieces and eat."
+      ],
+      "tip": "Keep the heat low for the garlic: burnt garlic tastes bitter. Garlic powder works too.",
+      "cleanup": "1 pan",
+      "time": "5 min"
+    },
+    {
+      "name": "Bacon Crunch Wrap",
+      "vibe": "Salty, crispy, done in 8 minutes.",
+      "ingredients": [
+        "tortillas",
+        "bacon"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Fry 3 strips of bacon on MEDIUM 5–6 min, turning, until cooked through and crisp.",
+        "Lift the bacon out and warm 1 tortilla in the same pan, 20 sec per side.",
+        "Add the bacon and a little mayo, roll up and eat."
+      ],
+      "tip": "Start the bacon in a cold pan. It crisps more evenly.",
+      "cleanup": "1 pan",
+      "time": "8 min"
+    },
+    {
+      "name": "Tortilla Pizza",
+      "vibe": "Pizza taste, one pan, no dough.",
+      "ingredients": [
+        "tortillas",
+        "tomatoes"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Crisp 1 tortilla in a dry pan on MEDIUM for 1 min, then flip it.",
+        "Spread 3 spoons of canned tomatoes on top, add salt and a handful of cheese.",
+        "Cover and cook on LOW 3–4 min until the cheese melts."
+      ],
+      "tip": "Drain the tomatoes a little first, so the base stays crisp.",
+      "cleanup": "1 pan",
+      "time": "7 min"
+    },
+    {
+      "name": "Noodle Toast Sandwich",
+      "vibe": "Carbs on carbs. No regrets.",
+      "ingredients": [
+        "noodles",
+        "bread"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Cook ½ pack of noodles 3 min, then drain well.",
+        "Stir in a little butter and a pinch of the flavour packet.",
+        "Pile between 2 slices of toasted bread, press down and eat."
+      ],
+      "tip": "Fried noodles in a bun is a real Japanese snack called yakisoba pan.",
+      "cleanup": "1 pot",
+      "time": "6 min"
+    },
+    {
+      "name": "Noodle Fried Rice",
+      "vibe": "Fried rice with bonus noodles.",
+      "ingredients": [
+        "noodles",
+        "rice"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Crush ½ pack of noodles in the bag, cook 3 min and drain.",
+        "Fry 1 mug of cooked rice in a little oil on MEDIUM-HIGH for 3–4 min until steaming hot.",
+        "Add the noodles and half the flavour packet, stir 1 min and eat."
+      ],
+      "tip": "Put leftover rice in the fridge within 1 hour, use it within 1 day and reheat it only once.",
+      "cleanup": "1 pot, 1 pan",
+      "time": "10 min"
+    },
+    {
+      "name": "Double Noodle Soup",
+      "vibe": "Two textures, one pot, big comfort.",
+      "ingredients": [
+        "noodles",
+        "pasta"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Boil 3 cups (700 ml) of water and add a small handful of pasta.",
+        "When the pasta has 3 min left on its packet time, add ½ pack of noodles.",
+        "Stir in half the flavour packet and eat it as soup, no draining."
+      ],
+      "tip": "Set one timer for the pasta and a second for the noodles, so you can walk away.",
+      "cleanup": "1 pot",
+      "time": "15 min"
+    },
+    {
+      "name": "Creamy Milk Ramen",
+      "vibe": "Regular ramen, but silky.",
+      "ingredients": [
+        "noodles",
+        "milk"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Boil 1¼ cups (300 ml) of water and cook the noodles 3 min. Do not drain.",
+        "Pour in 150 ml of milk and half the flavour packet.",
+        "Warm on LOW 1 min until steaming, without boiling, and eat."
+      ],
+      "tip": "Boiling can make the milk split. If it does, it is still fine to eat.",
+      "cleanup": "1 pot",
+      "time": "6 min"
+    },
+    {
+      "name": "Creamy Yogurt Noodles",
+      "vibe": "Tangy, creamy, no sauce to cook.",
+      "ingredients": [
+        "noodles",
+        "yogurt"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Cook the noodles 3 min, then drain and take the pot off the heat.",
+        "Wait 1 min, then stir in 3 big spoons of plain yogurt and half the flavour packet.",
+        "Add pepper and eat right away."
+      ],
+      "tip": "Keep the pot off the heat, or the yogurt turns grainy. Thick yogurt works best.",
+      "cleanup": "1 pot",
+      "time": "5 min"
+    },
+    {
+      "name": "Potato Ramen",
+      "vibe": "Thick, cozy soup that fills you up.",
+      "ingredients": [
+        "noodles",
+        "potatoes"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Cut 1 small potato into thin slices and boil in 2½ cups (600 ml) of water 7–8 min until soft.",
+        "Add the noodles and cook 3 more min.",
+        "Stir in half the flavour packet and eat."
+      ],
+      "tip": "Thin slices cook much faster than chunks. No need to peel, just wash.",
+      "cleanup": "1 pot",
+      "time": "15 min"
+    },
+    {
+      "name": "Golden Onion Noodles",
+      "vibe": "Sweet, buttery, smells amazing.",
+      "ingredients": [
+        "noodles",
+        "onion"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Slice 1 small onion and cook in butter on MEDIUM for 6–7 min until golden.",
+        "Meanwhile cook the noodles 3 min and drain.",
+        "Toss the noodles into the onion with half the flavour packet, 1 min, and eat."
+      ],
+      "tip": "If the onion sticks, add a spoon of water and keep stirring.",
+      "cleanup": "1 pot, 1 pan",
+      "time": "12 min"
+    },
+    {
+      "name": "Garlic Butter Ramen",
+      "vibe": "Garlic bread flavour in noodle form.",
+      "ingredients": [
+        "noodles",
+        "garlic"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Cook the noodles 3 min, then drain.",
+        "In the same pot, melt 1 spoon of butter on LOW with 2 grated garlic cloves, 1 min.",
+        "Toss the noodles in with a pinch of the flavour packet and eat."
+      ],
+      "tip": "Garlic powder or garlic from a jar saves the grating.",
+      "cleanup": "1 pot",
+      "time": "6 min"
+    },
+    {
+      "name": "Bean Noodle Soup",
+      "vibe": "Ramen that keeps you full.",
+      "ingredients": [
+        "noodles",
+        "beans"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Boil 2 cups (500 ml) of water with ½ can of drained beans.",
+        "Add the noodles and cook 3 min until the beans are hot too.",
+        "Stir in half the flavour packet and eat."
+      ],
+      "tip": "Mash a few beans against the side of the pot for a thicker soup.",
+      "cleanup": "1 pot",
+      "time": "6 min"
+    },
+    {
+      "name": "Tomato Ramen",
+      "vibe": "Tomato soup and ramen in one bowl.",
+      "ingredients": [
+        "noodles",
+        "tomatoes"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Bring ½ can of tomatoes and 1½ cups (350 ml) of water to a boil.",
+        "Add the noodles and cook 3–4 min, stirring once.",
+        "Stir in half the flavour packet and eat."
+      ],
+      "tip": "A handful of cheese on top turns this into pizza soup.",
+      "cleanup": "1 pot",
+      "time": "8 min"
+    },
+    {
+      "name": "Crispy Noodle Burrito",
+      "vibe": "Saucy noodles in a crunchy wrap.",
+      "ingredients": [
+        "tortillas",
+        "noodles"
+      ],
+      "mode": "Low Energy",
+      "steps": [
+        "Cook ½ pack of noodles 3 min, drain well and stir in a pinch of the flavour packet.",
+        "Put them on 1 tortilla with a handful of cheese and roll up tight.",
+        "Cook seam side down on MEDIUM 1–2 min per side until golden."
+      ],
+      "tip": "Drain the noodles really well. Wet noodles make a soggy wrap.",
+      "cleanup": "1 pot, 1 pan",
+      "time": "8 min"
+    },
+    {
+      "name": "Ramen with Tortilla Crunch",
+      "vibe": "Hot soup, crunchy top.",
+      "ingredients": [
+        "noodles",
+        "tortillas"
+      ],
+      "mode": "Full Shutdown",
+      "steps": [
+        "Tear 1 tortilla into strips and crisp in a little oil on MEDIUM, 3–4 min.",
+        "Meanwhile cook the noodles in 2 cups (500 ml) of water for 3 min and stir in half the flavour packet.",
+        "Pour into a bowl, drop the strips on top and eat."
+      ],
+      "tip": "Add the strips a few at a time so they stay crunchy.",
+      "cleanup": "1 pot, 1 pan",
+      "time": "7 min"
     }
   ],
   "ADHdityNewIngredients": [
