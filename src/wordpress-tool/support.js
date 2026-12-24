@@ -65,7 +65,7 @@ export function matchesSupport(meal, p) {
   );
   if (p.effort === "quick" && (!time || Number(time[2] || time[1]) > 10))
     return false;
-  if (p.effort === "noheat" && !NO_HEAT_MEALS.has(meal.name)) return false;
+  if (p.effort === "noheat" && !NO_HEAT_MEALS.has(meal.sourceName || meal.name)) return false;
   return !p.lessWashing || cleanupCount(meal.cleanup) <= 1;
 }
 export function familiarNames() {

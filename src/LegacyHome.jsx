@@ -174,30 +174,8 @@ export default function LegacyHome({ locale: localeProp }) {
     let cancelled = false;
     let booting = null;
 
-    // Prevent clicks until handlers exist (avoids lost first tap).
+    // Early taps are queued by early-taps.js, so buttons stay enabled.
     grid?.setAttribute("aria-busy", "true");
-    grid?.querySelectorAll(".ing-btn").forEach((btn) => {
-      btn.disabled = true;
-    });
-
-    const applyPendingAction = () => {
-      const pending = window.__ADHDITY_PENDING_ACTION__;
-      if (!pending) return;
-      delete window.__ADHDITY_PENDING_ACTION__;
-      if (pending.type === "ingredient" && pending.id) {
-        document
-          .querySelector(`#ingredientGrid .ing-btn[data-id="${pending.id}"]`)
-          ?.click();
-        return;
-      }
-      if (pending.type === "nothing") {
-        document.getElementById("nothingBtn")?.click();
-        return;
-      }
-      if (pending.type === "cook") {
-        document.getElementById("cookBtn")?.click();
-      }
-    };
 
     const boot = () => {
       if (cancelled) return booting;
@@ -206,7 +184,7 @@ export default function LegacyHome({ locale: localeProp }) {
         .then(async ({ initializeOriginalTool }) => {
           if (cancelled) return;
           await initializeOriginalTool();
-          if (!cancelled) applyPendingAction();
+          if (!cancelled) window.__ADHDITY_EARLY_TAPS__?.replay();
         })
         .catch(() => {
           if (cancelled) return;

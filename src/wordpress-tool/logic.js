@@ -630,6 +630,22 @@ export function initIngredientTool() {
     return parts.slice(0, 2).join(" ").replace(/\s+/g, " ").trim();
   }
 
+  function showPortions(meal) {
+    const mealNeeds = resultArea.querySelector(".card-tags");
+    if (!mealNeeds || !meal.portions || !window.ADHdityRenderPortions) return;
+    const host = document.createElement("div");
+    host.className = "adh-por-host";
+    mealNeeds.replaceWith(host);
+    window.ADHdityRenderPortions(meal, host);
+  }
+
+  // A quick user can open a recipe before the amounts have loaded.
+  window.addEventListener("adhdity-portions-ready", () => {
+    const name = resultArea.querySelector(".meal-name")?.textContent;
+    const meal = name && meals().find((m) => m.name === name);
+    if (meal) showPortions(meal);
+  });
+
   function renderMeal() {
     if (!results.length) {
       resultArea.innerHTML = `
@@ -647,7 +663,9 @@ export function initIngredientTool() {
       return;
     }
 
-    const meal = results[resultIdx].meal;
+    // Amounts are added to the catalog after it loads: use the latest copy.
+    const found = results[resultIdx].meal;
+    const meal = meals().find((m) => m.name === found.name) || found;
 
     let tags = "";
     meal.ingredients.forEach(function (id) {
@@ -744,13 +762,7 @@ export function initIngredientTool() {
       }
     `;
 
-    const mealNeeds = resultArea.querySelector(".card-tags");
-    if (mealNeeds && meal.portions && window.ADHdityRenderPortions) {
-      const host = document.createElement("div");
-      host.className = "adh-por-host";
-      mealNeeds.replaceWith(host);
-      window.ADHdityRenderPortions(meal, host);
-    }
+    showPortions(meal);
     resultArea.dataset.rewardFired = "0";
 
     const ab = root.querySelector("#anotherBtn");

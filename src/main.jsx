@@ -14,6 +14,7 @@ import "./ui/mascots-extra.css";
 import "./ui/home-v4.css";
 import "./ui/site-v4.css";
 import "./recipe-filters.js";
+import { startEarlyTaps } from "./early-taps.js";
 import "./styles.css";
 import "./legacy.css";
 import "./legacy-bridge.css";
@@ -53,37 +54,10 @@ if (maybeRedirectToPreferredLocale()) {
     document.body.classList.add("elementor-kit-6");
 
     let started = false;
-    const rememberPending = (event) => {
-      const target = event?.target;
-      if (!target || typeof target.closest !== "function") return;
-      // Only capture activate gestures (not Tab focus moves).
-      if (
-        event.type === "keydown" &&
-        event.key !== "Enter" &&
-        event.key !== " "
-      ) {
-        return;
-      }
-      const ing = target.closest(".ing-btn[data-id]");
-      if (ing?.dataset?.id) {
-        window.__ADHDITY_PENDING_ACTION__ = {
-          type: "ingredient",
-          id: ing.dataset.id,
-        };
-        return;
-      }
-      if (target.closest("#nothingBtn")) {
-        window.__ADHDITY_PENDING_ACTION__ = { type: "nothing" };
-        return;
-      }
-      if (target.closest("#cookBtn")) {
-        window.__ADHDITY_PENDING_ACTION__ = { type: "cook" };
-      }
-    };
-    const startHome = (event) => {
+    startEarlyTaps();
+    const startHome = () => {
       if (started) return;
       started = true;
-      rememberPending(event);
       document.removeEventListener("pointerdown", startHome, true);
       document.removeEventListener("keydown", startHome, true);
       void import("./home-client.jsx");

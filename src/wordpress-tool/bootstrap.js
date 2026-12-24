@@ -111,11 +111,7 @@ function revealIngredientGrid() {
   if (aria && aria !== "home.ingredientsAria") {
     grid.setAttribute("aria-label", aria);
   }
-  // Keep buttons disabled until meal catalogs finish loading.
   grid.setAttribute("aria-busy", "true");
-  grid.querySelectorAll(".ing-btn").forEach((btn) => {
-    btn.disabled = true;
-  });
 }
 
 function unlockIngredientGrid() {
@@ -199,6 +195,7 @@ export async function initializeOriginalTool() {
         window.__ADHDITY_RECIPE_DETAILS__ = recipeDetails;
         rememberRecipeDetails(recipeDetails);
         await initPortions();
+        window.dispatchEvent(new Event("adhdity-portions-ready"));
       });
       if (locale === DEFAULT_LOCALE) {
         void loadOriginalContent(mealData, {

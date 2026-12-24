@@ -64,12 +64,12 @@ export function preferDinner() {
 
   var realMeals = {};
   M.forEach(function (m) {
-    if (isPair(m) && !SNACKS[m.name])
+    if (isPair(m) && !SNACKS[m.sourceName || m.name])
       realMeals[key(m)] = (realMeals[key(m)] || 0) + 1;
   });
 
   for (var i = M.length - 1; i >= 0; i--) {
     var m = M[i];
-    if (isPair(m) && SNACKS[m.name] && realMeals[key(m)]) M.splice(i, 1);
+    if (isPair(m) && SNACKS[m.sourceName || m.name] && realMeals[key(m)]) M.splice(i, 1);
   }
 }
