@@ -84,8 +84,7 @@
     "loadFailed": "Der Mahlzeiten-Finder konnte nicht geladen werden.",
     "tryAgain": "Erneut versuchen",
     "loadingIngredientsAria": "Zutatenauswahl wird geladen",
-    "ingredientsAria": "Zutatenauswahl",
-    "birdAria": "Den Vogel aufscheuchen"
+    "ingredientsAria": "Zutatenauswahl"
   },
   "ingredients": {
     "eggs": "Eier",

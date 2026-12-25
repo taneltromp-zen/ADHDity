@@ -84,8 +84,7 @@
     "loadFailed": "Le sélecteur de repas n’a pas pu se charger.",
     "tryAgain": "Réessayer",
     "loadingIngredientsAria": "Chargement des choix d’ingrédients",
-    "ingredientsAria": "Choix d’ingrédients",
-    "birdAria": "Effrayer l’oiseau"
+    "ingredientsAria": "Choix d’ingrédients"
   },
   "ingredients": {
     "eggs": "Oeufs",

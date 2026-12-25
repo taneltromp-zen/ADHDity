@@ -84,8 +84,7 @@
     "loadFailed": "The meal finder couldn’t load.",
     "tryAgain": "Try again",
     "loadingIngredientsAria": "Loading ingredient choices",
-    "ingredientsAria": "Ingredient choices",
-    "birdAria": "Scare the bird"
+    "ingredientsAria": "Ingredient choices"
   },
   "ingredients": {
     "eggs": "Eggs",

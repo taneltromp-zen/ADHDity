@@ -84,8 +84,7 @@
     "loadFailed": "El buscador de comidas no pudo cargarse.",
     "tryAgain": "Intentar de nuevo",
     "loadingIngredientsAria": "Cargando opciones de ingredientes",
-    "ingredientsAria": "Opciones de ingredientes",
-    "birdAria": "Espantar al pájaro"
+    "ingredientsAria": "Opciones de ingredientes"
   },
   "ingredients": {
     "eggs": "Huevos",
