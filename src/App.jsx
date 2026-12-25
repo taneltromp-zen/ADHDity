@@ -203,6 +203,7 @@ function Content({ page, locale }) {
 function CookMode({ steps, step, setStep, title }) {
   const { t } = useTranslation();
   const close = useRef(null),
+    forward = useRef(null),
     previous = useRef(null);
   useEffect(() => {
     previous.current = document.activeElement;
@@ -253,18 +254,28 @@ function CookMode({ steps, step, setStep, title }) {
           {t("cook.exit")}
         </button>
         <h2 id="cook-title">{title.split("|")[0]}</h2>
-        <p aria-live="polite">
-          {complete
-            ? t("cook.allDone")
-            : t("cook.stepOf", { current: step + 1, total: steps.length })}
-        </p>
-        {!complete && (
-          <p className="cook-instruction">{steps[step]}</p>
-        )}
-        <button disabled={step === 0} onClick={() => setStep((s) => s - 1)}>
+        <div aria-live="polite" aria-atomic="true">
+          <p>
+            {complete
+              ? t("cook.allDone")
+              : t("cook.stepOf", { current: step + 1, total: steps.length })}
+          </p>
+          {!complete && (
+            <p className="cook-instruction">{steps[step]}</p>
+          )}
+        </div>
+        <button
+          disabled={step === 0}
+          onClick={() => {
+            // Back is disabled on the first step, which would drop focus.
+            if (step === 1) forward.current?.focus();
+            setStep((s) => s - 1);
+          }}
+        >
           {t("cook.back")}
         </button>
         <button
+          ref={forward}
           className="primary"
           onClick={() => (complete ? setStep(null) : setStep((s) => s + 1))}
         >

@@ -95,14 +95,24 @@ export function LanguageSwitcher() {
   };
 
   return (
-    <div className="lang-switch" ref={ref}>
+    <div
+      className="lang-switch"
+      ref={ref}
+      onBlur={(event) => {
+        // Tabbing out closes the menu so it can't cover the focused element.
+        if (
+          event.relatedTarget &&
+          !event.currentTarget.contains(event.relatedTarget)
+        )
+          setOpen(false);
+      }}
+    >
       <button
         type="button"
         className="lang-switch__toggle"
         aria-expanded={open}
-        aria-haspopup="listbox"
-        aria-controls="lang-switcher-menu"
-        aria-label={`${t("language.label", { defaultValue: "Language" })}: ${FULL[current] || current}`}
+        aria-controls={open ? "lang-switcher-menu" : undefined}
+        aria-label={`${t("language.label", { defaultValue: "Language" })}: ${LABELS[current] || "EN"} (${FULL[current] || current})`}
         onClick={() => {
           setOpen((wasOpen) => {
             const next = !wasOpen;
@@ -132,13 +142,14 @@ export function LanguageSwitcher() {
         <ul
           className="lang-switch__menu"
           id="lang-switcher-menu"
-          role="listbox"
-          aria-labelledby="lang-switcher"
+          aria-label={t("language.label", { defaultValue: "Language" })}
         >
           {SUPPORTED_LOCALES.map((locale) => (
-            <li key={locale} role="option" aria-selected={locale === current}>
+            <li key={locale}>
               <button
                 type="button"
+                lang={locale}
+                aria-current={locale === current ? "true" : undefined}
                 className={
                   "lang-switch__item" +
                   (locale === current ? " lang-switch__item--active" : "")

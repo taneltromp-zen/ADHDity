@@ -30,7 +30,13 @@ export async function activatePremium(code) {
     body: JSON.stringify({ code }),
   });
   const data = await r.json();
-  if (!r.ok) throw Error(data.error || t("premium.errors.activationFailed"));
+  if (!r.ok) {
+    // The server answers in English, so show our own translated text.
+    const key =
+      { 400: "codeMissing", 401: "codeWrong", 503: "unavailable" }[r.status] ||
+      "activationFailed";
+    throw Error(t(`premium.errors.${key}`));
+  }
   active = data.premium === true;
   notify();
   return active;

@@ -84,7 +84,8 @@
     "loadFailed": "Le sélecteur de repas n’a pas pu se charger.",
     "tryAgain": "Réessayer",
     "loadingIngredientsAria": "Chargement des choix d’ingrédients",
-    "ingredientsAria": "Choix d’ingrédients"
+    "ingredientsAria": "Choix d’ingrédients",
+    "birdAria": "Effrayer l’oiseau"
   },
   "ingredients": {
     "eggs": "Oeufs",
@@ -499,7 +500,10 @@
     "manageNote": "Résiliable à tout moment sur Gumroad. Tes repas enregistrés restent sur cet appareil.",
     "errors": {
       "activationFailed": "Activation échouée. Veuillez réessayer.",
-      "signOutFailed": "Impossible de se déconnecter. Réessayez."
+      "signOutFailed": "Impossible de se déconnecter. Réessayez.",
+      "codeMissing": "Saisissez votre code d’accès Premium et réessayez.",
+      "codeWrong": "Ce code d’accès est incorrect. Utilisez le code fourni avec votre achat Gumroad.",
+      "unavailable": "L’activation Premium est momentanément indisponible. Réessayez plus tard."
     },
     "foundingNote": "Prix fondateur : 5 $/mois seulement pour les 1 000 premiers membres. Rejoins maintenant et garde ce prix tant que tu restes abonné."
   },
@@ -589,7 +593,11 @@
     "tiredSave": "☆ Enregistrer dans repas sûrs",
     "starInSafe": "★ Dans mes repas sûrs",
     "starSave": "☆ Enregistrer dans mes repas sûrs",
-    "basicsPantry": "Huile, beurre, sel"
+    "basicsPantry": "Huile, beurre, sel",
+    "searchFound_one": "{{count}} repas trouvé. Il est affiché sous le champ de recherche.",
+    "searchFound_other": "{{count}} repas trouvés. Ils sont affichés sous le champ de recherche.",
+    "searchFound_many": "{{count}} repas trouvés. Ils sont affichés sous le champ de recherche.",
+    "planReady": "Votre semaine est planifiée."
   },
   "days": {
     "mon": "Lun",

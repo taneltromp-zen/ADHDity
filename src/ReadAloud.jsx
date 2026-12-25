@@ -287,7 +287,9 @@ export default function ReadAloud({
           </div>,
           document.body,
         )}
-      {error && <p role="status">{error}</p>}
+      <p role="status" className={error ? undefined : "ar-sr-only"}>
+        {error}
+      </p>
     </>
   );
   return alignWithTitle

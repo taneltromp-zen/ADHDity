@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { ANALYTICS_CHOICE, analyticsAllowed } from "./analytics.js";
 
@@ -6,6 +6,15 @@ export default function PrivacyChoices() {
   const { t } = useTranslation();
   const [status, setStatus] = useState("");
   const [clearing, setClearing] = useState(false);
+  const promptButton = useRef(null);
+  const confirmText = useRef(null);
+  const wasClearing = useRef(false);
+  useEffect(() => {
+    // Each view replaces the button that was pressed, so move focus with it.
+    if (clearing) confirmText.current?.focus();
+    else if (wasClearing.current) promptButton.current?.focus();
+    wasClearing.current = clearing;
+  }, [clearing]);
   useEffect(() => {
     try {
       setStatus(
@@ -56,12 +65,16 @@ export default function PrivacyChoices() {
       </div>
       <p role="status">{status}</p>
       {!clearing ? (
-        <button type="button" onClick={() => setClearing(true)}>
+        <button
+          ref={promptButton}
+          type="button"
+          onClick={() => setClearing(true)}
+        >
           {t("privacy.clearPrompt")}
         </button>
       ) : (
         <div>
-          <p>
+          <p ref={confirmText} tabIndex={-1}>
             <strong>{t("privacy.clearConfirmTitle")}</strong>{" "}
             {t("privacy.clearConfirmBody")}
           </p>

@@ -84,7 +84,8 @@
     "loadFailed": "The meal finder couldn’t load.",
     "tryAgain": "Try again",
     "loadingIngredientsAria": "Loading ingredient choices",
-    "ingredientsAria": "Ingredient choices"
+    "ingredientsAria": "Ingredient choices",
+    "birdAria": "Scare the bird"
   },
   "ingredients": {
     "eggs": "Eggs",
@@ -471,7 +472,10 @@
     "manageNote": "Cancel anytime in Gumroad. Your saved meals stay on this device.",
     "errors": {
       "activationFailed": "Activation failed. Please try again.",
-      "signOutFailed": "Could not sign out. Try again."
+      "signOutFailed": "Could not sign out. Try again.",
+      "codeMissing": "Enter your Premium access code and try again.",
+      "codeWrong": "That access code is not correct. Use the code in your Gumroad purchase content.",
+      "unavailable": "Premium activation is temporarily unavailable. Please try again later."
     },
     "foundingNote": "Founding price: $5/month is only for the first 1,000 members. Join now and keep it while you stay subscribed."
   },
@@ -561,7 +565,10 @@
     "tiredSave": "☆ Save to safe foods",
     "starInSafe": "★ In my safe foods",
     "starSave": "☆ Save to my safe foods",
-    "basicsPantry": "Oil, butter, salt"
+    "basicsPantry": "Oil, butter, salt",
+    "searchFound_one": "{{count}} meal found. Listed below the search box.",
+    "searchFound_other": "{{count}} meals found. Listed below the search box.",
+    "planReady": "Your week is planned."
   },
   "days": {
     "mon": "Mon",

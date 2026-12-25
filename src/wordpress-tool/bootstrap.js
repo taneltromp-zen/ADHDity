@@ -26,10 +26,11 @@ function initMascotBird() {
   bird.dataset.birdInit = "1";
   bird.setAttribute("role", "button");
   bird.setAttribute("tabindex", "0");
-  bird.setAttribute("aria-label", "Scare the bird");
+  bird.setAttribute("aria-label", i18n.t("home.birdAria"));
 
   let restTimer = 0;
   let startledTimer = 0;
+  let perched = false;
 
   // Only the in-app Reduce movement toggle (default Off) stops the bird.
   const motionReduced = () =>
@@ -50,7 +51,7 @@ function initMascotBird() {
   };
 
   const startFlights = () => {
-    if (motionReduced()) {
+    if (motionReduced() || perched) {
       stopFlights();
       return;
     }
@@ -87,6 +88,7 @@ function initMascotBird() {
 
   const startle = () => {
     if (motionReduced()) return;
+    perched = false;
     startFlights();
     bird.classList.add("is-startled");
     window.clearTimeout(startledTimer);
@@ -96,6 +98,17 @@ function initMascotBird() {
     }, 12000);
   };
   bird.addEventListener("pointerdown", startle);
+  // Keyboard focus must stay visible, so the bird sits still while focused.
+  bird.addEventListener("focus", () => {
+    if (!bird.matches(":focus-visible")) return;
+    perched = true;
+    stopFlights();
+  });
+  bird.addEventListener("blur", () => {
+    if (!perched) return;
+    perched = false;
+    syncMotionPref();
+  });
   bird.addEventListener("keydown", (event) => {
     if (event.key === "Enter" || event.key === " ") {
       event.preventDefault();

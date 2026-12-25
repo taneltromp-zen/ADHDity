@@ -380,7 +380,11 @@ export function initPlanner() {
       "<ol>" +
       m.steps
         .map(function (st) {
-          return "<li>" + esc(st) + "</li>";
+          return (
+            '<li><button class="adp-step" type="button" aria-pressed="false">' +
+            esc(st) +
+            "</button></li>"
+          );
         })
         .join("") +
       "</ol>" +
@@ -398,8 +402,10 @@ export function initPlanner() {
 
   function bindStepTicks(container) {
     container.querySelectorAll(".adp-detail li").forEach(function (li) {
-      li.addEventListener("click", function () {
-        li.classList.toggle("is-done");
+      var step = li.querySelector(".adp-step");
+      step.addEventListener("click", function () {
+        var done = li.classList.toggle("is-done");
+        step.setAttribute("aria-pressed", String(done));
       });
     });
   }
@@ -440,6 +446,61 @@ export function initPlanner() {
 
   root.parentNode.insertBefore(shell, root.nextSibling);
 
+  // Status regions must exist before their text changes, or screen readers
+  // may not announce it (WCAG 4.1.3).
+  var plannerStatus = document.createElement("p");
+  plannerStatus.id = "adpStatus";
+  plannerStatus.className = "ar-sr-only";
+  plannerStatus.setAttribute("role", "status");
+  plannerStatus.setAttribute("aria-live", "polite");
+  shell.appendChild(plannerStatus);
+  var toastHost = document.createElement("div");
+  toastHost.id = "adpToasts";
+  toastHost.setAttribute("role", "status");
+  toastHost.setAttribute("aria-live", "polite");
+  document.body.appendChild(toastHost);
+
+  var sayTimer = 0;
+  function say(message, delay) {
+    clearTimeout(sayTimer);
+    plannerStatus.textContent = "";
+    if (!message) return;
+    sayTimer = setTimeout(function () {
+      plannerStatus.textContent = message;
+    }, delay || 60);
+  }
+
+  // Rendering replaces buttons. Put focus back on the same control, or on
+  // its closest remaining neighbour (WCAG 2.4.3).
+  var FOCUS_ATTRS = ["data-open", "data-remove", "data-cook", "data-swap", "data-pantry", "data-got", "data-goto", "data-unlock"];
+  function keepFocus(render) {
+    var el = document.activeElement;
+    var panel = el && el.closest ? el.closest("#adhdityPlanner .adp-panel") : null;
+    if (!panel) return render();
+    var attr = FOCUS_ATTRS.filter(function (a) {
+      return el.hasAttribute(a);
+    })[0];
+    var value = attr && el.getAttribute(attr);
+    var id = el.id;
+    var list = attr
+      ? Array.prototype.slice.call(panel.querySelectorAll("[" + attr + "]"))
+      : [];
+    var index = list.indexOf(el);
+    var result = render();
+    if (el.isConnected) return result;
+    var next = id ? document.getElementById(id) : null;
+    if (!next && attr) {
+      list = Array.prototype.slice.call(panel.querySelectorAll("[" + attr + "]"));
+      next =
+        list.filter(function (b) {
+          return b.getAttribute(attr) === value;
+        })[0] || list[Math.min(index, list.length - 1)];
+    }
+    if (!next || next.disabled) next = panel.querySelector("#adpSearch, button, a[href], input");
+    if (next) next.focus({ preventScroll: true });
+    return result;
+  }
+
   var panels = {};
   Array.prototype.forEach.call(
     shell.querySelectorAll(".adp-panel"),
@@ -468,13 +529,14 @@ export function initPlanner() {
   });
 
   function toast(msg) {
+    toastHost.replaceChildren();
     var el = document.createElement("div");
     el.className = "adp-toast";
     el.textContent = msg;
-    document.body.appendChild(el);
+    toastHost.appendChild(el);
     setTimeout(function () {
       if (el.parentNode) el.parentNode.removeChild(el);
-    }, 1800);
+    }, 5000);
   }
 
   // -----------------------------
@@ -584,14 +646,15 @@ export function initPlanner() {
 
     p.querySelectorAll("[data-remove]").forEach(function (b) {
       b.addEventListener("click", function () {
-        toggleSaved(b.getAttribute("data-remove"));
+        if (toggleSaved(b.getAttribute("data-remove")) !== false)
+          toast(tr("planner.toastRemoved"));
       });
     });
     p.querySelectorAll("[data-open]").forEach(function (b) {
       b.addEventListener("click", function () {
         var name = b.getAttribute("data-open");
         openSafe = openSafe === name ? "" : name;
-        renderSafe();
+        keepFocus(renderSafe);
       });
     });
     bindStepTicks(p);
@@ -601,6 +664,15 @@ export function initPlanner() {
     input.addEventListener("input", function () {
       searchQuery = input.value;
       renderSearchResults();
+      var found = panels.safe.querySelectorAll("[data-add]").length;
+      say(
+        !searchQuery.trim()
+          ? ""
+          : found
+            ? tr("planner.searchFound", { count: found })
+            : tr("planner.noSearchMatch"),
+        500,
+      );
     });
     renderSearchResults();
   }
@@ -693,6 +765,7 @@ export function initPlanner() {
     state.checked = [];
     saveState();
     renderAll();
+    say(DAYS[i] + ": " + state.plan[i]);
   }
 
   function renderPlan() {
@@ -778,6 +851,7 @@ export function initPlanner() {
     p.querySelector("#adpMakePlan").addEventListener("click", function () {
       makePlan();
       renderAll();
+      if (state.plan.length) say(tr("planner.planReady"));
     });
     var go = p.querySelector("[data-goto]");
     if (go)
@@ -794,7 +868,7 @@ export function initPlanner() {
       b.addEventListener("click", function () {
         var i = parseInt(b.getAttribute("data-cook"), 10);
         openCook = openCook === i ? -1 : i;
-        renderPlan();
+        keepFocus(renderPlan);
       });
     });
     bindStepTicks(p);
@@ -1092,9 +1166,22 @@ export function initPlanner() {
       tiredResults = findTired();
       tiredIdx = 0;
       renderTiredPick();
+      sayTired();
     });
 
     if (tiredResults.length) renderTiredPick();
+  }
+
+  function sayTired() {
+    say(
+      tiredResults.length
+        ? tr("tool.mealFound", {
+            name: tiredResults[tiredIdx].name,
+            current: tiredIdx + 1,
+            total: tiredResults.length,
+          })
+        : tr("planner.tiredNothing"),
+    );
   }
 
   function renderTiredPick() {
@@ -1150,11 +1237,14 @@ export function initPlanner() {
     if (next)
       next.addEventListener("click", function () {
         tiredIdx = (tiredIdx + 1) % tiredResults.length;
-        renderTiredPick();
+        keepFocus(renderTiredPick);
+        sayTired();
       });
 
     out.querySelector("#adpTiredSave").addEventListener("click", function () {
-      toggleSaved(m.name);
+      var was = isSaved(m.name);
+      if (toggleSaved(m.name) !== false)
+        toast(was ? tr("planner.toastRemoved") : tr("planner.toastSaved"));
     });
   }
 
@@ -1211,10 +1301,12 @@ export function initPlanner() {
 
   function renderAll() {
     renderTabs();
-    renderSafe();
-    renderPlan();
-    renderGrocery();
-    renderTired();
+    keepFocus(function () {
+      renderSafe();
+      renderPlan();
+      renderGrocery();
+      renderTired();
+    });
   }
 
   window.addEventListener("adhdity-premium-change", () => {

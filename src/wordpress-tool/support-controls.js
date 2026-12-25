@@ -90,7 +90,13 @@ export function initSupportControls() {
     change({ lessMotion: e.target.checked });
   const reset = () =>
     change({ effort: "any", lessWashing: false, familiar: false });
-  options.querySelector("#supportReset").onclick = reset;
+  options.querySelector("#supportReset").onclick = () => {
+    reset();
+    // The button hides itself, so keep focus in the same group.
+    options
+      .querySelector('[data-effort="any"]')
+      .focus({ preventScroll: true });
+  };
   root.addEventListener("adhdity-reset-filters", reset);
   window.addEventListener("storage", sync);
   window.addEventListener("adhdity-support-change", sync);
@@ -184,8 +190,10 @@ export function initSupportControls() {
     const seconds = parseTimerInput(input.value);
     if (seconds === null) {
       status.textContent = t("timer.invalidTime");
+      input.setAttribute("aria-invalid", "true");
       return;
     }
+    input.removeAttribute("aria-invalid");
     clearInterval(interval);
     remaining = seconds * 1000;
     input.value = formatTimer(seconds);

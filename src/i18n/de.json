@@ -84,7 +84,8 @@
     "loadFailed": "Der Mahlzeiten-Finder konnte nicht geladen werden.",
     "tryAgain": "Erneut versuchen",
     "loadingIngredientsAria": "Zutatenauswahl wird geladen",
-    "ingredientsAria": "Zutatenauswahl"
+    "ingredientsAria": "Zutatenauswahl",
+    "birdAria": "Den Vogel aufscheuchen"
   },
   "ingredients": {
     "eggs": "Eier",
@@ -499,7 +500,10 @@
     "manageNote": "Jederzeit in Gumroad kündbar. Deine gespeicherten Gerichte bleiben auf diesem Gerät.",
     "errors": {
       "activationFailed": "Aktivierung fehlgeschlagen. Bitte erneut versuchen.",
-      "signOutFailed": "Abmelden fehlgeschlagen. Erneut versuchen."
+      "signOutFailed": "Abmelden fehlgeschlagen. Erneut versuchen.",
+      "codeMissing": "Geben Sie Ihren Premium-Zugangscode ein und versuchen Sie es erneut.",
+      "codeWrong": "Dieser Zugangscode stimmt nicht. Verwenden Sie den Code aus Ihrem Gumroad-Kauf.",
+      "unavailable": "Premium kann gerade nicht aktiviert werden. Bitte versuchen Sie es später erneut."
     },
     "foundingNote": "Gründerpreis: 5 $/Monat gilt nur für die ersten 1.000 Mitglieder. Jetzt beitreten und den Preis behalten, solange du dabei bleibst."
   },
@@ -589,7 +593,10 @@
     "tiredSave": "☆ Zu sicheren Mahlzeiten speichern",
     "starInSafe": "★ In meinen sicheren Mahlzeiten",
     "starSave": "☆ In meine sicheren Mahlzeiten speichern",
-    "basicsPantry": "Öl, Butter, Salz"
+    "basicsPantry": "Öl, Butter, Salz",
+    "searchFound_one": "{{count}} Mahlzeit gefunden. Sie steht unter dem Suchfeld.",
+    "searchFound_other": "{{count}} Mahlzeiten gefunden. Sie stehen unter dem Suchfeld.",
+    "planReady": "Ihre Woche ist geplant."
   },
   "days": {
     "mon": "Mo",

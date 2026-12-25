@@ -84,7 +84,8 @@
     "loadFailed": "El buscador de comidas no pudo cargarse.",
     "tryAgain": "Intentar de nuevo",
     "loadingIngredientsAria": "Cargando opciones de ingredientes",
-    "ingredientsAria": "Opciones de ingredientes"
+    "ingredientsAria": "Opciones de ingredientes",
+    "birdAria": "Espantar al pájaro"
   },
   "ingredients": {
     "eggs": "Huevos",
@@ -499,7 +500,10 @@
     "manageNote": "Cancela cuando quieras en Gumroad. Tus comidas guardadas se quedan en este dispositivo.",
     "errors": {
       "activationFailed": "Activación fallida. Inténtalo de nuevo.",
-      "signOutFailed": "No se pudo cerrar sesión. Inténtalo de nuevo."
+      "signOutFailed": "No se pudo cerrar sesión. Inténtalo de nuevo.",
+      "codeMissing": "Introduce tu código de acceso Premium e inténtalo de nuevo.",
+      "codeWrong": "Ese código de acceso no es correcto. Usa el código de tu compra en Gumroad.",
+      "unavailable": "La activación Premium no está disponible en este momento. Inténtalo más tarde."
     },
     "foundingNote": "Precio fundador: 5 $/mes solo para los primeros 1.000 miembros. Únete ahora y mantenlo mientras sigas suscrito."
   },
@@ -589,7 +593,11 @@
     "tiredSave": "☆ Guardar en comidas seguras",
     "starInSafe": "★ En mis comidas seguras",
     "starSave": "☆ Guardar en mis comidas seguras",
-    "basicsPantry": "Aceite, mantequilla, sal"
+    "basicsPantry": "Aceite, mantequilla, sal",
+    "searchFound_one": "{{count}} comida encontrada. Aparece debajo del buscador.",
+    "searchFound_other": "{{count}} comidas encontradas. Aparecen debajo del buscador.",
+    "searchFound_many": "{{count}} comidas encontradas. Aparecen debajo del buscador.",
+    "planReady": "Tu semana está planificada."
   },
   "days": {
     "mon": "Lun",

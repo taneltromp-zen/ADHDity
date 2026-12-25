@@ -3,7 +3,7 @@ import AxeBuilder from "@axe-core/playwright";
 
 async function axeScan(page, label) {
   const results = await new AxeBuilder({ page })
-    .withTags(["wcag22aa", "wcag2aa", "wcag21aa"])
+    .withTags(["wcag2a", "wcag21a", "wcag2aa", "wcag21aa", "wcag22aa"])
     .exclude(".adhdity-seo-hidden")
     .analyze();
   const violations = results.violations.map((v) => ({
@@ -174,4 +174,17 @@ test.describe("Meal generator WCAG 2.2 AA", () => {
     await expect(page.locator("#resultArea")).toBeVisible({ timeout: 30_000 });
     await axeScan(page, "keyboard-meal-result");
   });
+
+  for (const path of [
+    "/25-easy-adhd-meals/",
+    "/25-easy-adhd-meals/egg-toast-melt/",
+    "/de/method/",
+    "/fr/accessibility/",
+    "/membership-join/",
+  ])
+    test(`page stays AA: ${path}`, async ({ page }) => {
+      await page.goto(path);
+      await page.locator("h1").first().waitFor();
+      await axeScan(page, path);
+    });
 });

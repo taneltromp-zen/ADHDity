@@ -20,6 +20,13 @@ const EXTRA_ROUTES = [
   { path: "/404.html", title: "Page not found | ADHDity", blocked: true },
 ];
 
+// These routes have no translated page record, so title them from the UI text.
+const EXTRA_TITLE_KEYS = {
+  "/rotation/": "nav.myRotation",
+  "/sitemap/": "footer.sitemap",
+  "/404.html": "errors.notFoundTitle",
+};
+
 function readJson(filePath, fallback = null) {
   if (!fs.existsSync(filePath)) return fallback;
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
@@ -48,7 +55,7 @@ const server = await createServer({
 
 try {
   const { default: App } = await server.ssrLoadModule("/src/App.jsx");
-  const { ensureI18n, localePath } = await server.ssrLoadModule("/src/i18n/index.js");
+  const { default: i18n, ensureI18n, localePath } = await server.ssrLoadModule("/src/i18n/index.js");
   const distTemplate = fs
     .readFileSync("dist/index.html", "utf8")
     .replace(/<meta name="description"[^>]*>/g, "");
@@ -88,6 +95,8 @@ try {
         locale,
       );
       const appPath = localePath(locale, p.path);
+      const titleKey = EXTRA_TITLE_KEYS[p.path];
+      if (titleKey) p.title = `${i18n.t(titleKey)} | ADHDity`;
       let html = template
         .replace(/<title>.*?<\/title>/, `<title>${escape(p.title)}</title>`)
         .replace(

@@ -84,7 +84,7 @@ const informationPages = [
     `
 <p class="info-eyebrow">Using ADHDity</p><h1>Accessibility</h1>
 <p class="info-lead">ADHDity is built to work with keyboard, screen readers, browser zoom and reduced motion. This page explains the built-in features and how to ask for help.</p>
-<p class="info-date">Updated December 7, 2026 · Contact: ${email}</p>
+<p class="info-date">Updated December 25, 2026 · Contact: ${email}</p>
 <nav class="info-jumps" aria-label="Accessibility sections"><a href="#features">Features</a><a href="#standards">Standards</a><a href="#feedback">Feedback</a></nav>
 <h2 id="features">Accessibility features</h2>
 <ul>

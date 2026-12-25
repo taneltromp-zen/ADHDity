@@ -1,6 +1,6 @@
 /* Home v4 — "ink sticker" style taken from the mascots: navy outline, flat warm fills. */
 .modern-ui .original-home {
-  --ink: #23263b; --tomato: #d9473b; --tomato-d: #b5382e; --sun: #ffe3b8; --sweater: #ef7d2d;
+  --ink: #23263b; --tomato: #cd4035; --tomato-d: #b5382e; --sun: #ffe3b8; --sweater: #ef7d2d;
   --teal: #2bb59a; --paper: #fffdf9;
 }
 /* Hero: words left, big cat + bird right */
@@ -89,7 +89,7 @@
 
 /* Menus always above the mascots */
 .modern-ui .app-header { position: relative; z-index: 100 !important; }
-.modern-ui .lang-switch, .modern-ui .lang-switch [role="listbox"], .modern-ui .app-mobile-menu { z-index: 60; }
+.modern-ui .lang-switch, .modern-ui .lang-switch__menu, .modern-ui .app-mobile-menu { z-index: 60; }
 .modern-ui .original-home .home-mascot { position: relative; z-index: 1 !important; }
 .modern-ui .original-home .nothing-btn {
   display: flex !important; align-items: center !important; gap: 14px !important;

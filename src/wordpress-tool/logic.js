@@ -258,7 +258,7 @@ export function initIngredientTool() {
   // -----------------------------
   // BUTTON EVENTS
   // -----------------------------
-  clearBtn.addEventListener("click", function () {
+  clearBtn.addEventListener("click", function (event) {
     clearTimeout(ctaScrollTimer);
     selected = {};
     selectedOrder = [];
@@ -278,6 +278,10 @@ export function initIngredientTool() {
     results = [];
     syncUI();
     announce(t("tool.selectionCleared"));
+    // The button hides itself: continue at the first food (detail 0 = keyboard).
+    grid
+      .querySelector(".ing-btn")
+      ?.focus({ preventScroll: event.detail !== 0 });
   });
 
   nothingBtn.addEventListener("click", async function () {
@@ -389,7 +393,9 @@ export function initIngredientTool() {
       return;
     const toast = document.createElement("div");
     toast.className = "adhdity-reward-toast";
-    toast.setAttribute("role", "status");
+    // Spoken through #mealStatus: a region added with its text is often missed.
+    toast.setAttribute("aria-hidden", "true");
+    announce(t("tool.rewardDone"));
     toast.textContent = t("tool.rewardDone");
 
     toast.style.position = "fixed";
@@ -704,7 +710,7 @@ export function initIngredientTool() {
       : "";
 
     const prefsNote = prefsRelaxed
-      ? `<p class="prefs-relaxed" role="status">${esc(t("tool.prefsRelaxed"))} <button type="button" class="reset-support adhdity-linkbtn">${esc(t("tool.resetFilters"))}</button></p>`
+      ? `<p class="prefs-relaxed">${esc(t("tool.prefsRelaxed"))} <button type="button" class="reset-support adhdity-linkbtn">${esc(t("tool.resetFilters"))}</button></p>`
       : "";
 
     resultArea.innerHTML = `
@@ -782,12 +788,15 @@ export function initIngredientTool() {
     }
 
     initResultSteps();
+    const foundMessage = t("tool.mealFound", {
+      name: meal.name,
+      current: resultIdx + 1,
+      total: results.length,
+    });
     announce(
-      t("tool.mealFound", {
-        name: meal.name,
-        current: resultIdx + 1,
-        total: results.length,
-      }),
+      prefsRelaxed
+        ? `${t("tool.prefsRelaxed")} ${foundMessage}`
+        : foundMessage,
     );
     focusResult();
   }
@@ -899,6 +908,7 @@ export function initIngredientTool() {
         completed = 0;
         resultArea.dataset.rewardFired = "0";
         updateUI();
+        steps[0].focus({ preventScroll: true });
       });
     }
 
