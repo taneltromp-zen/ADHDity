@@ -1,4 +1,4 @@
-import { INGREDIENTS, ingredientButtonHTML } from "./initial-layout.js";
+import { INGREDIENTS, ingredientButtonHTML, softHyphens } from "./initial-layout.js";
 import {
   getSupportPreferences,
   matchesSupport,
@@ -111,13 +111,13 @@ export function initIngredientTool() {
       const label = i18n.exists("ingredients." + ing.id)
         ? t("ingredients." + ing.id)
         : ing.name;
-      btn.innerHTML = ingredientButtonHTML(ing, label);
+      btn.innerHTML = ingredientButtonHTML(ing, softHyphens(label));
       grid.appendChild(btn);
     } else {
       const labelEl = btn.querySelector(".label");
       if (labelEl) {
         labelEl.textContent = i18n.exists("ingredients." + ing.id)
-          ? t("ingredients." + ing.id)
+          ? softHyphens(t("ingredients." + ing.id))
           : ing.name;
       }
     }

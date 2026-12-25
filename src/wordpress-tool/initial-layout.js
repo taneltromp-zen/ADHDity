@@ -30,6 +30,30 @@ export const INGREDIENTS = [
   { id: "tortillas", name: "Tortillas", emoji: "🫓" },
   { id: "noodles", name: "Instant Noodles", emoji: "🍜" },
 ];
+// Long words that do not fit narrow buttons. "|" marks where they may break;
+// the browser shows a hyphen there only when the word does not fit.
+const LONG_WORDS = [
+  "Tiefkühl|gemüse",
+  "Erdnuss|butter",
+  "Instant|nudeln",
+  "Hack|fleisch",
+  "Knob|lauch",
+  "Kar|toffeln",
+  "Hähn|chen",
+  "zusammen|stellen",
+  "conge|ladas",
+  "Mante|quilla",
+  "instan|táneos",
+  "Cual|quier",
+  "instan|tanées",
+];
+export function softHyphens(text) {
+  return LONG_WORDS.reduce(
+    (out, word) =>
+      out.replace(word.replace("|", ""), word.replace("|", "\u00AD")),
+    String(text),
+  );
+}
 export function ingredientButtonHTML(ing, label = ing.name) {
   // Prefer a tiny local SVG when the native emoji is misleading (yogurt / peanut butter).
   const mark = ing.icon

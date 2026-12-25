@@ -6,6 +6,7 @@ import template from "./wordpress-tool/home.html?raw";
 import {
   initialHomeMarkup,
   INGREDIENTS,
+  softHyphens,
 } from "./wordpress-tool/initial-layout.js";
 import { HreflangTags } from "./i18n/HreflangTags.jsx";
 import {
@@ -44,7 +45,7 @@ function localizeHomeMarkup(templateRaw, t, locale) {
   let html = initialHomeMarkup(templateRaw);
 
   for (const ing of INGREDIENTS) {
-    html = replacePhrase(html, ing.name, t(`ingredients.${ing.id}`));
+    html = replacePhrase(html, ing.name, softHyphens(t(`ingredients.${ing.id}`)));
   }
 
   const phrases = [
@@ -105,12 +106,12 @@ function localizeHomeMarkup(templateRaw, t, locale) {
     ["How Meal Rescue works", t("home.readingMethodStrong")],
     ['aria-label="Cooking preferences"', `aria-label="${t("preferences.cookingAria")}"`],
     ['aria-label="Cooking effort"', `aria-label="${t("preferences.cookingEffortAria")}"`],
-    ["<strong>Any recipe</strong>", `<strong>${t("preferences.anyRecipe")}</strong>`],
+    ["<strong>Any recipe</strong>", `<strong>${softHyphens(t("preferences.anyRecipe"))}</strong>`],
     ["<span>No time limit</span>", `<span>${t("preferences.anyRecipeHint")}</span>`],
     ["<strong>10 min max</strong>", `<strong>${t("preferences.quick")}</strong>`],
     ["<span>A quick meal</span>", `<span>${t("preferences.quickHint")}</span>`],
     ["<strong>No heat</strong>", `<strong>${t("preferences.noHeat")}</strong>`],
-    ["<span>Just assemble</span>", `<span>${t("preferences.noHeatHint")}</span>`],
+    ["<span>Just assemble</span>", `<span>${softHyphens(t("preferences.noHeatHint"))}</span>`],
     [
       "<strong>Fewer dishes</strong>",
       `<strong>${t("preferences.fewerDishes")}</strong>`,

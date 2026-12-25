@@ -96,3 +96,9 @@
   padding: 14px 18px !important; text-align: left; width: 100%;
 }
 .modern-ui .original-home .nothing-btn .nothing-emoji { flex: none; margin: 0 !important; font-size: 22px; line-height: 1; }
+
+/* Long German, Spanish and French words stay inside their buttons */
+.modern-ui .original-home .ing-btn .label { max-width: 100%; text-align: center; }
+.modern-ui .original-home .ing-btn .label,
+.modern-ui .original-home .effort-choices button :is(strong, span) { hyphens: manual; overflow-wrap: break-word; }
+.modern-ui .original-home .effort-choices button :is(strong, span) { max-width: 100%; }

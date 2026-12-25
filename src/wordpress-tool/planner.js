@@ -128,7 +128,9 @@ export function initPlanner() {
       var labelEl = b.querySelector(".label");
       var img = b.querySelector(".emoji img, img");
       var emojiEl = b.querySelector(".emoji");
-      var name = labelEl ? labelEl.textContent.trim() : prettyName(id);
+      var name = labelEl
+        ? labelEl.textContent.replace(/\u00AD/g, "").trim()
+        : prettyName(id);
       var alt = img ? img.getAttribute("alt") || "" : "";
       var txt = emojiEl ? emojiEl.textContent.trim() : "";
       out.push({
