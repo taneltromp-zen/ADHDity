@@ -102,3 +102,8 @@
 .modern-ui .original-home .ing-btn .label,
 .modern-ui .original-home .effort-choices button :is(strong, span) { hyphens: manual; overflow-wrap: break-word; }
 .modern-ui .original-home .effort-choices button :is(strong, span) { max-width: 100%; }
+
+/* Space between "Another idea" and the edges of the card */
+.modern-ui .original-home .result-area .another-btn {
+  width: calc(100% - 32px); margin-inline: auto !important; margin-bottom: 24px !important;
+}
