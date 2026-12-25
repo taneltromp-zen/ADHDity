@@ -11657,7 +11657,8 @@
       ],
       "tip": "Couvrez-la d’un essuie-tout humide pour qu’elle reste souple.",
       "cleanup": "1 assiette",
-      "time": "2 minutes"
+      "time": "2 minutes",
+      "sourceName": "Warm Tortilla Roll"
     },
     {
       "name": "Nouilles instantanées en 5 minutes",
@@ -11673,7 +11674,8 @@
       ],
       "tip": "Mettez la moitié du sachet si c’est trop salé.",
       "cleanup": "1 casserole",
-      "time": "5 minutes"
+      "time": "5 minutes",
+      "sourceName": "5-Minute Instant Noodles"
     },
     {
       "name": "Quesadilla au fromage",
@@ -11690,7 +11692,8 @@
       ],
       "tip": "Pas de poêle ? 40 s au micro-ondes. Moins croustillant, tout aussi bon.",
       "cleanup": "1 poêle",
-      "time": "4 minutes"
+      "time": "4 minutes",
+      "sourceName": "Cheese Quesadilla"
     },
     {
       "name": "Quesadilla haricots et fromage",
@@ -11707,7 +11710,8 @@
       ],
       "tip": "Les haricots restants se gardent 3 jours au frigo dans une boîte fermée.",
       "cleanup": "1 poêle",
-      "time": "6 minutes"
+      "time": "6 minutes",
+      "sourceName": "Bean & Cheese Quesadilla"
     },
     {
       "name": "Wrap au poulet",
@@ -11724,7 +11728,8 @@
       ],
       "tip": "Réchauffez le poulet cuit jusqu’à ce qu’il soit fumant à cœur.",
       "cleanup": "1 assiette",
-      "time": "4 minutes"
+      "time": "4 minutes",
+      "sourceName": "Chicken Wrap"
     },
     {
       "name": "Burrito petit-déjeuner aux œufs",
@@ -11741,7 +11746,8 @@
       ],
       "tip": "Ajoutez du fromage sur les œufs chauds si vous en avez.",
       "cleanup": "1 poêle",
-      "time": "5 minutes"
+      "time": "5 minutes",
+      "sourceName": "Egg Breakfast Burrito"
     },
     {
       "name": "Wrap au thon",
@@ -11758,7 +11764,8 @@
       ],
       "tip": "Une cuillère de yaourt dans le thon le rend crémeux.",
       "cleanup": "1 bol",
-      "time": "3 minutes"
+      "time": "3 minutes",
+      "sourceName": "Tuna Wrap"
     },
     {
       "name": "Roulé au beurre de cacahuète",
@@ -11775,7 +11782,8 @@
       ],
       "tip": "Ajoutez des rondelles de banane si vous en avez.",
       "cleanup": "1 assiette",
-      "time": "2 minutes"
+      "time": "2 minutes",
+      "sourceName": "Peanut Butter Roll-Up"
     },
     {
       "name": "Tacos rapides au bœuf",
@@ -11792,7 +11800,8 @@
       ],
       "tip": "Cuisez le bœuf haché jusqu’à ce qu’il ne soit plus rosé et que le jus soit clair.",
       "cleanup": "1 poêle",
-      "time": "12 minutes"
+      "time": "12 minutes",
+      "sourceName": "Quick Beef Tacos"
     },
     {
       "name": "Quesadilla aux légumes",
@@ -11809,7 +11818,8 @@
       ],
       "tip": "Séchez les légumes pour que la tortilla reste croustillante.",
       "cleanup": "1 poêle",
-      "time": "6 minutes"
+      "time": "6 minutes",
+      "sourceName": "Veggie Quesadilla"
     },
     {
       "name": "Ramen à l’œuf",
@@ -11826,7 +11836,8 @@
       ],
       "tip": "Cuisez l’œuf jusqu’à ce que le blanc et le jaune soient fermes.",
       "cleanup": "1 casserole",
-      "time": "6 minutes"
+      "time": "6 minutes",
+      "sourceName": "Egg Ramen"
     },
     {
       "name": "Bol de nouilles aux légumes",
@@ -11843,7 +11854,8 @@
       ],
       "tip": "N’importe quel mélange surgelé convient : petits pois, maïs, brocoli.",
       "cleanup": "1 casserole",
-      "time": "6 minutes"
+      "time": "6 minutes",
+      "sourceName": "Veggie Noodle Bowl"
     },
     {
       "name": "Soupe ramen au poulet",
@@ -11860,7 +11872,8 @@
       ],
       "tip": "Réchauffez le poulet cuit jusqu’à ce qu’il soit fumant à cœur.",
       "cleanup": "1 casserole",
-      "time": "6 minutes"
+      "time": "6 minutes",
+      "sourceName": "Chicken Ramen Soup"
     },
     {
       "name": "Ramen au beurre de cacahuète",
@@ -11877,7 +11890,8 @@
       ],
       "tip": "Ajoutez un peu d’ail ou de piment si vous en avez.",
       "cleanup": "1 casserole",
-      "time": "6 minutes"
+      "time": "6 minutes",
+      "sourceName": "Peanut Ramen"
     },
     {
       "name": "Nouilles crémeuses au fromage",
@@ -11894,7 +11908,8 @@
       ],
       "tip": "Mettez peu d’assaisonnement : le fromage est déjà salé.",
       "cleanup": "1 casserole",
-      "time": "6 minutes"
+      "time": "6 minutes",
+      "sourceName": "Creamy Cheese Noodles"
     },
     {
       "name": "Nouilles sautées au bœuf",
@@ -11911,7 +11926,8 @@
       ],
       "tip": "Cuisez le bœuf haché jusqu’à ce qu’il ne soit plus rosé et que le jus soit clair.",
       "cleanup": "1 poêle",
-      "time": "12 minutes"
+      "time": "12 minutes",
+      "sourceName": "Beef Noodle Stir-Fry"
     },
     {
       "name": "Carbonara de ramen",
@@ -11928,7 +11944,8 @@
       ],
       "tip": "Cuisez l’œuf jusqu’à ce qu’il soit bien pris, sans partie coulante.",
       "cleanup": "1 poêle",
-      "time": "8 minutes"
+      "time": "8 minutes",
+      "sourceName": "Ramen Carbonara"
     },
     {
       "name": "Nouilles au thon",
@@ -11945,7 +11962,8 @@
       ],
       "tip": "Un filet de citron ou une goutte de sauce soja, c’est parfait.",
       "cleanup": "1 casserole",
-      "time": "5 minutes"
+      "time": "5 minutes",
+      "sourceName": "Tuna Noodles"
     },
     {
       "name": "Wrap croustillant à la cannelle",

@@ -11657,7 +11657,8 @@
       ],
       "tip": "Tápala con papel de cocina húmedo para que siga blanda.",
       "cleanup": "1 plato",
-      "time": "2 minutos"
+      "time": "2 minutos",
+      "sourceName": "Warm Tortilla Roll"
     },
     {
       "name": "Fideos instantáneos en 5 minutos",
@@ -11673,7 +11674,8 @@
       ],
       "tip": "Usa medio sobre si queda demasiado salado.",
       "cleanup": "1 olla",
-      "time": "5 minutos"
+      "time": "5 minutos",
+      "sourceName": "5-Minute Instant Noodles"
     },
     {
       "name": "Quesadilla de queso",
@@ -11690,7 +11692,8 @@
       ],
       "tip": "¿Sin sartén? 40 s en el microondas. Queda blanda, no crujiente, pero igual de rica.",
       "cleanup": "1 sartén",
-      "time": "4 minutos"
+      "time": "4 minutos",
+      "sourceName": "Cheese Quesadilla"
     },
     {
       "name": "Quesadilla de alubias y queso",
@@ -11707,7 +11710,8 @@
       ],
       "tip": "Las alubias sobrantes duran 3 días en la nevera en un recipiente cerrado.",
       "cleanup": "1 sartén",
-      "time": "6 minutos"
+      "time": "6 minutos",
+      "sourceName": "Bean & Cheese Quesadilla"
     },
     {
       "name": "Wrap de pollo",
@@ -11724,7 +11728,8 @@
       ],
       "tip": "Recalienta el pollo cocido hasta que humee por completo.",
       "cleanup": "1 plato",
-      "time": "4 minutos"
+      "time": "4 minutos",
+      "sourceName": "Chicken Wrap"
     },
     {
       "name": "Burrito de desayuno con huevo",
@@ -11741,7 +11746,8 @@
       ],
       "tip": "Si tienes queso, échalo sobre los huevos calientes.",
       "cleanup": "1 sartén",
-      "time": "5 minutos"
+      "time": "5 minutos",
+      "sourceName": "Egg Breakfast Burrito"
     },
     {
       "name": "Wrap de atún",
@@ -11758,7 +11764,8 @@
       ],
       "tip": "Una cucharada de yogur en el atún lo deja cremoso.",
       "cleanup": "1 bol",
-      "time": "3 minutos"
+      "time": "3 minutos",
+      "sourceName": "Tuna Wrap"
     },
     {
       "name": "Rollito de crema de cacahuete",
@@ -11775,7 +11782,8 @@
       ],
       "tip": "Si tienes plátano, añade rodajas dentro.",
       "cleanup": "1 plato",
-      "time": "2 minutos"
+      "time": "2 minutos",
+      "sourceName": "Peanut Butter Roll-Up"
     },
     {
       "name": "Tacos rápidos de carne",
@@ -11792,7 +11800,8 @@
       ],
       "tip": "Cocina la carne picada hasta que no quede nada rosa y el jugo salga claro.",
       "cleanup": "1 sartén",
-      "time": "12 minutos"
+      "time": "12 minutos",
+      "sourceName": "Quick Beef Tacos"
     },
     {
       "name": "Quesadilla de verduras",
@@ -11809,7 +11818,8 @@
       ],
       "tip": "Seca las verduras para que la tortilla quede crujiente.",
       "cleanup": "1 sartén",
-      "time": "6 minutos"
+      "time": "6 minutos",
+      "sourceName": "Veggie Quesadilla"
     },
     {
       "name": "Ramen con huevo",
@@ -11826,7 +11836,8 @@
       ],
       "tip": "Cocina el huevo hasta que la clara y la yema estén firmes.",
       "cleanup": "1 olla",
-      "time": "6 minutos"
+      "time": "6 minutos",
+      "sourceName": "Egg Ramen"
     },
     {
       "name": "Bol de fideos con verduras",
@@ -11843,7 +11854,8 @@
       ],
       "tip": "Vale cualquier mezcla congelada: guisantes, maíz, brócoli.",
       "cleanup": "1 olla",
-      "time": "6 minutos"
+      "time": "6 minutos",
+      "sourceName": "Veggie Noodle Bowl"
     },
     {
       "name": "Sopa ramen de pollo",
@@ -11860,7 +11872,8 @@
       ],
       "tip": "Recalienta el pollo cocido hasta que humee por completo.",
       "cleanup": "1 olla",
-      "time": "6 minutos"
+      "time": "6 minutos",
+      "sourceName": "Chicken Ramen Soup"
     },
     {
       "name": "Ramen con cacahuete",
@@ -11877,7 +11890,8 @@
       ],
       "tip": "Añade un poco de ajo o chile si tienes.",
       "cleanup": "1 olla",
-      "time": "6 minutos"
+      "time": "6 minutos",
+      "sourceName": "Peanut Ramen"
     },
     {
       "name": "Fideos cremosos con queso",
@@ -11894,7 +11908,8 @@
       ],
       "tip": "Usa poco sobre: el queso ya es salado.",
       "cleanup": "1 olla",
-      "time": "6 minutos"
+      "time": "6 minutos",
+      "sourceName": "Creamy Cheese Noodles"
     },
     {
       "name": "Fideos salteados con carne",
@@ -11911,7 +11926,8 @@
       ],
       "tip": "Cocina la carne picada hasta que no quede nada rosa y el jugo salga claro.",
       "cleanup": "1 sartén",
-      "time": "12 minutos"
+      "time": "12 minutos",
+      "sourceName": "Beef Noodle Stir-Fry"
     },
     {
       "name": "Carbonara de ramen",
@@ -11928,7 +11944,8 @@
       ],
       "tip": "Cocina el huevo hasta que esté bien cuajado, sin partes líquidas.",
       "cleanup": "1 sartén",
-      "time": "8 minutos"
+      "time": "8 minutos",
+      "sourceName": "Ramen Carbonara"
     },
     {
       "name": "Fideos con atún",
@@ -11945,7 +11962,8 @@
       ],
       "tip": "Un chorrito de limón o una gota de salsa de soja le va genial.",
       "cleanup": "1 olla",
-      "time": "5 minutos"
+      "time": "5 minutos",
+      "sourceName": "Tuna Noodles"
     },
     {
       "name": "Wrap crujiente de canela",

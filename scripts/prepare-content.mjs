@@ -5,6 +5,7 @@ import { METHOD_PAGE } from "./method-page.mjs";
 import informationPages from "../src/information-pages.js";
 import sanitize from "sanitize-html";
 import { load } from "cheerio";
+import { amount } from "../src/wordpress-tool/portion-amounts.js";
 const pages = JSON.parse(fs.readFileSync("source/pages.json"));
 const media = JSON.parse(fs.readFileSync("docs/media-audit.json"));
 const available = new Set(
@@ -328,10 +329,29 @@ const mealCatalogs = [
   ["de", "src/locales/de/data.json", "src/locales/de/meal-parts"],
   ["es", "src/locales/es/data.json", "src/locales/es/meal-parts"],
 ];
-for (const [, src, outDir] of mealCatalogs) {
+const englishMeals = new Map(
+  JSON.parse(fs.readFileSync(mealCatalogs[0][1], "utf8")).ADHdityMeals.map(
+    (meal) => [meal.name, meal],
+  ),
+);
+// Amount rules only understand English, so correct translated recipes here.
+function withEnglishAmounts(meal) {
+  const source = englishMeals.get(meal.sourceName);
+  if (!source) return meal;
+  const solo = source.ingredients.length === 1;
+  const amounts = {};
+  for (const ing of source.ingredients) {
+    const right = amount(ing, source, solo);
+    if (right && String(right) !== String(amount(ing, meal, solo)))
+      amounts[ing] = right;
+  }
+  return Object.keys(amounts).length ? { ...meal, amounts } : meal;
+}
+for (const [locale, src, outDir] of mealCatalogs) {
   if (!fs.existsSync(src)) continue;
   const data = JSON.parse(fs.readFileSync(src, "utf8"));
-  const meals = Array.isArray(data.ADHdityMeals) ? data.ADHdityMeals : [];
+  let meals = Array.isArray(data.ADHdityMeals) ? data.ADHdityMeals : [];
+  if (locale !== "en") meals = meals.map(withEnglishAmounts);
   fs.mkdirSync(outDir, { recursive: true });
   for (const name of fs.readdirSync(outDir)) {
     fs.unlinkSync(path.join(outDir, name));

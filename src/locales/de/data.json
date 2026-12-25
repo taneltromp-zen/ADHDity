@@ -11657,7 +11657,8 @@
       ],
       "tip": "Mit einem feuchten Küchentuch abdecken, dann bleibt sie weich.",
       "cleanup": "1 Teller",
-      "time": "2 Min"
+      "time": "2 Min",
+      "sourceName": "Warm Tortilla Roll"
     },
     {
       "name": "5-Minuten-Instantnudeln",
@@ -11673,7 +11674,8 @@
       ],
       "tip": "Nimm nur das halbe Würzpäckchen, wenn es zu salzig ist.",
       "cleanup": "1 Topf",
-      "time": "5 Min"
+      "time": "5 Min",
+      "sourceName": "5-Minute Instant Noodles"
     },
     {
       "name": "Käse-Quesadilla",
@@ -11690,7 +11692,8 @@
       ],
       "tip": "Keine Pfanne? 40 Sek. Mikrowelle. Dann weich statt knusprig, aber genauso gut.",
       "cleanup": "1 Pfanne",
-      "time": "4 Min"
+      "time": "4 Min",
+      "sourceName": "Cheese Quesadilla"
     },
     {
       "name": "Bohnen-Käse-Quesadilla",
@@ -11707,7 +11710,8 @@
       ],
       "tip": "Übrige Bohnen halten 3 Tage im Kühlschrank in einer geschlossenen Dose.",
       "cleanup": "1 Pfanne",
-      "time": "6 Min"
+      "time": "6 Min",
+      "sourceName": "Bean & Cheese Quesadilla"
     },
     {
       "name": "Hähnchen-Wrap",
@@ -11724,7 +11728,8 @@
       ],
       "tip": "Gekochtes Hähnchen immer durch und durch dampfend heiß erhitzen.",
       "cleanup": "1 Teller",
-      "time": "4 Min"
+      "time": "4 Min",
+      "sourceName": "Chicken Wrap"
     },
     {
       "name": "Frühstücks-Burrito mit Ei",
@@ -11741,7 +11746,8 @@
       ],
       "tip": "Falls vorhanden, Käse auf die heißen Eier geben.",
       "cleanup": "1 Pfanne",
-      "time": "5 Min"
+      "time": "5 Min",
+      "sourceName": "Egg Breakfast Burrito"
     },
     {
       "name": "Thunfisch-Wrap",
@@ -11758,7 +11764,8 @@
       ],
       "tip": "Ein Löffel Joghurt im Thunfisch macht ihn cremig.",
       "cleanup": "1 Schüssel",
-      "time": "3 Min"
+      "time": "3 Min",
+      "sourceName": "Tuna Wrap"
     },
     {
       "name": "Erdnussbutter-Rolle",
@@ -11775,7 +11782,8 @@
       ],
       "tip": "Falls vorhanden, Bananenscheiben mit einrollen.",
       "cleanup": "1 Teller",
-      "time": "2 Min"
+      "time": "2 Min",
+      "sourceName": "Peanut Butter Roll-Up"
     },
     {
       "name": "Schnelle Rindfleisch-Tacos",
@@ -11792,7 +11800,8 @@
       ],
       "tip": "Hackfleisch durchgaren, bis nichts mehr rosa ist und der Saft klar ist.",
       "cleanup": "1 Pfanne",
-      "time": "12 Min"
+      "time": "12 Min",
+      "sourceName": "Quick Beef Tacos"
     },
     {
       "name": "Gemüse-Quesadilla",
@@ -11809,7 +11818,8 @@
       ],
       "tip": "Gemüse trocken tupfen, dann bleibt die Tortilla knusprig.",
       "cleanup": "1 Pfanne",
-      "time": "6 Min"
+      "time": "6 Min",
+      "sourceName": "Veggie Quesadilla"
     },
     {
       "name": "Ramen mit Ei",
@@ -11826,7 +11836,8 @@
       ],
       "tip": "Das Ei kochen, bis Eiweiß und Eigelb fest sind.",
       "cleanup": "1 Topf",
-      "time": "6 Min"
+      "time": "6 Min",
+      "sourceName": "Egg Ramen"
     },
     {
       "name": "Gemüse-Nudel-Schüssel",
@@ -11843,7 +11854,8 @@
       ],
       "tip": "Jede TK-Mischung passt: Erbsen, Mais, Brokkoli.",
       "cleanup": "1 Topf",
-      "time": "6 Min"
+      "time": "6 Min",
+      "sourceName": "Veggie Noodle Bowl"
     },
     {
       "name": "Hühner-Ramen-Suppe",
@@ -11860,7 +11872,8 @@
       ],
       "tip": "Gekochtes Hähnchen immer durch und durch dampfend heiß erhitzen.",
       "cleanup": "1 Topf",
-      "time": "6 Min"
+      "time": "6 Min",
+      "sourceName": "Chicken Ramen Soup"
     },
     {
       "name": "Erdnuss-Ramen",
@@ -11877,7 +11890,8 @@
       ],
       "tip": "Etwas Knoblauch oder Chili dazu, falls vorhanden.",
       "cleanup": "1 Topf",
-      "time": "6 Min"
+      "time": "6 Min",
+      "sourceName": "Peanut Ramen"
     },
     {
       "name": "Cremige Käsenudeln",
@@ -11894,7 +11908,8 @@
       ],
       "tip": "Das meiste Würzpulver weglassen: Käse ist schon salzig.",
       "cleanup": "1 Topf",
-      "time": "6 Min"
+      "time": "6 Min",
+      "sourceName": "Creamy Cheese Noodles"
     },
     {
       "name": "Rindfleisch-Nudel-Pfanne",
@@ -11911,7 +11926,8 @@
       ],
       "tip": "Hackfleisch durchgaren, bis nichts mehr rosa ist und der Saft klar ist.",
       "cleanup": "1 Pfanne",
-      "time": "12 Min"
+      "time": "12 Min",
+      "sourceName": "Beef Noodle Stir-Fry"
     },
     {
       "name": "Ramen-Carbonara",
@@ -11928,7 +11944,8 @@
       ],
       "tip": "Das Ei vollständig stocken lassen, nichts Flüssiges.",
       "cleanup": "1 Pfanne",
-      "time": "8 Min"
+      "time": "8 Min",
+      "sourceName": "Ramen Carbonara"
     },
     {
       "name": "Thunfisch-Nudeln",
@@ -11945,7 +11962,8 @@
       ],
       "tip": "Ein Spritzer Zitrone oder ein Tropfen Sojasoße passt super.",
       "cleanup": "1 Topf",
-      "time": "5 Min"
+      "time": "5 Min",
+      "sourceName": "Tuna Noodles"
     },
     {
       "name": "Zimt-Crunch-Wrap",
