@@ -87,8 +87,10 @@ export default function ReadAloud({
   }, [alignWithTitle, targetRef, resetKey]);
   const [reading, setReading] = useState(false),
     [continuing, setContinuing] = useState(false),
+    [gnomeClosed, setGnomeClosed] = useState(false),
     [error, setError] = useState(""),
     [available, setAvailable] = useState(true);
+  const listenButton = useRef(null);
   const engine = useRef({
     active: false,
     generation: 0,
@@ -197,6 +199,7 @@ export default function ReadAloud({
     e.generation++;
     e.active = true;
     setReading(true);
+    setGnomeClosed(false);
     setContinuing(false);
     e.timer = setTimeout(segment, 120);
   };
@@ -235,6 +238,7 @@ export default function ReadAloud({
     <>
       <div className="reader-controls">
         <button
+          ref={listenButton}
           className={"adhdity-listen-btn " + (reading ? "is-active" : "")}
           type="button"
           aria-label={
@@ -260,17 +264,26 @@ export default function ReadAloud({
       </div>
       {/* In body: a transformed or animated card would trap position: fixed */}
       {reading &&
+        !gnomeClosed &&
         createPortal(
-          <div
-            className="adhdity-gnome-container is-speaking"
-            aria-hidden="true"
-          >
+          <div className="adhdity-gnome-container is-speaking">
             <img
               src="/wp-content/themes/twentytwentyfive/img/gnome.gif"
               className="adhdity-gnome-img"
               alt=""
             />
             <div className="adhdity-gnome-mouth is-talking" />
+            <button
+              type="button"
+              className="adhdity-gnome-close"
+              aria-label={t("listen.closeGnome")}
+              onClick={() => {
+                setGnomeClosed(true);
+                listenButton.current?.focus({ preventScroll: true });
+              }}
+            >
+              <span aria-hidden="true">×</span>
+            </button>
           </div>,
           document.body,
         )}
