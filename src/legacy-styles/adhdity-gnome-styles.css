@@ -11,6 +11,7 @@
   width: 220px;
   height: 220px;
   z-index: 1000;
+  pointer-events: none;
   opacity: 0;
   transform: scale(0.8);
   transition: opacity 0.8s ease, transform 0.8s ease;
