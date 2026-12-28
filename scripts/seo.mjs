@@ -1,4 +1,5 @@
 import { load } from "cheerio";
+import { recipeMinutes } from "../src/recipe-links.js";
 import {
   DEFAULT_LOCALE,
   localePath,
@@ -51,6 +52,12 @@ const titles = {
   "/about/": "About ADHDity | Made for Low-Energy Cooking",
   "/support/": "Support & Contact | ADHDity",
   "/method/": "How ADHDity Chooses Meals | Our Method",
+  "/25-easy-adhd-meals/": "25 Easy ADHD Meals for Low-Energy Days | ADHDity",
+  "/3-ingredient-meals/": "3-Ingredient Meals for Low-Energy ADHD Days | ADHDity",
+  "/5-minute-meals/": "5-Minute Meals for ADHD Brains | ADHDity",
+  "/adhd-breakfast-ideas/": "ADHD Breakfast Ideas for Tired Mornings | ADHDity",
+  "/executive-dysfunction-meals/":
+    "Executive Dysfunction Meals: Low-Effort Ideas | ADHDity",
 };
 
 const PRODUCT_KEYWORDS = [
@@ -60,6 +67,21 @@ const PRODUCT_KEYWORDS = [
   "low-energy meals",
   "executive dysfunction meals",
   "ADHD cooking",
+];
+
+// Breadcrumb and step names in the language of the page.
+const LABELS = {
+  en: { home: "Home", recipes: "Recipes", step: "Step" },
+  fr: { home: "Accueil", recipes: "Recettes", step: "Étape" },
+  de: { home: "Startseite", recipes: "Rezepte", step: "Schritt" },
+  es: { home: "Inicio", recipes: "Recetas", step: "Paso" },
+};
+const GUIDES = [
+  "/25-easy-adhd-meals/",
+  "/3-ingredient-meals/",
+  "/5-minute-meals/",
+  "/adhd-breakfast-ideas/",
+  "/executive-dysfunction-meals/",
 ];
 
 const compact = (s) => s.replace(/\s+/g, " ").trim();
@@ -83,8 +105,10 @@ export function withMetadata(page, locale = DEFAULT_LOCALE) {
   const pageTitle = cleanBrand(page.title);
   const pageDescription = cleanBrand(page.description || "");
   // EN keeps curated SEO titles/descriptions; locales keep translated page copy.
-  const title =
-    locale === DEFAULT_LOCALE
+  const minutes = page.steps?.length ? recipeMinutes(page) : null;
+  const title = minutes
+    ? `${name} ${recipeLabel} (${minutes} Min) | ADHDity`
+    : locale === DEFAULT_LOCALE
       ? titles[page.path] ||
         pageTitle ||
         (page.steps?.length ? `${name} ${recipeLabel} | ADHDity` : name)
@@ -122,7 +146,9 @@ export function withMetadata(page, locale = DEFAULT_LOCALE) {
       : pageDescription || descriptions[page.path] || fallbackDescription;
   return {
     ...page,
-    displayTitle: cleanBrand(page.displayTitle || page.title),
+    displayTitle: page.steps?.length
+      ? `${name} | ADHDity`
+      : cleanBrand(page.displayTitle || page.title),
     title: cleanBrand(title),
     description: limit(cleanBrand(description)),
   };
@@ -148,12 +174,9 @@ export function hreflangLinks(path = "/", { escape } = {}) {
 export function structuredData(page, locale = DEFAULT_LOCALE) {
   if (page.blocked) return null;
   const url = ORIGIN + localePath(locale, page.path),
-    name = page.title
+    labels = LABELS[locale] || LABELS.en,
+    name = (page.steps?.length ? page.displayTitle : page.title)
       .split("|")[0]
-      .replace(/ Recipe$/, "")
-      .replace(/ Recette$/, "")
-      .replace(/ Rezept$/, "")
-      .replace(/ Receta$/, "")
       .trim();
   const graph = [
     {
@@ -223,7 +246,7 @@ export function structuredData(page, locale = DEFAULT_LOCALE) {
       {
         "@type": "ListItem",
         position: 1,
-        name: "Home",
+        name: labels.home,
         item: ORIGIN + localePath(locale, "/"),
       },
     ];
@@ -231,7 +254,7 @@ export function structuredData(page, locale = DEFAULT_LOCALE) {
       items.push({
         "@type": "ListItem",
         position: 2,
-        name: "Easy ADHD Meals",
+        name: labels.recipes,
         item: ORIGIN + localePath(locale, "/25-easy-adhd-meals/"),
       });
     items.push({
@@ -245,6 +268,47 @@ export function structuredData(page, locale = DEFAULT_LOCALE) {
       "@id": url + "#breadcrumbs",
       itemListElement: items,
     });
+  }
+  if (GUIDES.includes(page.path)) {
+    const $ = load(page.html || "");
+    const paths = [
+      ...new Set(
+        $('a[href^="/25-easy-adhd-meals/"]')
+          .map((_, a) => $(a).attr("href"))
+          .get()
+          .filter((href) => href !== "/25-easy-adhd-meals/"),
+      ),
+    ];
+    if (paths.length)
+      graph.push({
+        "@type": "ItemList",
+        "@id": url + "#recipes",
+        numberOfItems: paths.length,
+        itemListElement: paths.map((path, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          url: ORIGIN + localePath(locale, path),
+        })),
+      });
+    // Only the questions a visitor can read on the page.
+    const questions = $("#faq details")
+      .map((_, el) => ({
+        "@type": "Question",
+        name: compact($(el).children("summary").text()),
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: compact($(el).children().not("summary").text()),
+        },
+      }))
+      .get()
+      .filter((q) => q.name && q.acceptedAnswer.text);
+    if (questions.length)
+      graph.push({
+        "@type": "FAQPage",
+        "@id": url + "#faq",
+        inLanguage: locale,
+        mainEntity: questions,
+      });
   }
   if (page.steps?.length && page.ingredients?.length) {
     const recipeId = url + "#recipe";
@@ -264,11 +328,12 @@ export function structuredData(page, locale = DEFAULT_LOCALE) {
       recipeCategory: "Main course",
       recipeCuisine: "Home cooking",
       keywords: "easy ADHD meal, low-energy meal, " + name,
+      ...(recipeMinutes(page) && { totalTime: `PT${recipeMinutes(page)}M` }),
       recipeIngredient: page.ingredients.map((x) => x.single),
       recipeInstructions: page.steps.map((text, i) => ({
         "@type": "HowToStep",
         position: i + 1,
-        name: "Step " + (i + 1),
+        name: `${labels.step} ${i + 1}`,
         url: url + "#step-" + (i + 1),
         text,
       })),

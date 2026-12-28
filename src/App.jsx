@@ -9,6 +9,7 @@ import PrivacyChoices from "./PrivacyChoices.jsx";
 import {
   getInformationPages,
   getPages,
+  hasCatalogs,
   loadInformationPages,
   loadPages,
 } from "./content/locale-content.js";
@@ -23,6 +24,12 @@ import {
 } from "./i18n/index.js";
 import { LoadingPage } from "./LoadingPage.jsx";
 import SiteMap from "./SiteMap.jsx";
+import {
+  RECIPES_PATH,
+  recipeMinutes,
+  recipeName,
+  relatedRecipes,
+} from "./recipe-links.js";
 
 export const canonicalPath = (path) =>
   "/" + path.split("/").filter(Boolean).join("/") + (path === "/" ? "" : "/");
@@ -56,7 +63,34 @@ function Blocked({ game = false, locale }) {
   );
 }
 
-function Content({ page, locale }) {
+// Recipes to read next. The guide lists the ones its own text leaves out.
+function MoreMeals({ page, locale, pages }) {
+  const { t } = useTranslation();
+  const guide = page.path === RECIPES_PATH;
+  if (!guide && !page.steps?.length) return null;
+  const recipes = pages.filter((p) => p.steps?.length && !p.blocked);
+  const meals = guide
+    ? recipes.filter((p) => !String(page.html).includes(`"${p.path}"`))
+    : relatedRecipes(page, recipes);
+  if (!meals.length) return null;
+  return (
+    <section className="page-content more-meals" aria-labelledby="more-meals">
+      <h2 id="more-meals">{t(guide ? "recipe.moreOnGuide" : "recipe.moreLikeThis")}</h2>
+      <ul>
+        {meals.map((meal) => (
+          <li key={meal.path}>
+            <a href={localePath(locale, meal.path)}>
+              {recipeName(meal)}
+              <span>{t("recipe.minutes", { count: recipeMinutes(meal) })}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function Content({ page, locale, pages = [] }) {
   const { t } = useTranslation();
   const ref = useRef(null),
     [step, setStep] = useState(null),
@@ -173,6 +207,7 @@ function Content({ page, locale }) {
         onClick={click}
         dangerouslySetInnerHTML={{ __html: html }}
       />
+      <MoreMeals page={page} locale={locale} pages={pages} />
       {page.steps.length > 0 && (
         <div className="recipe-tools">
           <button className="primary" onClick={save}>
@@ -399,7 +434,7 @@ export default function App({
   const normalized = canonicalPath(strippedPath);
   const home = normalized === "/";
   const [catalogs, setCatalogs] = useState(() => {
-    if (typeof window === "undefined" || locale === DEFAULT_LOCALE) {
+    if (hasCatalogs(locale)) {
       return {
         pages: getPages(locale),
         info: getInformationPages(locale),
@@ -445,7 +480,7 @@ export default function App({
             <PremiumPage page={page} locale={locale} />
           ) : page ? (
             <>
-              <Content page={page} locale={locale} />
+              <Content page={page} locale={locale} pages={catalogs.pages} />
               {["privacy", "storage"].includes(page.slug) && <PrivacyChoices />}
             </>
           ) : (

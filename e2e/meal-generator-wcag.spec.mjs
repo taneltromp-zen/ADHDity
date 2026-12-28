@@ -4,7 +4,6 @@ import AxeBuilder from "@axe-core/playwright";
 async function axeScan(page, label) {
   const results = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag21a", "wcag2aa", "wcag21aa", "wcag22aa"])
-    .exclude(".adhdity-seo-hidden")
     .analyze();
   const violations = results.violations.map((v) => ({
     id: v.id,

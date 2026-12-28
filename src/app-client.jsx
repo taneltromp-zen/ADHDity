@@ -50,8 +50,16 @@ function render(page) {
 }
 
 if (!container.hasChildNodes()) render(<LoadingPage />);
-import("./App.jsx")
-  .then((module) =>
+// Load the translated text first, so the readable prerendered page stays in
+// place instead of being replaced by the loading screen.
+const catalogs = import("./content/locale-content.js").then((content) =>
+  Promise.all([
+    content.loadPages(locale),
+    content.loadInformationPages(locale),
+  ]),
+);
+Promise.all([import("./App.jsx"), catalogs])
+  .then(([module]) =>
     render(React.createElement(module.default, { path: pathname })),
   )
   .catch(() => {

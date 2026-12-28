@@ -1,6 +1,6 @@
 # ADHDity Meal Rescue
 
-> ADHDity is a browser-based meal finder for low-energy cooking and decision fatigue, including ADHD and autistic users. Select one or two of 18 common foods to get one meal idea from 641 recipes.
+> ADHDity is a browser-based meal finder for low-energy cooking and decision fatigue, including ADHD and autistic users. Select one or two of 20 common foods to get one meal idea from 681 recipes.
 
 The public tool includes ingredient amounts, short steps, read-aloud controls, a cooking timer, reduced-motion controls and safe-food saves. Preferences and saves stay on the device. Some planning features require Premium. The app is not medical treatment, and recipe times are estimates.
 
@@ -24,6 +24,10 @@ How an agent should call it: open https://adhdity.com/ (or a locale path such as
 - [Recipe method and help](https://adhdity.com/method/): How steps, preparation and cleanup inform recipe labels; direct answers about low-energy options, familiar foods, timers and saved data.
 - [Support and contact](https://adhdity.com/support/): Public support options.
 
+## Languages
+
+The finder, guides and recipes are also available in [German](https://adhdity.com/de/), [French](https://adhdity.com/fr/) and [Spanish](https://adhdity.com/es/) at the same paths, such as `/de/5-minute-meals/`.
+
 ## Public recipe guides
 
 - [Easy ADHD meals](https://adhdity.com/25-easy-adhd-meals/)
@@ -31,6 +35,7 @@ How an agent should call it: open https://adhdity.com/ (or a locale path such as
 - [Five-minute meal ideas](https://adhdity.com/5-minute-meals/)
 - [ADHD breakfast ideas](https://adhdity.com/adhd-breakfast-ideas/)
 - [Executive dysfunction meal ideas](https://adhdity.com/executive-dysfunction-meals/)
+- Filling dinners in 12–20 minutes: [taco beef rice bowl](https://adhdity.com/25-easy-adhd-meals/taco-beef-rice-bowl/), [one-pot tomato pasta](https://adhdity.com/25-easy-adhd-meals/one-pot-tomato-pasta/), [cheesy chicken rice skillet](https://adhdity.com/25-easy-adhd-meals/cheesy-chicken-rice-skillet/), [veggie egg fried rice](https://adhdity.com/25-easy-adhd-meals/veggie-egg-fried-rice/)
 - [Sitemap](https://adhdity.com/sitemap.xml): Canonical public pages, including individual recipe pages.
 
 Individual recipe pages include visible ingredients and instructions, also represented in Schema.org Recipe data. The recipe pages currently have no food photographs; rich-result eligibility is not claimed. Interactive meal results do not each have a separate permanent page URL.

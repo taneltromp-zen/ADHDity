@@ -49,7 +49,6 @@ function localizeHomeMarkup(templateRaw, t, locale) {
   }
 
   const phrases = [
-    ['aria-label="ADHD meal generator description"', `aria-label="${t("home.seoHiddenAria")}"`],
     [
       "ADHD meal generator for low energy and decision fatigue",
       t("home.seoTitle"),
