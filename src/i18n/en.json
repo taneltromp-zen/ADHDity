@@ -52,7 +52,6 @@
     "aboutSupportAria": "About and support"
   },
   "home": {
-    "seoHiddenAria": "ADHD meal generator description",
     "seoTitle": "ADHD meal generator for low energy and decision fatigue",
     "seoP1": "ADHDity is a simple meal generator that helps people choose easy ADHD-friendly meals based on 1 or 2 common kitchen ingredients. It is designed for low-energy days, executive dysfunction, decision fatigue, and bad brain days when cooking feels hard to start.",
     "seoP2": "Users can choose ingredients they already have at home and get one fast, low-effort meal idea with simple steps and minimal cleanup. There is also an emergency grocery rescue option for days when there is nothing useful in the kitchen.",
@@ -425,7 +424,10 @@
     "safetyNote": "Check ingredient labels for allergens. Refrigerate perishable food within 2 hours; reheat leftovers and cook poultry to 74°C / 165°F.",
     "linkCopied": "Link copied.",
     "copyLinkFallback": "Copy this link: https://adhdity.com{{path}}",
-    "saveFailed": "Your browser could not save this recipe. You can bookmark the page."
+    "saveFailed": "Your browser could not save this recipe. You can bookmark the page.",
+    "moreLikeThis": "More like this",
+    "moreOnGuide": "More easy meals and dinners",
+    "minutes": "{{count}} min"
   },
   "loading": {
     "busyAria": "Loading page",

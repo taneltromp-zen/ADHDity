@@ -52,7 +52,6 @@
     "aboutSupportAria": "À propos et aide"
   },
   "home": {
-    "seoHiddenAria": "Description du générateur de repas TDAH",
     "seoTitle": "Générateur de repas TDAH pour jours à basse énergie et fatigue décisionnelle",
     "seoP1": "ADHDity est un générateur simple qui aide à choisir des repas faciles et adaptés au TDAH avec 1 ou 2 ingrédients courants. Pensé pour les jours à basse énergie, la dysfunction exécutive, la fatigue décisionnelle et les journées où cuisiner est dur à commencer.",
     "seoP2": "Choisissez ce que vous avez chez vous et obtenez une idée rapide, peu exigeante, avec des étapes simples et peu de vaisselle. Il y a aussi une liste courses secours (~10 $) pour les jours où la cuisine est vide.",
@@ -453,7 +452,10 @@
     "safetyNote": "Vérifiez les étiquettes pour les allergènes. Réfrigérez les périssables sous 2 h ; réchauffez les restes et cuisez la volaille à 74°C / 165°F.",
     "linkCopied": "Lien copié.",
     "copyLinkFallback": "Copiez ce lien : https://adhdity.com{{path}}",
-    "saveFailed": "Votre navigateur n’a pas pu enregistrer cette recette. Vous pouvez ajouter la page aux favoris."
+    "saveFailed": "Votre navigateur n’a pas pu enregistrer cette recette. Vous pouvez ajouter la page aux favoris.",
+    "moreLikeThis": "Recettes similaires",
+    "moreOnGuide": "D'autres repas faciles et dîners",
+    "minutes": "{{count}} min"
   },
   "loading": {
     "busyAria": "Chargement de la page",

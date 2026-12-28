@@ -52,7 +52,6 @@
     "aboutSupportAria": "Acerca de y ayuda"
   },
   "home": {
-    "seoHiddenAria": "Descripción del generador de comidas TDAH",
     "seoTitle": "Generador de comidas TDAH para poca energía y fatiga de decidir",
     "seoP1": "ADHDity es un generador sencillo de comidas fáciles y amigas del TDAH con 1 o 2 ingredientes comunes. Para días de poca energía, disfunción ejecutiva, fatiga de decidir y cuando cocinar cuesta arrancar.",
     "seoP2": "Elige lo que tienes en casa y recibe una idea rápida y poco exigente, con pasos simples y poco lío. También hay una lista de rescate de compra (~10 $) para cuando la cocina no ayuda.",
@@ -453,7 +452,10 @@
     "safetyNote": "Revisa etiquetas por alérgenos. Refrigera perecederos en 2 h; recalienta sobras y cocina aves a 74°C / 165°F.",
     "linkCopied": "Enlace copiado.",
     "copyLinkFallback": "Copia este enlace: https://adhdity.com{{path}}",
-    "saveFailed": "Tu navegador no pudo guardar esta receta. Puedes marcar la página."
+    "saveFailed": "Tu navegador no pudo guardar esta receta. Puedes marcar la página.",
+    "moreLikeThis": "Recetas parecidas",
+    "moreOnGuide": "Más comidas fáciles y cenas",
+    "minutes": "{{count}} min"
   },
   "loading": {
     "busyAria": "Cargando página",

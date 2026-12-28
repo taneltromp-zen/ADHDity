@@ -2,7 +2,7 @@
 
 ADHDity is a browser-based meal finder for low-energy cooking and decision fatigue, including ADHD and autistic users.
 
-**Product:** ADHDity Meal Rescue — pick 1–2 common kitchen foods and get one simple meal idea from 641 recipes.
+**Product:** ADHDity Meal Rescue — pick 1–2 common kitchen foods and get one simple meal idea from 681 recipes.
 
 ## What it does
 

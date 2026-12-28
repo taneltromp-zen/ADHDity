@@ -96,6 +96,7 @@ try {
       );
       const appPath = localePath(locale, p.path);
       const titleKey = EXTRA_TITLE_KEYS[p.path];
+      if (p.path === "/sitemap/") p.description = i18n.t("sitemap.lead");
       if (titleKey) p.title = `${i18n.t(titleKey)} | ADHDity`;
       let html = template
         .replace(/<title>.*?<\/title>/, `<title>${escape(p.title)}</title>`)

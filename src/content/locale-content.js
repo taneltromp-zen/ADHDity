@@ -39,6 +39,15 @@ async function asyncPick(modules, bucket, locale, fallback) {
   return data || fallback;
 }
 
+/** True when the page text of this language is ready without waiting. */
+export function hasCatalogs(locale = DEFAULT_LOCALE) {
+  return (
+    typeof window === "undefined" ||
+    locale === DEFAULT_LOCALE ||
+    Boolean(cache.pages[locale] && cache.info[locale])
+  );
+}
+
 export function getPages(locale = DEFAULT_LOCALE) {
   const code = isLocale(locale) ? locale : DEFAULT_LOCALE;
   if (code === DEFAULT_LOCALE) return enPages;

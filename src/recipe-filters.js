@@ -1,8 +1,8 @@
 // Hub page filter chips (Hot • 1 pan / Healthy / No cook / Microwave).
 const RULES = [
-  [/pan|hot/, (m) => /\bpan\b/.test(m)],
+  [/pan|hot|pfanne|poêle|sartén/, (m) => /\bpan\b|pfanne|poêle|sartén/.test(m)],
   [/healthy|gesund|sain|saludable/, (m) => /yogurt|berry|spinach|avocado|salad|oats|apple|joghurt|yaourt|yogur|spinat|épinard|espinaca|avocat|aguacate|salat|salade|ensalada|hafer|avoine|avena|apfel|pomme|manzana/.test(m)],
-  [/no cook|kein|sans cuisson|sin cocinar|ohne/, (m) => /no cook|ohne|sans cuisson|sin cocci|sin cocinar|kein/.test(m)],
+  [/no cook|kein|sans cuisson|sin cocinar|ohne/, (m) => /no cook|ohne kochen|sans cuisson|sin cocci|sin cocinar|kein kochen/.test(m)],
   [/micro/, (m) => /micro/.test(m)],
 ];
 function matcher(filter) {

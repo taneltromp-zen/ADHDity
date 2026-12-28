@@ -69,6 +69,14 @@
   ],
   "redirects": [
     {
+      "source": "/(.*)",
+      "has": [
+        { "type": "host", "value": "adhdity-migration-staging.vercel.app" }
+      ],
+      "destination": "https://adhdity.com/$1",
+      "permanent": true
+    },
+    {
       "source": "/tool/",
       "destination": "/",
       "permanent": true

@@ -52,7 +52,6 @@
     "aboutSupportAria": "Über uns und Hilfe"
   },
   "home": {
-    "seoHiddenAria": "Beschreibung des ADHS-Mahlzeitengenerators",
     "seoTitle": "ADHS-Mahlzeitengenerator für wenig Energie und Entscheidungsmüdigkeit",
     "seoP1": "ADHDity ist ein einfacher Generator für leichte ADHS-freundliche Mahlzeiten mit 1 oder 2 gewöhnlichen Zutaten. Für Tage mit wenig Energie, exekutiver Dysfunktion, Entscheidungsmüdigkeit und wenn Kochen schwer startet.",
     "seoP2": "Wählen Sie Zutaten, die Sie zu Hause haben, und erhalten Sie eine schnelle, wenig aufwendige Idee mit einfachen Schritten und wenig Abwasch. Es gibt auch eine Einkaufs-Retter-Liste (~10 $) für leere Küchen.",
@@ -453,7 +452,10 @@
     "safetyNote": "Allergene auf Etiketten prüfen. Verderbliches innerhalb von 2 Std. kühlen; Reste aufwärmen, Geflügel auf 74°C / 165°F garen.",
     "linkCopied": "Link kopiert.",
     "copyLinkFallback": "Kopieren Sie diesen Link: https://adhdity.com{{path}}",
-    "saveFailed": "Ihr Browser konnte dieses Rezept nicht speichern. Sie können die Seite als Lesezeichen setzen."
+    "saveFailed": "Ihr Browser konnte dieses Rezept nicht speichern. Sie können die Seite als Lesezeichen setzen.",
+    "moreLikeThis": "Ähnliche Rezepte",
+    "moreOnGuide": "Weitere einfache Mahlzeiten und Abendessen",
+    "minutes": "{{count}} Min."
   },
   "loading": {
     "busyAria": "Seite wird geladen",

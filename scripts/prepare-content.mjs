@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { withMetadata } from "./seo.mjs";
 import { METHOD_PAGE } from "./method-page.mjs";
+import { localePath, SUPPORTED_LOCALES } from "../src/i18n/index.js";
 import informationPages from "../src/information-pages.js";
 import sanitize from "sanitize-html";
 import { load } from "cheerio";
@@ -44,6 +45,8 @@ export function clean(html) {
           href = new URL(href).pathname;
         if (href.startsWith("/easy-adhd-meals/"))
           href = href.replace("/easy-adhd-meals/", "/25-easy-adhd-meals/");
+        // The old tool address only redirects home.
+        if (/^\/tool\/?$/.test(href)) href = "/";
         return {
           tagName: tag,
           attribs: { ...attrs, href, rel: "noopener noreferrer" },
@@ -299,12 +302,18 @@ const output = pages.map((p) => {
 fs.writeFileSync("src/pages.json", JSON.stringify(output));
 fs.writeFileSync(
   "src/analytics-paths.json",
-  JSON.stringify([
-    ...output.map((p) => p.path),
-    ...informationPages.map((p) => p.path),
-    "/games/foureyes/",
-    "/rotation/",
-  ]),
+  JSON.stringify(
+    // Translated pages count under their own address, not as "/404.html".
+    SUPPORTED_LOCALES.flatMap((locale) =>
+      [
+        ...output.map((p) => p.path),
+        ...informationPages.map((p) => p.path),
+        "/games/foureyes/",
+        "/rotation/",
+        "/sitemap/",
+      ].map((p) => localePath(locale, p)),
+    ),
+  ),
 );
 fs.writeFileSync(
   "docs/route-inventory.json",

@@ -924,6 +924,56 @@ html.modern-ui body {
   letter-spacing: -0.025em;
   margin: 0 0 8px;
 }
+.modern-ui .home-about {
+  border-top: 1px solid var(--ui-line);
+  padding: 40px 0 56px;
+}
+.modern-ui .home-about h2 {
+  font: 700 clamp(22px, 2.6vw, 28px)/1.2 var(--ui-font-display);
+  letter-spacing: -0.02em;
+  max-width: 24ch;
+  margin: 0 0 16px;
+}
+.modern-ui .home-about p {
+  max-width: 65ch;
+  margin: 0 0 12px;
+  color: var(--ui-muted);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.modern-ui .more-meals {
+  margin-top: 40px;
+}
+.modern-ui .adhdity-recipe .more-meals {
+  max-width: 720px;
+  margin-inline: auto;
+}
+.modern-ui .more-meals ul {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--ui-line);
+}
+.modern-ui .more-meals a {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  min-height: 48px;
+  padding: 12px 4px;
+  border-bottom: 1px solid var(--ui-line);
+  color: var(--ui-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+.modern-ui .more-meals a:hover {
+  text-decoration: underline;
+}
+.modern-ui .more-meals a span {
+  color: var(--ui-muted);
+  font-weight: 400;
+  white-space: nowrap;
+}
 .modern-ui .home-reading-lead {
   margin: 0 0 28px;
   max-width: 42ch;
@@ -2448,7 +2498,7 @@ html.modern-ui body {
 /* Skip style/layout for below-fold homepage chrome until scrolled into view. */
 .wordpress-home .home-reading,
 .wordpress-home .adhdity-footer,
-.wordpress-home .adhdity-seo-hidden,
+.wordpress-home .home-about,
 .wordpress-home .tool-reader,
 .wordpress-home #resultArea,
 .wordpress-home .prefs-panel,
